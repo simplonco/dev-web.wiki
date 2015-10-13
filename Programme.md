@@ -11,10 +11,7 @@
   + équipe Simplon Lyon
   + présentation
 
-+ intro aux méthodes agiles
-  + manifeste
-  + scrum
-  + lego scrum
++ Intro aux méthodes agiles ( [Slides](https://docs.google.com/presentation/d/19lDHdIFVB5VD34tKpjO_hP8-I2s6hwz2mTw4rx802CQ/edit?usp=sharing) ): manifeste, scrum & lego scrum
 
 ## j2
 + installation ubuntu
@@ -38,8 +35,9 @@
     + html : [Mozilla : Introduction au HTML](https://developer.mozilla.org/fr/docs/Web/Guide/HTML/Introduction )
     + XML
     + JSON
-    
-# Rappel / Application HTML Code Academy
-  + exercices carte
-  + exercices fruit
-  
+
++ Exercice : Votre CV HTML avec :
+  + ≠ titres de ≠ niveaux
+  + une / des image(s)
+  + une / des liste(s)
+  + un tableau
