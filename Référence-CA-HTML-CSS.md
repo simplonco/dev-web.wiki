@@ -67,7 +67,7 @@
 ```
 - p style="" : font-size, color, font-family
 - p style="" : background-color, text-align
-- ``` html
+``` html
 <strong>/
 ```
 - <em> Emphased
@@ -76,7 +76,7 @@
 # HTML III
 
 - table , tr, td
-- ``` html
+``` html
 <tbody> <thead><th>
 ```
 - ```html
@@ -89,7 +89,7 @@
 tableau 3*3 avec img cliquable et theader
 
 # CSS
-- ```html
+```html
 <link type="text/css" re"stylesheet" href="" />
 ```
 - element selector p span
