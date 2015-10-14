@@ -47,12 +47,8 @@
 ```
 - les balises h1 à h6 permettent de définir des titres des plusieurs niveaux
 
-- insertion d'image : img
-- insertion d'image dans un lien : a img
-
-Exercices :
-- refaire page avec tous les elements : CV, article de journal, galerie photos
-- corriger pages
+- insertion d'image : <img>
+- insertion d'image dans un lien <a><img>
 
 ## Liens
 
@@ -88,7 +84,7 @@ tableau 3*3 avec img cliquable et theader
 - trouver erreur ponctuation
 - /* comments */
 - couleur hexa
-- px & ems
+- px & em
 - serif / sans-serif / cursive
 - font-family multiple : Times, serif
 - background-color
