@@ -45,20 +45,23 @@
 
 ## j3 : HTML / CSS
 
-  + [Commencer avec le web](https://developer.mozilla.org/fr/docs/Apprendre/Commencer_avec_le_web)
++ CSS
+[Apprendre le css][https://developer.mozilla.org/fr/Apprendre/CSS]
+[Getting started ](https://docs.webplatform.org/wiki/guides/getting_started_with_css)
+[CSS tutorials](https://docs.webplatform.org/wiki/css/tutorials)
 
-  + petit focus sur le navigateur : devtools
++ exercice carte » [initial](https://www.evernote.com/l/AAGo6pfntMhAAIFNNPwF9EjJvTuKi67nc24) » [final](https://www.evernote.com/l/AAGjwhH2R8dD2asm5mOILmwQiGR8SVq_1Os)
 
-  + focus sur atom
++ exercice fruits » [initial](https://www.evernote.com/l/AAFLbIIhc1RM-pyqQxNLvErDYw1pbRDvl5U) » [final](https://www.evernote.com/l/AAFzndtqu8lJDJxOLUiYMuY8-G5Fg74Ww3Y)
 
-  + petits exo de correction de page html
++ [Commencer avec le web](https://developer.mozilla.org/fr/docs/Apprendre/Commencer_avec_le_web)
 
-  + CSS
-  [Apprendre le css][https://developer.mozilla.org/fr/Apprendre/CSS]
-  [Getting started ](https://docs.webplatform.org/wiki/guides/getting_started_with_css)
-  [CSS tutorials](https://docs.webplatform.org/wiki/css/tutorials)
++ petit focus sur le navigateur :
+  + installation google chrome
+  + devtools : [tutoriel](http://discover-devtools.codeschool.com/)
 
-  + exercice carte » [initial](https://www.evernote.com/l/AAGo6pfntMhAAIFNNPwF9EjJvTuKi67nc24) » [final](https://www.evernote.com/l/AAGjwhH2R8dD2asm5mOILmwQiGR8SVq_1Os)
-  + exercice fruits » [initial](https://www.evernote.com/l/AAFLbIIhc1RM-pyqQxNLvErDYw1pbRDvl5U) » [final](https://www.evernote.com/l/AAFzndtqu8lJDJxOLUiYMuY8-G5Fg74Ww3Y)
++ petit focus sur atom
 
   + [:book: Spécification HTML5 W3C](http://www.w3.org/TR/html5/)
+
+  + petits exo de correction de page html
