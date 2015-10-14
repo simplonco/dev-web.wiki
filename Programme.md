@@ -46,7 +46,7 @@
 ## j3 : HTML / CSS
 
 + CSS
-  +[CSS : Les bases](https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Les_bases_CSS)
+  + [CSS : Les bases](https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Les_bases_CSS)
   + [Apprendre le css](https://developer.mozilla.org/fr/Apprendre/CSS)
   + [Getting started ](https://docs.webplatform.org/wiki/guides/getting_started_with_css)
   + [CSS tutorials](https://docs.webplatform.org/wiki/css/tutorials)
