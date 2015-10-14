@@ -46,10 +46,10 @@
 ## j3 : HTML / CSS
 
 + CSS
-[Apprendre le css](https://developer.mozilla.org/fr/Apprendre/CSS)
-[Getting started ](https://docs.webplatform.org/wiki/guides/getting_started_with_css)
-[CSS tutorials](https://docs.webplatform.org/wiki/css/tutorials)
-[Learn layout](http://learnlayout.com)
+  + [Apprendre le css](https://developer.mozilla.org/fr/Apprendre/CSS)
+  + [Getting started ](https://docs.webplatform.org/wiki/guides/getting_started_with_css)
+  + [CSS tutorials](https://docs.webplatform.org/wiki/css/tutorials)
+  + [Learn layout](http://learnlayout.com)
 
 + exercice carte » [initial](https://www.evernote.com/l/AAGo6pfntMhAAIFNNPwF9EjJvTuKi67nc24) » [final](https://www.evernote.com/l/AAGjwhH2R8dD2asm5mOILmwQiGR8SVq_1Os)
 
@@ -60,5 +60,3 @@
 + petit focus sur le navigateur :
   + installation google chrome
   + devtools : [tutoriel](http://discover-devtools.codeschool.com/)
-
-+ petit focus sur atom
