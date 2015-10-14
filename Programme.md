@@ -25,6 +25,7 @@
     + [:tv: History of the internet (8mn)](https://www.youtube.com/watch?v=9hIQjrMHTv4)
     + [:book: Historique détails :clock1: ](http://www.internetsociety.org/fr/internet/qu’est-ce-que-l’internet/histoire-de-l’internet/un-bref-historique-de-linternet)
   + le web
+    + [Fonctionnement du web ]https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Le_fonctionnement_du_Web
     + [What is the World Wide web : 4mn](https://www.youtube.com/watch?v=J8hzJxb0rpc)
 
 + intro html
@@ -41,3 +42,22 @@
   + une / des image(s)
   + une / des liste(s)
   + un tableau
+
+## j3 : HTML / CSS
+
+  + [Commencer avec le web](https://developer.mozilla.org/fr/docs/Apprendre/Commencer_avec_le_web)
+  + petits exo de correction de page html
+
+  + petit focus sur le navigateur : devtools
+
+  + focus sur atom
+
+  + CSS
+  [Apprendre le css][https://developer.mozilla.org/fr/Apprendre/CSS]
+  [Getting started ](https://docs.webplatform.org/wiki/guides/getting_started_with_css)
+  [CSS tutorials](https://docs.webplatform.org/wiki/css/tutorials)
+
+  + exercice carte » [initial](https://www.evernote.com/l/AAGo6pfntMhAAIFNNPwF9EjJvTuKi67nc24) » final(https://www.evernote.com/l/AAGjwhH2R8dD2asm5mOILmwQiGR8SVq_1Os)
+  + exercice fruits » initial () » final()
+
+  + [:book: Spécification HTML5 W3C](http://www.w3.org/TR/html5/)
