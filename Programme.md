@@ -48,11 +48,13 @@
 [Doc collectif](https://goo.gl/pwh6XU)
 
 + CSS
-  +[CSS : Les bases](https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Les_bases_CSS)
+  + [CSS : Les bases](https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Les_bases_CSS)
   + [Apprendre le css](https://developer.mozilla.org/fr/Apprendre/CSS)
   + [Getting started ](https://docs.webplatform.org/wiki/guides/getting_started_with_css)
   + [CSS tutorials](https://docs.webplatform.org/wiki/css/tutorials)
   + [Learn layout](http://learnlayout.com)
+
+  + :warning: [Fusion des marges]( http://www.alsacreations.com/article/lire/629-fusion-des-marges.html)
 
 + exercice carte » [initial](https://www.evernote.com/l/AAGo6pfntMhAAIFNNPwF9EjJvTuKi67nc24) » [final](https://www.evernote.com/l/AAGjwhH2R8dD2asm5mOILmwQiGR8SVq_1Os)
 
@@ -65,3 +67,7 @@
   + devtools : [tutoriel](http://discover-devtools.codeschool.com/)
 
 + petit focus sur atom
+
+  + [:book: Spécification HTML5 W3C](http://www.w3.org/TR/html5/)
+
+  + petits exo de correction de page html
