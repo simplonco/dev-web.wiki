@@ -15,13 +15,16 @@
 ```html
 <head>
 <title></title>
-</head>```
+</head>
+```
 - body
 ```html
-<body> </body>```
+<body> </body>
+```
   + la balise permet de définir un attribut lang
 ```html
-<body lang="fr_FR">```
+<body lang="fr_FR">
+```
 
 ## Structure minimale d'une page HTML5
 
@@ -59,18 +62,26 @@
 - indentation
 - ul/li & ol/li
 - comment
-```<!— … —>```
+```html
+<!— … —>
+```
 - p style="" : font-size, color, font-family
 - p style="" : background-color, text-align
-- ```<strong>/```
+- ``` html
+<strong>/
+```
 - <em> Emphased
 
 
 # HTML III
 
 - table , tr, td
-- ```<tbody> <thead><th>```
-- ```<th colspan="">```
+- ``` html
+<tbody> <thead><th>
+```
+- ```html
+<th colspan="">
+```
 - div ( boites de couleurs )
 - span
 
@@ -78,7 +89,9 @@
 tableau 3*3 avec img cliquable et theader
 
 # CSS
-- ```<link type="text/css" re"stylesheet" href="" />```
+- ```html
+<link type="text/css" re"stylesheet" href="" />
+```
 - element selector p span
 - internal style
 - trouver erreur ponctuation
