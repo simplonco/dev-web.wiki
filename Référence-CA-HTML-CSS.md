@@ -47,9 +47,8 @@
 ```
 - les balises h1 à h6 permettent de définir des titres des plusieurs niveaux
 
-- la balise a permet de définir
-- img
-- a img
+- insertion d'image : img
+- insertion d'image dans un lien : a img
 
 Exercices :
 - refaire page avec tous les elements : CV, article de journal, galerie photos
@@ -58,35 +57,6 @@ Exercices :
 ## Liens
 
 [Mozilla : Introduction au HTML](https://developer.mozilla.org/fr/docs/Web/Guide/HTML/Introduction )
-
-## Approfondir
-- meta : les méta données de la page
-
-  + description (150/200 car)
-```<meta name="description" content="description de la page" />```
-
-  + mots clés(1000 car)
-```<meta name="keywords" content="description de la page" />```
-
--- jeu de caractères
-```<meta charset="UTF-8">```
-
--- indexation
-```<meta name="robots" content="index, follow" />```
-
-- web mobile
-```html
-<meta name="viewport"content="width=device-width, user-scalable=no"/>
-```
-
-[MDN-Référence du tag Méta](https://developer.mozilla.org/fr/docs/Web/HTML/Element/meta)
-
-## Ouverture
-
-### Ergonomie
-- lisibilité
-- accessibilité
-
 
 # HTML II
 
@@ -97,16 +67,7 @@ Exercices :
 - p style="" : font-size, color, font-family
 - p style="" : background-color, text-align
 - ```<strong>/```
-- ```<em>``` Emphased
-
-Exercices :
-- carte de visite web
-- Profile Page
--
-
-## liens
-
-## ouvertures
+- <em> Emphased
 
 
 # HTML III
