@@ -79,7 +79,8 @@
 ``` html
 <tbody> <thead><th>
 ```
-- ```html
+- 
+```html
 <th colspan="">
 ```
 - div ( boites de couleurs )
