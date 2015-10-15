@@ -25,7 +25,7 @@
     + [:tv: History of the internet (8mn)](https://www.youtube.com/watch?v=9hIQjrMHTv4)
     + [:book: Historique détails :clock1: ](http://www.internetsociety.org/fr/internet/qu’est-ce-que-l’internet/histoire-de-l’internet/un-bref-historique-de-linternet)
   + le web
-    + [Fonctionnement du web ]https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Le_fonctionnement_du_Web
+    + [Fonctionnement du web ](https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Le_fonctionnement_du_Web)
     + [What is the World Wide web : 4mn](https://www.youtube.com/watch?v=J8hzJxb0rpc)
 
 + intro html
@@ -56,15 +56,11 @@
 
   + :warning: [Fusion des marges]( http://www.alsacreations.com/article/lire/629-fusion-des-marges.html)
 
-+ exercice carte » [initial](https://www.evernote.com/l/AAGo6pfntMhAAIFNNPwF9EjJvTuKi67nc24) » [final](https://www.evernote.com/l/AAGjwhH2R8dD2asm5mOILmwQiGR8SVq_1Os)
++ exercice carte de visite » [initial](https://www.evernote.com/l/AAGo6pfntMhAAIFNNPwF9EjJvTuKi67nc24) » [final](https://www.evernote.com/l/AAGjwhH2R8dD2asm5mOILmwQiGR8SVq_1Os)
 
 + exercice fruits » [initial](https://www.evernote.com/l/AAFLbIIhc1RM-pyqQxNLvErDYw1pbRDvl5U) » [final](https://www.evernote.com/l/AAFzndtqu8lJDJxOLUiYMuY8-G5Fg74Ww3Y)
 
 + [Commencer avec le web](https://developer.mozilla.org/fr/docs/Apprendre/Commencer_avec_le_web)
-
-+ petit focus sur le navigateur :
-  + installation google chrome
-  + devtools : [tutoriel](http://discover-devtools.codeschool.com/)
 
 + petits exo de correction de page html
 
@@ -90,25 +86,37 @@ Correction Fruits
 
 Retour d'expérience parcours pro et/ou intro lignes de commande
 
-Outils
-+ GPick : color picker pour ubuntu
-  ```bash
-  sudo apt-get install gpick
-  ```
-
 +  Editeurs en ligne
 [JSBin](https://jsbin.com)
 [CodePen](http://codepen.io/)
 [JSFiddle](http://jsfiddle.net)
 [CSSDeck](http://cssdeck.com)
 
-+ petit focus sur atom
 
-Exploration
+# J5
+
+Introduction au ligne de commandes
++ [Code Academy : learning the command lines](https://www.codecademy.com/en/courses/learn-the-command-line)
+
+Introduction à Git
 + [Try git](https://try.github.io/levels/1/challenges/1)
+
++ GPick : color picker pour ubuntu
+  ```bash
+  sudo apt-get install gpick
+  ```
+
++ petit focus sur le navigateur :
+  + installation google chrome
+  + devtools : [tutoriel](http://discover-devtools.codeschool.com/)
+
++ petit focus sur atom
 
 Exercices
 
 + [maquette 4 colonnes](http://ironsummitmedia.github.io/startbootstrap-4-col-portfolio/)
 + [maquette 1 colonnes](http://ironsummitmedia.github.io/startbootstrap-1-col-portfolio/)
 + [Site basique](http://ironsummitmedia.github.io/startbootstrap-small-business/)
+
+
+
