@@ -66,11 +66,7 @@
   + installation google chrome
   + devtools : [tutoriel](http://discover-devtools.codeschool.com/)
 
-+ petit focus sur atom
-
-  + [:book: Spécification HTML5 W3C](http://www.w3.org/TR/html5/)
-
-  + petits exo de correction de page html
++ petits exo de correction de page html
 
 ## J4 : HTML / CSS / Git
 
@@ -105,6 +101,8 @@ Outils
 [CodePen](http://codepen.io/)
 [JSFiddle](http://jsfiddle.net)
 [CSSDeck](http://cssdeck.com)
+
++ petit focus sur atom
 
 Exploration
 + [Try git](https://try.github.io/levels/1/challenges/1)
