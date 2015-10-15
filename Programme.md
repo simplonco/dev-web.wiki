@@ -71,3 +71,36 @@
   + [:book: Spécification HTML5 W3C](http://www.w3.org/TR/html5/)
 
   + petits exo de correction de page html
+
+## J4 : HTML / CSS / Git
+
+Correction détaillée de carte de visite
+
++ [Etape 0](https://gist.github.com/anonymous/6a9b953cf0b733c56891)
++ [Etape 1](https://gist.github.com/anonymous/78b940ec0b513da15016)
++ [Etape 2](https://gist.github.com/anonymous/84e49433b24875ae2f38)
++ [Etape 3](https://gist.github.com/anonymous/3441858823876c5129d0)
++ [Etape 4](https://gist.github.com/anonymous/2eb75d244d848e2dab8b)
+
+Tour de table
+  + trucs appris / blocage ?
+  + ce qui fonctionne pour comprendre ?
+  + ce qui manque
+
+Retour d'expérience parcours pro ou intro lignes de commande
+
+
+Outils
++ GPick : color picker pour ubuntu
+  ```bash
+  sudo apt-get install gpick
+  ```
+
++  Editeurs en ligne
+[JSBin](https://jsbin.com)
+[CodePen](http://codepen.io/)
+[JSFiddle](http://jsfiddle.net)
+[CSSDeck](http://cssdeck.com)
+
+Exploration
++ [Try git](https://try.github.io/levels/1/challenges/1)
