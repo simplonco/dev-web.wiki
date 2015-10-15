@@ -72,9 +72,9 @@
 
   + petits exo de correction de page html
 
-## J4 : HTML / CSS
+## J4 : HTML / CSS / Git
 
-Correction détaillée de carte de visite
+Correction Carte de visite
 
 + [Etape 0](https://gist.github.com/anonymous/6a9b953cf0b733c56891)
 + [Etape 1](https://gist.github.com/anonymous/78b940ec0b513da15016)
@@ -82,13 +82,17 @@ Correction détaillée de carte de visite
 + [Etape 3](https://gist.github.com/anonymous/3441858823876c5129d0)
 + [Etape 4](https://gist.github.com/anonymous/2eb75d244d848e2dab8b)
 
-Tour de table
-  + trucs appris / blocage ?
+Correction Fruits
++[Départ](https://gist.github.com/anonymous/7ef81214d6c2cf18659a)
++[Arrivée](https://gist.github.com/anonymous/df0ec8ae246da8c498d4)
+
+### Tour de table
+  + trucs appris / compris ?
+  + points de blocage ?
   + ce qui fonctionne pour comprendre ?
-  + ce qui manque
+  + ce qui manque ?
 
-Retour d'expérience parcours pro ou intro lignes de commande
-
+Retour d'expérience parcours pro et/ou intro lignes de commande
 
 Outils
 + GPick : color picker pour ubuntu
