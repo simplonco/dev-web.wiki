@@ -21,7 +21,7 @@
 ```html
 <body> </body>
 ```
-  + la balise permet de définir un attribut lang
++ la balise permet de définir un attribut lang
 ```html
 <body lang="fr_FR">
 ```
@@ -51,7 +51,14 @@
 - les balises h1 à h6 permettent de définir des titres des plusieurs niveaux
 
 - insertion d'image : <img>
+```html
+<img src="dossier/fichier.jpg" />
+```
+
 - insertion d'image dans un lien <a><img>
+```html
+<a href="lien.html"><img src="dossier/fichier.jpg" /></a>
+```
 
 ## Liens
 
@@ -120,7 +127,6 @@ tableau 3*3 avec img cliquable et theader
 - selector:pseudo-class_selector » a:hover, a:link, a:visited
 - element:first-child
 - element:nth-child(2)
-
 - display:inline-block
 
 # Positionnement CSS  - CSS Layout
