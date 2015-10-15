@@ -106,3 +106,9 @@ Outils
 
 Exploration
 + [Try git](https://try.github.io/levels/1/challenges/1)
+
+Exercices
+
++ [maquette 4 colonnes](http://ironsummitmedia.github.io/startbootstrap-4-col-portfolio/)
++ [maquette 1 colonnes](http://ironsummitmedia.github.io/startbootstrap-1-col-portfolio/)
++ [Site basique](http://ironsummitmedia.github.io/startbootstrap-small-business/)
