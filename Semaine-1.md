@@ -103,14 +103,10 @@ Exercices
 
 [Introduction Shell](intro-shell)
 
-Introduction au ligne de commandes
-+ [Code Academy : learning the command lines](https://www.codecademy.com/en/courses/learn-the-command-line)
 
 
-+ GPick : color picker pour ubuntu
-  ```bash
-  sudo apt-get install gpick
-  ```
+
+
 
 + petit focus sur le navigateur :
   + installation google chrome
