@@ -105,13 +105,17 @@ Exercices
 
 [Introduction Shell](intro-shell)
 
+
+## Outils
+
++ nouveau [doc partagé](https://semestriel.framapad.org/p/simplon-lyon-memo) ( valable 6 mois )
+
 + petit focus sur le navigateur :
   + installation google chrome
   + devtools : [tutoriel](http://discover-devtools.codeschool.com/)
 
 + petit focus sur atom :
 	- menu File / Edit / View / Selection
-
 
 ## Exploration
 
