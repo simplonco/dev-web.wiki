@@ -65,17 +65,16 @@ CSS
 
 ## J4 : HTML / CSS / Git
 
-Correction Carte de visite
+#### Correction
 
-+ [Etape 0](https://gist.github.com/anonymous/6a9b953cf0b733c56891)
-+ [Etape 1](https://gist.github.com/anonymous/78b940ec0b513da15016)
-+ [Etape 2](https://gist.github.com/anonymous/84e49433b24875ae2f38)
-+ [Etape 3](https://gist.github.com/anonymous/3441858823876c5129d0)
-+ [Etape 4](https://gist.github.com/anonymous/2eb75d244d848e2dab8b)
++  Carte de visite
+	+ [Etape 0](https://gist.github.com/anonymous/6a9b953cf0b733c56891)
+	+ [Etape 1](https://gist.github.com/anonymous/78b940ec0b513da15016)
+	+ [Etape 2](https://gist.github.com/anonymous/84e49433b24875ae2f38)
+	+ [Etape 3](https://gist.github.com/anonymous/3441858823876c5129d0)
+	+ [Etape 4](https://gist.github.com/anonymous/2eb75d244d848e2dab8b)
 
-Correction Fruits
-+[Départ](https://gist.github.com/anonymous/7ef81214d6c2cf18659a)
-+[Arrivée](https://gist.github.com/anonymous/df0ec8ae246da8c498d4)
++ Fruits : [Départ](https://gist.github.com/anonymous/7ef81214d6c2cf18659a) » [Arrivée](https://gist.github.com/anonymous/df0ec8ae246da8c498d4)
 
 #### Tour de table
   + trucs appris / compris ?
