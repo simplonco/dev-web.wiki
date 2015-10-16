@@ -113,7 +113,8 @@ Exercices
 	- menu File / Edit / View / Selection
 
 
-Exploration
+## Exploration
+
 Introduction à Git
 + [Try git](https://try.github.io/levels/1/challenges/1)
 
