@@ -95,11 +95,17 @@ Retour d'expérience parcours pro et/ou intro lignes de commande
 
 # J5
 
+Exercices
+
++ [maquette 4 colonnes](http://ironsummitmedia.github.io/startbootstrap-4-col-portfolio/)
++ [maquette 1 colonnes](http://ironsummitmedia.github.io/startbootstrap-1-col-portfolio/)
++ [Site basique](http://ironsummitmedia.github.io/startbootstrap-small-business/)
+
+[Introduction Shell](intro-shell)
+
 Introduction au ligne de commandes
 + [Code Academy : learning the command lines](https://www.codecademy.com/en/courses/learn-the-command-line)
 
-Introduction à Git
-+ [Try git](https://try.github.io/levels/1/challenges/1)
 
 + GPick : color picker pour ubuntu
   ```bash
@@ -110,13 +116,12 @@ Introduction à Git
   + installation google chrome
   + devtools : [tutoriel](http://discover-devtools.codeschool.com/)
 
-+ petit focus sur atom
++ petit focus sur atom :
+	- menu File / Edit / View / Selection
 
-Exercices
 
-+ [maquette 4 colonnes](http://ironsummitmedia.github.io/startbootstrap-4-col-portfolio/)
-+ [maquette 1 colonnes](http://ironsummitmedia.github.io/startbootstrap-1-col-portfolio/)
-+ [Site basique](http://ironsummitmedia.github.io/startbootstrap-small-business/)
-
+Exploration
+Introduction à Git
++ [Try git](https://try.github.io/levels/1/challenges/1)
 
 
