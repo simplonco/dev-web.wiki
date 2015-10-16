@@ -101,12 +101,9 @@ Exercices
 + [maquette 1 colonnes](http://ironsummitmedia.github.io/startbootstrap-1-col-portfolio/)
 + [Site basique](http://ironsummitmedia.github.io/startbootstrap-small-business/)
 
+:warning: pour réaliser ces maquettes étudiez (au moins) les chapitres Display, Float, Clear, exemple de mise en page avec float, inline-bloc et mise en page avec inline-bloc [learn layout](http://fr.learnlayout.com/)
+
 [Introduction Shell](intro-shell)
-
-
-
-
-
 
 + petit focus sur le navigateur :
   + installation google chrome
