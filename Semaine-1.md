@@ -6,7 +6,7 @@
 + Mise en pratique html/css Code Academy
 
 ## j1
-+ presentation
++ présentation
   + projet Simplon
   + équipe Simplon Lyon
   + présentation
@@ -45,20 +45,19 @@
 
 ## j3 : HTML / CSS
 
-[Doc collectif](https://goo.gl/pwh6XU)
+CSS
++ [CSS : Les bases](https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Les_bases_CSS)
++ [Apprendre le css](https://developer.mozilla.org/fr/Apprendre/CSS)
++ [Getting started ](https://docs.webplatform.org/wiki/guides/getting_started_with_css)
++ [CSS tutorials](https://docs.webplatform.org/wiki/css/tutorials)
++ [Learn layout](http://learnlayout.com)
 
-+ CSS
-  + [CSS : Les bases](https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Les_bases_CSS)
-  + [Apprendre le css](https://developer.mozilla.org/fr/Apprendre/CSS)
-  + [Getting started ](https://docs.webplatform.org/wiki/guides/getting_started_with_css)
-  + [CSS tutorials](https://docs.webplatform.org/wiki/css/tutorials)
-  + [Learn layout](http://learnlayout.com)
++ :warning: [Fusion des marges]( http://www.alsacreations.com/article/lire/629-fusion-des-marges.html)
 
-  + :warning: [Fusion des marges]( http://www.alsacreations.com/article/lire/629-fusion-des-marges.html)
+#### Exercices
++ Carte de visite » [initial](https://www.evernote.com/l/AAGo6pfntMhAAIFNNPwF9EjJvTuKi67nc24) » [final](https://www.evernote.com/l/AAGjwhH2R8dD2asm5mOILmwQiGR8SVq_1Os)
 
-+ exercice carte de visite » [initial](https://www.evernote.com/l/AAGo6pfntMhAAIFNNPwF9EjJvTuKi67nc24) » [final](https://www.evernote.com/l/AAGjwhH2R8dD2asm5mOILmwQiGR8SVq_1Os)
-
-+ exercice fruits » [initial](https://www.evernote.com/l/AAFLbIIhc1RM-pyqQxNLvErDYw1pbRDvl5U) » [final](https://www.evernote.com/l/AAFzndtqu8lJDJxOLUiYMuY8-G5Fg74Ww3Y)
++ Fruits » [initial](https://www.evernote.com/l/AAFLbIIhc1RM-pyqQxNLvErDYw1pbRDvl5U) » [final](https://www.evernote.com/l/AAFzndtqu8lJDJxOLUiYMuY8-G5Fg74Ww3Y)
 
 + [Commencer avec le web](https://developer.mozilla.org/fr/docs/Apprendre/Commencer_avec_le_web)
 
@@ -78,15 +77,19 @@ Correction Fruits
 +[Départ](https://gist.github.com/anonymous/7ef81214d6c2cf18659a)
 +[Arrivée](https://gist.github.com/anonymous/df0ec8ae246da8c498d4)
 
-### Tour de table
+#### Tour de table
   + trucs appris / compris ?
   + points de blocage ?
   + ce qui fonctionne pour comprendre ?
   + ce qui manque ?
 
-Retour d'expérience parcours pro et/ou intro lignes de commande
+#### Retour d'expérience parcours pro
 
-+  Editeurs en ligne
+#### Intro lignes de commande
+
+
+#### Outils
++  Editeurs en ligne ( utiles pour tester des choses rapidement, partager un bout de code, le sauvegarder en ligne...)
 [JSBin](https://jsbin.com)
 [CodePen](http://codepen.io/)
 [JSFiddle](http://jsfiddle.net)
@@ -95,7 +98,7 @@ Retour d'expérience parcours pro et/ou intro lignes de commande
 
 # J5
 
-Exercices
+#### Exercices
 
 + [maquette 4 colonnes](http://ironsummitmedia.github.io/startbootstrap-4-col-portfolio/)
 + [maquette 1 colonnes](http://ironsummitmedia.github.io/startbootstrap-1-col-portfolio/)
@@ -103,10 +106,10 @@ Exercices
 
 :warning: pour réaliser ces maquettes étudiez (au moins) les chapitres Display, Float, Clear, exemple de mise en page avec float, inline-bloc et mise en page avec inline-bloc sur [learn layout](http://fr.learnlayout.com/)
 
-[Introduction Shell](intro-shell)
++ [Introduction Shell](intro-shell)
 
 
-## Outils
+#### Outils
 
 + nouveau [doc partagé](https://semestriel.framapad.org/p/simplon-lyon-memo) ( valable 6 mois )
 
