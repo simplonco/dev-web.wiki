@@ -63,7 +63,7 @@ CSS
 
 + petits exo de correction de page html
 
-## J4 : HTML / CSS / Git
+## J4 : HTML / CSS / Shell
 
 #### Correction
 
