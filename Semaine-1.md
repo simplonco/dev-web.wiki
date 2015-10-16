@@ -89,13 +89,14 @@ CSS
 
 #### Outils
 +  Editeurs en ligne ( utiles pour tester des choses rapidement, partager un bout de code, le sauvegarder en ligne...)
-[JSBin](https://jsbin.com)
-[CodePen](http://codepen.io/)
-[JSFiddle](http://jsfiddle.net)
+[JSBin](https://jsbin.com) /
+[CodePen](http://codepen.io/) /
+[JSFiddle](http://jsfiddle.net) /
 [CSSDeck](http://cssdeck.com)
 
-
 # J5
+
+Etudiez les chapitres Display, Float, Clear, exemple de mise en page avec float, inline-bloc et mise en page avec inline-bloc sur [learn layout](http://fr.learnlayout.com/)
 
 #### Exercices
 
@@ -103,10 +104,8 @@ CSS
 + [maquette 1 colonnes](http://ironsummitmedia.github.io/startbootstrap-1-col-portfolio/)
 + [Site basique](http://ironsummitmedia.github.io/startbootstrap-small-business/)
 
-:warning: pour réaliser ces maquettes étudiez (au moins) les chapitres Display, Float, Clear, exemple de mise en page avec float, inline-bloc et mise en page avec inline-bloc sur [learn layout](http://fr.learnlayout.com/)
 
-+ [Introduction Shell](intro-shell)
-
++ [Introduction Shell / lignes de commande](intro-shell)
 
 #### Outils
 
@@ -118,6 +117,12 @@ CSS
 
 + petit focus sur atom :
 	- menu File / Edit / View / Selection
+
++ GPick : color picker pour ubuntu ( installation via ligne de commande )
+
+  ```bash
+  sudo apt-get install gpick
+  ```
 
 ## Exploration
 
