@@ -7,6 +7,18 @@
 # J1
 [Questionnaire semaine 1](http://goo.gl/forms/esr9RdnvFt)
 
+## introduction à la programmation ( javascript )
+
+
+
+[Bac à sable JS](http://repl.it)
+
+[Ardoise magique](exercices/ardoise/index.html)
+
+
+
+
+
 
 ## Exercices
 Maquette à reproduire au plus proche : https://www.airbnb.fr/
