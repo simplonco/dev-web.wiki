@@ -105,7 +105,7 @@ Etudiez les chapitres Display, Float, Clear, exemple de mise en page avec float,
 + [Site basique](http://ironsummitmedia.github.io/startbootstrap-small-business/)
 
 
-+ [Introduction Shell / lignes de commande](intro-shell)
+[Introduction Shell / lignes de commande](intro-shell)
 
 #### Outils
 
