@@ -21,7 +21,7 @@
     + puis un second
 Le programme donnera ensuite le résultat de "chiffre1 operation chiffre2"
 
-[Ardoise magique](exercices/ardoise/index.html)
+[Ardoise magique](http://rxlabz.com/simplon/ardoise/index.html)
 
 
 
