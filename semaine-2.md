@@ -13,6 +13,12 @@
 
 [Bac à sable JS](http://repl.it)
 + [exemple de condition if/else](https://gist.github.com/rxlabz/3573e6790778df5eeb02)
++ exercices
+  + calculatrice : le programme demande :
+    + de choisir une opération (+ / - * ) ,
+    + puis un 1er chiffre
+    + puis un second
+Le programme donnera ensuite le résultat de "chiffre1 operation chiffre2"
 
 [Ardoise magique](exercices/ardoise/index.html)
 
