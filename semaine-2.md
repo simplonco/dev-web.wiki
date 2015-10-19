@@ -12,7 +12,7 @@
 
 
 [Bac à sable JS](http://repl.it)
-+ [exemple de condition if/else](gist.github.com/rxlabz/3573e6790778df5eeb02)
++ [exemple de condition if/else](https://gist.github.com/rxlabz/3573e6790778df5eeb02)
 
 [Ardoise magique](exercices/ardoise/index.html)
 
