@@ -13,6 +13,7 @@
 
 [Bac à sable JS](http://repl.it)
 + [exemple de condition if/else](https://gist.github.com/rxlabz/3573e6790778df5eeb02)
++ [Henri 4 - correction](https://gist.github.com/rxlabz/5a075775239fe0272d6e)
 + exercices
   + calculatrice : le programme demande :
     + de choisir une opération (+ / - * ) ,
