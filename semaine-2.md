@@ -23,10 +23,8 @@ Le programme donnera ensuite le résultat de "chiffre1 operation chiffre2"
 
 [Ardoise magique](http://rxlabz.com/simplon/ardoise/index.html)
 
-
-
-
-
+[Scratch](https://scratch.mit.edu)
+[Scratch : mode d'emploi](http://www.rxlabz.com/simplon/scratch/ScratchNotes1.pdf)
 
 ## Exercices
 Maquette à reproduire au plus proche : https://www.airbnb.fr/
