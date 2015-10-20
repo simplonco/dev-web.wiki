@@ -9,23 +9,49 @@
 
 ## introduction à la programmation ( javascript )
 
+[ Repl.it : Bac à sable JS](http://repl.it)
 
++ nombres
++ opérations mathématiques + / - *
++ chaines de caractères
++ propriété de texte : length
++ condition
 
-[Bac à sable JS](http://repl.it)
-+ [exemple de condition if/else](https://gist.github.com/rxlabz/3573e6790778df5eeb02)
-+ [Henri 4 - correction](https://gist.github.com/rxlabz/5a075775239fe0272d6e)
++ [exemple de condition if/else - repl.it](https://gist.github.com/rxlabz/3573e6790778df5eeb02)
++ Henri 4 : le programme demande la couleur du cheval blanc d'Henri 4, puis combien y a t il de 7 nains
+» [correction](https://gist.github.com/rxlabz/5a075775239fe0272d6e)
 + exercices
   + calculatrice : le programme demande :
     + de choisir une opération (+ / - * ) ,
-    + puis un 1er chiffre
-    + puis un second
-Le programme donnera ensuite le résultat de "chiffre1 operation chiffre2"
+    + un 1er chiffre
+    + un second chiffre
+Le programme affiche ensuite le résultat de l'operation'
 
-[Ardoise magique](http://rxlabz.com/simplon/ardoise/index.html)
 
-[Scratch](https://scratch.mit.edu)
+Dessiner c'est gagner » [Ardoise magique](http://rxlabz.com/simplon/ardoise/index.html)
 
-[Scratch : mode d'emploi](http://www.rxlabz.com/simplon/scratch/ScratchNotes1.pdf)
 
-## Exercices
-Maquette à reproduire au plus proche : https://www.airbnb.fr/
+# J2
+
+QR : HTML / CSS
+
+[Repl.it](http://repl.it)
++ condition
++ égalité == === != !==
++ comparaisons > >=
++ blocs d'instructions
++ function
++ parametres
+
+### Scratch
++ [Scratch online](https://scratch.mit.edu)
++ [Scratch : mode d'emploi](http://www.rxlabz.com/simplon/scratch/ScratchNotes1.pdf)
+
+#### Exercices HTML/CSS pour la semaine
+
++ [maquette 4 colonnes](http://ironsummitmedia.github.io/startbootstrap-4-col-portfolio/)
++ [maquette 1 colonnes](http://ironsummitmedia.github.io/startbootstrap-1-col-portfolio/)
++ [Site basique](http://ironsummitmedia.github.io/startbootstrap-small-business/)
+
+Et pour finir
++ Maquette à reproduire au plus proche : https://www.airbnb.fr/ ( les 2 premiers blocs de la page)
