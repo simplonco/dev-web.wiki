@@ -62,12 +62,15 @@ QR : HTML / CSS
 	+ isNaN( uneValeur )
 
 #### Exercice
-+ Faire deviner un chiffre en 0 et 9 en 2 tentatives.
++ Exercice devinette chiffre
+
+Faire deviner un chiffre en 0 et 9 en 2 tentatives.
 [Correction](https://gist.github.com/rxlabz/b673abaee282b66edfa6)
 
-Exercice login / password
-+ Demander l'identifiant puis le mot de passe
-+ vérifier que :
-	+ l'identifiant saisi a plus de 4 caractères
-	+ l'identifiant contient un @
++ Exercice login / password
+	+ Demander l'identifiant puis le mot de passe
+	+ vérifier que :
+		+ l'identifiant saisi a plus de 4 caractères
+		+ l'identifiant contient un @
+
 
