@@ -5,7 +5,6 @@
 <img src="http://placehold.it/200x80">
 ```
 
-Emoji
-[http://www.emoji-cheat-sheet.com]()
+[Emojis ](http://www.emoji-cheat-sheet.com)
 
 # CSS
