@@ -4,6 +4,15 @@
 + Introduction à la programmation
 + Introduction à Git
 
+#### Exercices HTML/CSS annexes pour la semaine
+
++ [maquette 4 colonnes](http://ironsummitmedia.github.io/startbootstrap-4-col-portfolio/)
++ [maquette 1 colonnes](http://ironsummitmedia.github.io/startbootstrap-1-col-portfolio/)
++ [Site basique](http://ironsummitmedia.github.io/startbootstrap-small-business/)
+
+Et pour finir
++ Maquette à reproduire au plus proche : https://www.airbnb.fr/ ( les 2 premiers blocs de la page)
+
 # J1
 [Questionnaire semaine 1](http://goo.gl/forms/esr9RdnvFt)
 
@@ -35,23 +44,25 @@ Dessiner c'est gagner » [Ardoise magique](http://rxlabz.com/simplon/ardoise/ind
 
 QR : HTML / CSS
 
-[Repl.it](http://repl.it)
-+ condition
-+ égalité == === != !==
-+ comparaisons > >=
-+ blocs d'instructions
-+ function
-+ parametres
+### Exercices HTML/CSS
 
 ### Scratch
 + [Scratch online](https://scratch.mit.edu)
 + [Scratch : mode d'emploi](http://www.rxlabz.com/simplon/scratch/ScratchNotes1.pdf)
 
-#### Exercices HTML/CSS pour la semaine
+# J3
 
-+ [maquette 4 colonnes](http://ironsummitmedia.github.io/startbootstrap-4-col-portfolio/)
-+ [maquette 1 colonnes](http://ironsummitmedia.github.io/startbootstrap-1-col-portfolio/)
-+ [Site basique](http://ironsummitmedia.github.io/startbootstrap-small-business/)
+[Repl.it](http://repl.it)
++ condition
++ égalité == === != !==
++ comparaisons > >=
++ et &&
++ ou ||
++ blocs d'instructions
++ function
++ parametres
++ tableaux
++ boucles
 
-Et pour finir
-+ Maquette à reproduire au plus proche : https://www.airbnb.fr/ ( les 2 premiers blocs de la page)
+» fizzbuzz
+
