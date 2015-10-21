@@ -76,5 +76,5 @@ Faire deviner un chiffre en 0 et 9 en 2 tentatives.
 
 + Exercice calcul mental
 	+ le programme tire au hasard une operation ( + * - ) et deux chiffres
-	+ le programme demande le resultat de l'operation à l'utilisateur
+	+ le programme demande le resultat de l'operation à l'utilisateur » ex : "combien font 4 * 7"
 	+ vérifie si c'est juste ou pas
