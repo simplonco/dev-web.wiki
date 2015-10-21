@@ -67,6 +67,8 @@ QR : HTML / CSS
 Faire deviner un chiffre en 0 et 9 en 2 tentatives.
 [Correction](https://gist.github.com/rxlabz/b673abaee282b66edfa6)
 
+[correction Calculette](https://gist.github.com/rxlabz/9c76a3ddbbdb0b9df3c3)
+
 + Exercice login / password
 	+ Demander l'identifiant puis le mot de passe
 	+ vérifier que :
