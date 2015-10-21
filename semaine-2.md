@@ -69,6 +69,8 @@ Faire deviner un chiffre en 0 et 9 en 2 tentatives.
 
 [correction Calculette](https://gist.github.com/rxlabz/9c76a3ddbbdb0b9df3c3)
 
+[correction Login-password](https://gist.github.com/rxlabz/1508411d9a7a2936b684)
+
 + Exercice login / password
 	+ Demander l'identifiant puis le mot de passe
 	+ vérifier que :
