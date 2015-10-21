@@ -14,7 +14,6 @@ function initCanvas() {
 
     crayon.strokeStyle = "rgb(0,0,0)";
 
-    listenReturn(true);
 }
 
 function areSet(args) {
@@ -130,15 +129,10 @@ function showError(msg) {
     msgBox.textContent = msg;
 }
 
-function listenReturn(listen) {
-    if (listen === false)
-        document.getElementById("input").removeEventListener("keypress", onEnterKey);
-    else
-        document.getElementById("input").addEventListener("keypress", onEnterKey);
-}
-
-function onEnterKey(e) {
-    if (e.charCode === 13)
+function onKeyPressed(e) {
+    var keycode = e.keyCode ? e.keyCode : e.which;
+    console.log('onKeyPressed...', keycode);
+    if (keycode === 13)
         execute(input.value);
 }
 

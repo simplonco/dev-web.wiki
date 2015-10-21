@@ -54,17 +54,30 @@ QR : HTML / CSS
 
 [Repl.it](http://repl.it)
 + condition
-+ égalité == === != !==
-+ comparaisons > >=
-+ et &&
-+ ou ||
+	+ égalité == === != !==
+	+ comparaisons > >=
+	+ et &&
+	+ ou ||
+
+#### Exercice
++ Faire deviner un chiffre en 0 et 9 en 2 tentatives.
+[Correction](https://gist.github.com/rxlabz/b673abaee282b66edfa6)
+
++ login / password
+Demander l'identifiant puis le mot de passe
++ vérifier que :
+	+ l'identifiant saisi a plus de 4 caractères
+	+ l'identifiant contient un @
+
+
 + blocs d'instructions
 + function
 + parametres
 + tableaux
 + boucles
 
-[Correction Devine](https://gist.github.com/rxlabz/b673abaee282b66edfa6)
+
+
 
 » fizzbuzz
 

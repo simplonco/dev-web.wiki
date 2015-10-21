@@ -51,7 +51,7 @@
 
 	<h2>Console</h2>
 
-	<input id="input" autofocus
+	<input id="input" autofocus onkeyup="onKeyPressed(event)"
 		   placeholder="Saisissez une commande, appuyez sur la touche Entrée pour l'exécuter..."
 			/>
 	<!--<button class="btn" onclick="execute(input.value)">Exécuter (touche 'Entrée')</button>-->
@@ -61,7 +61,6 @@
 	<div id="canvasbar">
 		<h2>Canevas</h2>
 		<!--<button onclick="efface()">Effacer</button>-->
-		<!--<button onclick="cancel()">Effacer</button>-->
 	</div>
 	<canvas id="feuille" width="600" height="300"></canvas>
 </div>
