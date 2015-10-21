@@ -23,31 +23,32 @@ Et pour finir
 + nombres
 + opérations mathématiques + / - *
 + chaines de caractères
-+ propriété de texte : length
-+ condition
++ String.length
++ condition » [exemple](https://gist.github.com/rxlabz/3573e6790778df5eeb02)
 
-+ [exemple de condition if/else - repl.it](https://gist.github.com/rxlabz/3573e6790778df5eeb02)
-+ Henri 4 : le programme demande la couleur du cheval blanc d'Henri 4, puis combien y a t il de 7 nains
++ Exercice : le programme demande la couleur du cheval blanc d'Henri 4, puis combien y a-t-il de 7 nains ?
 » [correction](https://gist.github.com/rxlabz/5a075775239fe0272d6e)
-+ exercices
-  + calculatrice : le programme demande :
-    + de choisir une opération (+ / - * ) ,
-    + un 1er chiffre
-    + un second chiffre
-Le programme affiche ensuite le résultat de l'operation'
 
+#### Exercices
+Calculatrice : le programme demande :
++ de choisir une opération (+ / - * ) ,
++ un 1er chiffre
++ un second chiffre
++ Le programme affiche ensuite le résultat de l'opération
 
 Dessiner c'est gagner » [Ardoise magique](http://rxlabz.com/simplon/ardoise/index.html)
 
-
 # J2
 
-QR : HTML / CSS
+Rappels & QR : HTML / CSS
++ box model : margin, padding, border
++ float et clear
++ display : block, inline, inline-block
 
-### Exercices HTML/CSS
+Exercices HTML/CSS ( maquettes, airbnb )
 
-### Scratch
-+ [Scratch online](https://scratch.mit.edu)
+#### Scratch
++ [Scratch](https://scratch.mit.edu) : initiation ludique à la programmation
 + [Scratch : mode d'emploi](http://www.rxlabz.com/simplon/scratch/ScratchNotes1.pdf)
 
 # J3
@@ -61,20 +62,21 @@ QR : HTML / CSS
 	+ typeof
 	+ isNaN( uneValeur )
 
-#### Exercice
-+ Exercice devinette chiffre
-
-Faire deviner un chiffre en 0 et 9 en 2 tentatives.
+#### Exercice Devine un chiffre
+Le programme demande de deviner un chiffre en 0 et 9 en 2 tentatives.
 [Correction](https://gist.github.com/rxlabz/b673abaee282b66edfa6)
 
-+ Exercice login / password
-	+ Demander l'identifiant puis le mot de passe
-	+ vérifier que :
-		+ l'identifiant saisi a plus de 4 caractères
-		+ l'identifiant contient un @
+#### Exercice login / password
++ Demander l'identifiant puis le mot de passe
++ vérifier que :
+	+ l'identifiant saisi a plus de 4 caractères
+	+ l'identifiant contient un @
 
 
-+ Exercice calcul mental
-	+ le programme tire au hasard une operation ( + * - ) et deux chiffres
-	+ le programme demande le resultat de l'operation à l'utilisateur » ex : "combien font 4 * 7"
-	+ vérifie si c'est juste ou pas
+#### Exercice calcul mental
++ le programme tire au hasard une opération ( + * - ) et deux chiffres
++ le programme demande le résultat de l'operation à l'utilisateur » ex : "combien font 4 * 7"
++ affiche si la réponse est juste ou fausse
+
+# J4
+
