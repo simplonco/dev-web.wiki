@@ -74,3 +74,7 @@ Faire deviner un chiffre en 0 et 9 en 2 tentatives.
 		+ l'identifiant contient un @
 
 
++ Exercice calcul mental
+	+ le programme tire au hasard une operation ( + * - ) et deux chiffres
+	+ le programme demande le resultat à l'utilisateur
+	+ vérifie si c'est juste ou pas
