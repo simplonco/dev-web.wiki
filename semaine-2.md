@@ -58,6 +58,7 @@ QR : HTML / CSS
 	+ comparaisons > >=
 	+ et &&
 	+ ou ||
+	+ typeof
 
 #### Exercice
 + Faire deviner un chiffre en 0 et 9 en 2 tentatives.
