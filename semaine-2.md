@@ -64,5 +64,7 @@ QR : HTML / CSS
 + tableaux
 + boucles
 
+[Correction Devine](https://gist.github.com/rxlabz/b673abaee282b66edfa6)
+
 » fizzbuzz
 
