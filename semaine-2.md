@@ -38,6 +38,7 @@ Calculatrice : le programme demande :
 
 Dessiner c'est gagner » [Ardoise magique](http://rxlabz.com/simplon/ardoise/index.html)
 
+
 # J2
 
 Rappels & QR : HTML / CSS
@@ -65,6 +66,10 @@ Exercices HTML/CSS ( maquettes, airbnb )
 #### Exercice Devine un chiffre
 Le programme demande de deviner un chiffre en 0 et 9 en 2 tentatives.
 [Correction](https://gist.github.com/rxlabz/b673abaee282b66edfa6)
+
+[correction Calculette](https://gist.github.com/rxlabz/9c76a3ddbbdb0b9df3c3)
+
+[correction Login-password](https://gist.github.com/rxlabz/1508411d9a7a2936b684)
 
 #### Exercice login / password
 + Demander l'identifiant puis le mot de passe
