@@ -159,11 +159,8 @@ function addition(){
 
 alert / prompt
 
-... Boucles
-```javascript
-
-
-```
+**Exercice**
+Reprendre l'exercice login/password en acceptant cette fois plusieurs paires mail/mdp et en donnant 4 essais à l'utilisateur
 
 #### Git
 
