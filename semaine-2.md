@@ -155,8 +155,12 @@ function addition(){
 
 [Exemples de fonctions - JSBin](http://jsbin.com/fujida/1/edit?js,console)
 
-**alert**  permet d'afficher une petite fenêtre avec un message
-**prompt** permet d'afficher une petite fenêtre avec un message et une zone de réponse
+#### Fonctions javascript utiles
+**alert( message )**  permet d'afficher une petite fenêtre avec un message
+
+**prompt( message )** permet d'afficher une petite fenêtre avec un message et une zone de réponse
+
+**console.log( message )** permet d'afficher un texte dans la console du navigateur
 
 **Exercice**
 Reprendre l'exercice login/password en acceptant cette fois plusieurs paires mail/mdp et en donnant 4 essais à l'utilisateur
