@@ -145,8 +145,6 @@ function ditBonjour(){
 }
 ```
 
-
-
 + paramétres
 
 ```javascript
@@ -155,9 +153,10 @@ function addition(){
 }
 ```
 
-+ renvoi
+[Exemples de fonctions - JSBin](http://jsbin.com/fujida/1/edit?js,console)
 
-alert / prompt
+**alert**  permet d'afficher une petite fenêtre avec un message
+**prompt** permet d'afficher une petite fenêtre avec un message et une zone de réponse
 
 **Exercice**
 Reprendre l'exercice login/password en acceptant cette fois plusieurs paires mail/mdp et en donnant 4 essais à l'utilisateur
