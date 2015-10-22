@@ -101,7 +101,7 @@ Le programme demande de deviner un chiffre en 0 et 9 en 2 tentatives.
 
 #### Introduction à la programmation Javascript
 
-Tableaux
+**Tableaux**
 
 + Créer un tableau
 ```html
@@ -130,17 +130,13 @@ tableauDePrenoms.push("Lili");
 
 + supprimer
 ```html
-tableauDePrenoms.splice( 2,1); // efface un
+tableauDePrenoms.splice( 2,1); // efface le troisième objets
 ```
 [Exemple](http://jsbin.com/jofiju/edit?js,console)
 
-[:book: Eloquent Javascript]
-
 [:book: Référence Array - MDN](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/Array)
 
-
-
-Fonctions
+**Fonctions**
 
 Une fonction est une liste d'instructions
 ```javascript
@@ -148,10 +144,13 @@ function ditBonjour(){
 	console.log( "bonjour" );
 }
 ```
+
+
+
 + paramétres
 
 ```javascript
-pfunction addition(){
+function addition(){
 
 }
 ```
