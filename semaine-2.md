@@ -112,13 +112,15 @@ var tableauDeTrucs = ["Jack", true, 0.2, false, 1];
 ```
 + Longueur d'un tableau
 ```html
-console.log( "nombres de prenoms " + tableauDePrenoms);
+console.log( "nombres de prenoms " + tableauDePrenoms.length);
 ```
 
 + Parcourir un tableau
  ```html
 console.log( tableauDePrenoms[0] );
+
 console.log( tableauDePrenoms[3] );
+
 console.log( tableauDePrenoms[tableauDePrenoms.length - 1] );
  ```
 + Ajouter
@@ -132,19 +134,37 @@ tableauDePrenoms.splice( 2,1); // efface un
 ```
 [Exemple](http://jsbin.com/jofiju/edit?js,console)
 
-[:book:]
+[:book: Eloquent Javascript]
 
 [:book: Référence Array - MDN](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/Array)
 
+
+
 Fonctions
+
 Une fonction est une liste d'instructions
+```javascript
+function ditBonjour(){
+	console.log( "bonjour" );
+}
+```
 + paramétres
+
+```javascript
+pfunction addition(){
+
+}
+```
+
 + renvoi
 
-+ boucles
+alert / prompt
 
-+ alert
-+ prompt
+... Boucles
+```javascript
+
+
+```
 
 #### Git
 
