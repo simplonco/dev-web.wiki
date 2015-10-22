@@ -125,7 +125,7 @@ console.log( tableauDePrenoms[tableauDePrenoms.length - 1] );
  ```
 + Ajouter
 ```html
-tableauDePrenoms.push["Lili"];
+tableauDePrenoms.push("Lili");
 ```
 
 + supprimer
