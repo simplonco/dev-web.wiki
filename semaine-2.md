@@ -229,7 +229,7 @@ for(var i = 0; i < 5 ; i++){
 [Exemple boucles](http://jsbin.com/racucu/2/edit?js,console)
 
 **Exercice calcul moyenne**
-sv
+
 Un programme demande de saisir 10 notes ( 0 à 20 ) et affiche la moyenne à la fin
 
 [Exemple JS dans une page HTML](http://jsbin.com/jigaxe/1/edit?html,outputv)
