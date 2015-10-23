@@ -36,7 +36,9 @@ Calculatrice : le programme demande :
 + un second chiffre
 + Le programme affiche ensuite le résultat de l'opération
 
-Dessiner c'est gagner » [Ardoise magique](http://rxlabz.com/simplon/ardoise/index.html)
+**Exercice Dessiner c'est gagner**
+
+[Ardoise magique](http://rxlabz.com/simplon/ardoise/index.html)
 
 # J2
 
@@ -45,7 +47,7 @@ Dessiner c'est gagner » [Ardoise magique](http://rxlabz.com/simplon/ardoise/ind
 + float et clear
 + display : block, inline, inline-block
 
-» [learnlayout](http://fr.learnlayout.com)
+» [:+1: learnlayout :fr:](http://fr.learnlayout.com)
 
 Exercices HTML/CSS ( maquettes, airbnb )
 
@@ -81,7 +83,7 @@ Le programme demande de deviner un chiffre en 0 et 9 en 2 tentatives.
 [Correction](https://gist.github.com/rxlabz/b673abaee282b66edfa6)
 
 #### Exercice Calculette J2
-[correction](https://gist.github.com/rxlabz/9c76a3ddbbdb0b9df3c3)
+[Correction](https://gist.github.com/rxlabz/9c76a3ddbbdb0b9df3c3)
 
 #### Exercice login / password
 + Demander l'identifiant puis le mot de passe
@@ -90,7 +92,7 @@ Le programme demande de deviner un chiffre en 0 et 9 en 2 tentatives.
 	+ l'identifiant contient un @
 	+ l'identifiant est "lea@gmail.com" et son mot de passe "12345"
 
-[correction Login-password](https://gist.github.com/rxlabz/1508411d9a7a2936b684)
+[correction](https://gist.github.com/rxlabz/1508411d9a7a2936b684)
 
 #### Exercice calcul mental
 + le programme tire au hasard une opération ( + * - ) et deux chiffres
@@ -152,7 +154,6 @@ function addition(){
 
 }
 ```
-
 [Exemples de fonctions - JSBin](http://jsbin.com/fujida/1/edit?js,console)
 
 #### Fonctions javascript utiles
@@ -162,12 +163,71 @@ function addition(){
 
 **console.log( message )** permet d'afficher un texte dans la console du navigateur
 
-**Exercice**
-Reprendre l'exercice login/password en acceptant cette fois plusieurs paires mail/mdp et en donnant 4 essais à l'utilisateur
-exemple : identifications valides : toto@gmail.com / 12345 ou titi@gmail.com / 54321 ...
+#### Exercice
+Reprendre l'exercice login/password en acceptant cette fois plusieurs paires mail/mdp et en donnant 4 essais à l'utilisateur.
+
+Exemple » identifications valides : toto@gmail.com / 12345 ou titi@gmail.com / 54321 ...
+
+
+#### Atom : packages
+Emmet
++ [Demo interactive](http://docs.emmet.io)
++ [:memo: Emmet Memo](http://docs.emmet.io/cheat-sheet/)
++ [:video: Tutoriel FR (13mn)](http://www.grafikart.fr/tutoriels/sublime-text-2/emmet-376)
+
+# J5
+
+#### Introduction à la programmation Javascript
+
+
++ switch / case
+```html
+switch(langue){
+	case 'fr':
+	console.log('merci');
+	break;
+
+	case 'en':
+	console.log('thanks');
+	break;
+
+	case 'es':
+	console.log('gracias');
+	break;
+
+	case 'it':
+	console.log('grazie');
+	break;
+
+	default:
+	console.log('merci');
+	break;
+}
+```
+[Exemple switch](http://jsbin.com/gequbu/1/edit?js,console)
+
+**Boucles**
+
++ while : tant que ... instructions
+``` javascript
+var compteur = 0;
+
+while( compteur < 5 ){
+	console.log("compteur " + compteur);
+}
+```
+
+
++ boucle for incrémentral
+``` javascript
+for(var i = 0; i < 5 ; i++){
+	console.log( i )
+}
+```
+
+[Exemple boucles](http://jsbin.com/racucu/2/edit?js,console)
 
 #### Git
-
 
 Initialisation d'un dossier git
 
@@ -206,14 +266,7 @@ git commit -m "encore des changements..."
 
 [:memo: Memo git :fr:](https://training.github.com/kit/downloads/fr/github-git-cheat-sheet.pdf)
 
-#### Atom : packages
-Emmet
-+ [Demo interactive](http://docs.emmet.io)
-+ [:memo: Emmet Memo](http://docs.emmet.io/cheat-sheet/)
-+ [:video: Tutoriel FR (13mn)](http://www.grafikart.fr/tutoriels/sublime-text-2/emmet-376)
-
-
 # :books: Bibliographie
-[:book: :fr: Eloquent Javascript](http://fr.eloquentjavascript.net) Le javascript de a à z
+[:book: :fr: Eloquent Javascript](http://fr.eloquentjavascript.net) Le Javascript de a à z
 
 [WTFJS :us: ](http://wtfjs.com) un comportement parfois "étrange"...
