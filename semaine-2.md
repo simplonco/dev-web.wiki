@@ -228,6 +228,9 @@ for(var i = 0; i < 5 ; i++){
 
 [Exemple boucles](http://jsbin.com/racucu/2/edit?js,console)
 
+[Exemple JS dans une page HTML](http://jsbin.com/jigaxe/1/edit?html,outputv)
+
+
 #### Git
 
 Initialisation d'un dossier git
