@@ -228,9 +228,18 @@ for(var i = 0; i < 5 ; i++){
 
 [Exemple boucles](http://jsbin.com/racucu/2/edit?js,console)
 
+**Exercice Fizzbuzz**
+le programme écrit les nombres entre 0 et 100.
++ Pour chaque multiple de 5 il écrit "buzz"
++ Pour chaque multiple de 7 il écrit "fizz"
++ Pour chaque multiple de 5 et 7 il écrit "fizzbuzz"
+
+Vous pouvez essayer d'utiliser le modulo %
+
 **Exercice calcul moyenne**
 
-Un programme demande de saisir 10 notes ( 0 à 20 ) et affiche la moyenne à la fin
+Un programme demande de saisir 10 notes ( une par une et de 0 à 20 ) et affiche la moyenne à la fin
+
 
 [Exemple JS dans une page HTML](http://jsbin.com/jigaxe/1/edit?html,outputv)
 
