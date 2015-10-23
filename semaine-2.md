@@ -214,6 +214,7 @@ var compteur = 0;
 
 while( compteur < 5 ){
 	console.log("compteur " + compteur);
+	compteur++;
 }
 ```
 
