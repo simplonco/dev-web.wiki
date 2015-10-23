@@ -10,7 +10,7 @@
 + [maquette 1 colonnes](http://ironsummitmedia.github.io/startbootstrap-1-col-portfolio/)
 + [Site basique](http://ironsummitmedia.github.io/startbootstrap-small-business/)
 
-Et pour finir reproduire au plus proche les 2 premiers blocs de [Airbnb](https://www.airbnb.fr/)
+Et pour finir reproduire au plus proche les 2 premiers blocs de la page d'accueil de [Airbnb](https://www.airbnb.fr/)
 
 ![homebnb](assets/s2_airbnb_home.png)
 
@@ -181,7 +181,7 @@ Emmet
 
 
 + switch / case
-```html
+```javascript
 switch(langue){
 	case 'fr':
 	console.log('merci');
@@ -241,7 +241,7 @@ Vous pouvez essayer d'utiliser le modulo %
 Un programme demande de saisir 10 notes ( une par une et de 0 à 20 ) et affiche la moyenne à la fin
 
 
-[Exemple JS dans une page HTML](http://jsbin.com/jigaxe/1/edit?html,outputv)
+[Exemple JS dans une page HTML](http://jsbin.com/jigaxe/1/edit?html,output)
 
 
 #### Git
@@ -269,19 +269,23 @@ $ git config --global user.email votre@mail.com
 ```
 
 #####  :octocat: Github
-[Hello Github](https://guides.github.com/activities/hello-world/)
 
-+ Récupération d'un dossier depuis Github
-+ création d'une branche locale
++ création d'un projet sur github "semaine2"
++ remote add : association de notre dossier local et le dossier github
++ push : publication de notre dossier local sur github
+
 ```bash
-git clone https://....
-git branch mesChangements
-git checkout mesChangements
-git commit -m "des changements..."
-git commit -m "encore des changements..."
+$ git remote add origin git@github.com:votreUser/semaine2.git
+$ git push -u origin master
 ```
 
-[:memo: Memo git :fr:](https://training.github.com/kit/downloads/fr/github-git-cheat-sheet.pdf)
+**Ressources Git**
+
++ [:memo: Memo git :fr:](https://training.github.com/kit/downloads/fr/github-git-cheat-sheet.pdf)
++ [Try git](https://try.github.io/levels/1/challenges/1)
++ [Hello Github](https://guides.github.com/activities/hello-world/)
+
++ [:book: Git :fr:]
 
 # :books: Bibliographie
 [:book: :fr: Eloquent Javascript](http://fr.eloquentjavascript.net) Le Javascript de a à z
