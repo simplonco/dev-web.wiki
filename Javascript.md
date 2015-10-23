@@ -165,7 +165,6 @@ while( compteur < 5 ){
 }
 ```
 
-
 + boucle for incrémentral
 ``` javascript
 for(var i = 0; i < 5 ; i++){
@@ -187,5 +186,10 @@ Vous pouvez essayer d'utiliser le modulo %
 
 Un programme demande de saisir 10 notes ( une par une et de 0 à 20 ) et affiche la moyenne à la fin
 
-
 [Exemple JS dans une page HTML](http://jsbin.com/jigaxe/1/edit?html,output)
+
+
+# :books: Bibliographie
+[:book: :fr: Eloquent Javascript](http://fr.eloquentjavascript.net) Le Javascript de a à z
+
+[WTFJS :us: ](http://wtfjs.com) un comportement parfois "étrange"...
