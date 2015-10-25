@@ -40,7 +40,7 @@ console.log();
 [Exemples](http://jsbin.com/cugice/edit?js,console)
 
 #### Exercice Devine un chiffre
-Le programme demande de deviner un chiffre en 0 et 9 en 2 tentatives.
+Le programme demande de deviner un chiffre entre 0 et 9 en 2 tentatives.
 [Correction](https://gist.github.com/rxlabz/b673abaee282b66edfa6)
 
 #### Exercice Calculette J2
