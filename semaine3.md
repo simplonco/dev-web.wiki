@@ -1,6 +1,5 @@
 # Semaine 3
 
-
 ## Objectifs
 + HTML : HTML5 et sémantique, élements formulaires
 + CSS : sélecteurs avancés & CSS3
@@ -24,7 +23,7 @@
 
 <body>
     <div id="page">
-    <!-- DIV : Aucun sens sémantique - zone géographique -->
+    <!-- DIV : Aucun sens sémantique - zone -->
 
         <header><!-- Entête de la zone considérée --></header>
         <nav><!-- Nav. principale de la page -> site --></nav>
