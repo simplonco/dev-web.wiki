@@ -9,7 +9,18 @@
 
 [Questionnaire Prog. JS](http://goo.gl/forms/Gm5TB9EMbo)
 
+#### Correction JS
+
+**Fizzbuzz**
+
+**Moyenne**
+
+**Login password avec tableaux**
+
 #### HTML
+
+
+
 
 ```html
 <!DOCTYPE HTML>
@@ -38,13 +49,9 @@
 
 [Principales balises HTML5 -PDF :fr:](https://www.vectorskin.com/wp-content/uploads/2010/09/structure_HTML5.pdf)
 
-- textarea
-- input
-- label
-- button
-
-
 #### CSS
+
+[Bonnes pratiques CSS](http://openweb.eu.org/articles/grands-principes-de-construction-moderne-de-css)
 
 ```html
 /* annule le sizing des */
