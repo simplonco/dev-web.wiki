@@ -120,20 +120,20 @@ html {
 
 #### CSS auto-découverte
 
-selector, selector » union
-selector selector » descendant
-selector > selector » immediate descendant
++ selector, selector » union
++ selector selector » descendant
++ selector > selector » immediate descendant
 
-::first-line
-::first-letter
++ ::first-line
++ ::first-letter
 
-:before
-:after
++ :before
++ :after
 
-:first-child
-:last-child
-:nth-child(n)
-:nth-last-child(n)
++ :first-child
++ :last-child
++ :nth-child(n)
++ :nth-last-child(n)
 
 #### CSS extras
 
