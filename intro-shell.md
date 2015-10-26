@@ -29,7 +29,10 @@ $ cd /home/monDossier/Documents
 **rm** permet de supprimer un fichier
 **rm -rf** permet de supprimer un dossier et son contenu
 
+**cat** vous permet d'afficher le contenu d'un fichier
+
 **mv fichier destination** permet de déplacer un fichier/dossier
+
 **cp fichier destination** permet de copier/coller un fichier/dossier
 
 

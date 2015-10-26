@@ -118,6 +118,27 @@ html {
 }
 ```
 
+#### CSS auto-découverte
+
+selector, selector » union
+selector selector » descendant
+selector > selector » immediate descendant
+
+::first-line
+::first-letter
+
+:before
+:after
+
+:first-child
+:last-child
+:nth-child(n)
+:nth-last-child(n)
+
+#### CSS extras
+
+[Entrainement sélecteurs CSS](CSS Dinner)
+
 [Bonnes pratiques CSS](http://openweb.eu.org/articles/grands-principes-de-construction-moderne-de-css)
 
 
