@@ -22,6 +22,11 @@
 + Si le mail saisi par l'utilisateur n'est pas connu, le programme lui propose de s'inscrire.
 + si l'utilisateur accepte, le programme stocke le nouveau mail, demande un mot de passe et le stocke aussi
 
+#### sites d'entrainement JS
++ [code academy](https://www.codecademy.com/fr/tracks/javascript)
++ [khan academy](https://fr.khanacademy.org/computing/computer-programming/programming)
++ [code combat](http://codecombat.com)
+
 #### HTML
 
 
@@ -54,7 +59,47 @@
 
 #### CSS
 
-[Bonnes pratiques CSS](http://openweb.eu.org/articles/grands-principes-de-construction-moderne-de-css)
+# Ajouter des styles à un document
+
+- inline
+```html
+<a href="" style="color:red;" />
+```
+
+- intégré ( embedded )
+
+```html
+<style type="text/css">
+a{
+background-color:grey; color:white
+} </style>
+```
+
+- externe
+```html
+<link rel="stylesheet" type="text/css" href="styles.css"></link>
+```
+
+
+Intégrer une feuille de style dans une autre feuille de style
+
+```
+@import "styles.css";
+ span {
+     border: medium black dashed;
+     padding: 10px;
+ }
+```
+
+- children div div div h3
+- universal *
+- .class & #id
+- selector:pseudo-class_selector » a:hover, a:link, a:visited
+- element:first-child
+- element:nth-child(2)
+
+
+:warning: pour éviter que les marges et les padding soit ajoutés à la largeur width d'un bloc
 
 ```html
 /* annule le sizing des */
@@ -66,8 +111,8 @@ html {
 }
 ```
 
-[Learn HTML/CSS](http://learn.shayhowe.com/html-css/)
-[Tips](http://wtfhtmlcss.com)
+[Bonnes pratiques CSS](http://openweb.eu.org/articles/grands-principes-de-construction-moderne-de-css)
+
 
 ## Annexes de la semaine
 
