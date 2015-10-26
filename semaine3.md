@@ -98,6 +98,13 @@ Intégrer une feuille de style dans une autre feuille de style
 - element:first-child
 - element:nth-child(2)
 
+#### Exercices
+
+**Journal et articles**
+
+Créez une home page de journal avec des liens vers 2 pages d'articles
+![schema-exo](https://www.evernote.com/l/AAF3aX3WP6BF4JiF6VaTrKzJwUzajxWSHi0B/image.png)
+
 
 :warning: pour éviter que les marges et les padding soit ajoutés à la largeur width d'un bloc
 
