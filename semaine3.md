@@ -24,7 +24,7 @@
 
 #### sites d'entrainement JS
 + [code academy](https://www.codecademy.com/fr/tracks/javascript)
-+ [khan academy](https://fr.khanacademy.org/computing/computer-programming/programming)
++ [khan academy](https://fr.khanacademy.org/computing/computer-programming/programming) (jusqu'au chapitre 'objets')
 + [code combat](http://codecombat.com)
 
 #### HTML
