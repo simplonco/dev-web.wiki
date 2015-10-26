@@ -122,7 +122,7 @@ html {
 
 + selector, selector » union
 + selector selector » descendant
-+ selector > selector » immediate descendant
++ selector > selector »  descendant immédiat
 
 + ::first-line
 + ::first-letter
