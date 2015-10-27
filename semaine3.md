@@ -252,15 +252,16 @@ html {
 **Exercice**
 
 En partant de [ce code](http://jsbin.com/dinugehera/edit?html,output),
-représentez ces notifications en ajoutant seulement des styles css, sans rien toucher dns le body
+représentez ces notifications en ajoutant seulement des styles css, sans rien toucher dans le body
 
 ![img-modele](https://www.evernote.com/l/AAH8MzSrArBBbJSlookIlDitMMhIiQvJSk8B/image.png)
 
 Icones
 + http://rxlabz.com/simplon/files/icons/icon_check_white.png
-+ http://www.rxlabz.com/simplon/files/icons/dialog-warning.png
++ http://rxlabz.com/simplon/files/icons/dialog-warning.png
 
-#### Corrections
+#### Dojo Corrections
+
 + **Calculatrice**
 
 + **Calcul mental**
@@ -281,14 +282,10 @@ Icones
 #### Git suite
 
 + Récupération d'un dossier depuis Github
-+ création d'une branche locale
-```bash
-$ cd chemin/du/dossier/où/on/veut/télécharger/le/dossier
-$ git clone https://....
-$ git branch mesChangements
-$ git checkout mesChangements
-$ git commit -m "des changements..."
-$ git commit -m "encore des changements..."
+
+```html
+$ cd chemin/dossier/de/destination
+$ git clone chemin/github/du/projet.git
 ```
 
 [:book: Contribution à un projet](https://git-scm.com/book/fr/v1/Git-distribué-Contribution-à-un-projet)
