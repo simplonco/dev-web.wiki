@@ -5,26 +5,34 @@
 + CSS : sélecteurs avancés & CSS3
 + Git : collaboration
 
+## A faire dans la semaine
+
+#### JS pour **mercredi 28/10**
+
+**Login password avec tableaux**
+
+Bonus => **proposition d'inscription si mail inconnu**
++ Si le mail saisi par l'utilisateur n'est pas connu, le programme lui propose de s'inscrire.
++ si l'utilisateur accepte, le programme stocke le nouveau mail, demande un mot de passe et le stocke aussi
+
+#### Airbnb ( cf. [semaine 2](semaine-2.md) ) à rendre sur github **vendredi 30/10**.
+
 # J1
 
 [Questionnaire Prog. JS](http://goo.gl/forms/Gm5TB9EMbo)
 
 #### Correction JS
 
-**Fizzbuzz**
+**Fizzbuzz** [correction](http://jsbin.com/quvaci/2/edit?js,output)
 
 **Moyenne**
 [correction](https://gist.github.com/anonymous/f958b7b9d32b877175a5)
 
-**Login password avec tableaux** (à préparer pour mercredi)
 
-**Login password avec tableaux + proposition de s'inscrire si mail inconnu**
-+ Si le mail saisi par l'utilisateur n'est pas connu, le programme lui propose de s'inscrire.
-+ si l'utilisateur accepte, le programme stocke le nouveau mail, demande un mot de passe et le stocke aussi
 
 #### sites d'entrainement JS
 + [code academy](https://www.codecademy.com/fr/tracks/javascript)
-+ [khan academy](https://fr.khanacademy.org/computing/computer-programming/programming) (jusqu'au chapitre 'objets')
++ [khan academy ](https://fr.khanacademy.org/computing/computer-programming/programming) (jusqu'au chapitre 'objets')
 + [code combat](http://codecombat.com)
 
 #### HTML
@@ -33,29 +41,32 @@
 ```html
 <!DOCTYPE HTML>
 <html>
-
 <head>
         <title>Titre principal de la page</title>
         <meta charset="utf-8">
         <meta name="description" content="165c. uniques">
 </head>
-
 <body>
-    <div id="page">
-    <!-- DIV : Aucun sens sémantique - zone -->
-
+    <section>
         <header><!-- Entête de la zone considérée --></header>
         <nav><!-- Nav. principale de la page -> site --></nav>
-        <aside><!-- Les à-cotés de la page --></aside>
-        <article><!-- Contenu textuel de la page --></article>
-        <footer><!-- Pied-de-page de la page -> site --></footer>
+        <article>
+            <header>Titre de l'article</header>
+            <section>
 
-    </div>
+            </section>
+            <aside>Annexes</aside>
+        </article>
+        <footer><!-- Pied-de-page de la page -> site --></footer>
+    </section>
 </body>
 </html>
 ```
+[:memo: HTML5 : Nouveaux éléments de section, article, header, footer, aside, nav - Alsacréations :fr:](http://www.alsacreations.com/article/lire/1376-html5-section-article-nav-header-footer-aside.html)
 
-[Principales balises HTML5 -PDF :fr:](https://www.vectorskin.com/wp-content/uploads/2010/09/structure_HTML5.pdf)
+[HTML5 : quel tag choisir ? :us: ](http://html5doctor.com/downloads/h5d-sectioning-flowchart.png)
+
+[:memo: Exemple de structuration HTML5 - PDF :fr: ](https://www.vectorskin.com/wp-content/uploads/2010/09/structure_HTML5.pdf)
 
 #### CSS
 
@@ -67,7 +78,6 @@
 ```
 
 - intégré ( embedded )
-
 ```html
 <style type="text/css">
 a{
@@ -81,22 +91,14 @@ background-color:grey; color:white
 ```
 
 
-Intégrer une feuille de style dans une autre feuille de style
-
-```
+- externe : importer une feuille de style dans une autre feuille de style
+```css
 @import "styles.css";
  span {
      border: medium black dashed;
      padding: 10px;
  }
 ```
-
-- children div div div h3
-- universal *
-- .class & #id
-- selector:pseudo-class_selector » a:hover, a:link, a:visited
-- element:first-child
-- element:nth-child(2)
 
 #### Exercices
 
@@ -105,7 +107,52 @@ Intégrer une feuille de style dans une autre feuille de style
 Créez une home page de journal avec des liens vers 2 pages d'articles
 ![schema-exo](https://www.evernote.com/l/AAF3aX3WP6BF4JiF6VaTrKzJwUzajxWSHi0B/image.png)
 
+# J2
 
+#### Formulaire
+
+[Les principales balises de formulaire - JSBin ](http://jsbin.com/taxayo/6/edit?html,output)
++ form
++ fieldset / legend
++ input
+  + type text
+  + type radio
+  + type check
+  + type email color date [... voir liste complète](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input)
++ textarea
++ select
+
+[ Style de formulaire - Exemple :us: ](https://24ways.org/2009/have-a-field-day-with-html5-forms)
+
+
+#### Récupération des données d'un formulaire en javascript
+
+```javascript
+var form = document.getElementbyId("monFormulaire");
+console.log("nom " + form.nom.value);
+```
+
+#### CSS positionnement
+
+Comme expliqué [ici]() il y a 4 types de positionnement en CSS :
++ **static** : c'est le type de positionnement par défaut qu'on utilise depuis le début
+
+Les 3 autres positionnement utilisent 4 nouvelles propriétés : left, right, top, bottom.
+
+![TRBL](http://help.adobe.com/fr_FR/FlashPlatform/reference/actionscript/3/images/rectangle.jpg)
+
++ **relative** : position TRBL par rapport à la position qu'il devrait occuper
++ **absolute** : TRBL par rapport à son plus proche parent positionné en relative, fixed ou absolute ( ou body s'il n'y en a aucun)
+
+[Exemple 1](http://alistapart.com/d/css-positioning-101/example_e.html)
+[Exemple 2](http://alistapart.com/d/css-positioning-101/example_f.html)
+
++ **fixed** : position TRBL par rapport à l'écran ( viewport ), ne bouge pas en cas de scrolling. Il n'a pas d'incident sur son entourage.
+
+Ces positionnements peuvent vous amener à devoir gérer :
+- la profondeur ou ordre d'affichage [**z-index** :memo: :fr:](http://www.alsacreations.com/astuce/lire/84-comment-fonctionne-la-proprit-css-z-index.html) : la plus grande valeur est au 1er plan; et ne fonctionne qu'avec des objets positionnés en fixed, relative ou absolute.
+
+#### CSS TIPS
 :warning: pour éviter que les marges et les padding soit ajoutés à la largeur width d'un bloc
 
 ```html
@@ -117,12 +164,12 @@ html {
   box-sizing: inherit;
 }
 ```
-
+[les 30 principaux sélecteurs CSS](http://code.tutsplus.com/fr/tutorials/the-30-css-selectors-you-must-memorize--net-16048)
 #### CSS auto-découverte
 
-+ selector, selector » union
-+ selector selector » descendant
-+ selector > selector »  descendant immédiat
++ h1, h2 » **union** : appliquer une même règle à plusieurs sélecteurs
++ .boite .item » **descendant** : appliquer une règle à des descendants
++ .header > h1 » **descendant immédiat**
 
 + ::first-line
 + ::first-letter
@@ -141,6 +188,9 @@ html {
 
 [Bonnes pratiques CSS](http://openweb.eu.org/articles/grands-principes-de-construction-moderne-de-css)
 
+[Unités de mesure](http://outils-css.aliasdmc.fr/unites-de-longueurs-css.php)
+
+#### Correction exercice calcul mental
 
 ## Annexes de la semaine
 
