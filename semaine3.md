@@ -124,6 +124,14 @@ Créez une home page de journal avec des liens vers 2 pages d'articles
 
 [ Style de formulaire - Exemple :us: ](https://24ways.org/2009/have-a-field-day-with-html5-forms)
 
+#### Exercice login/password avec un formulaire HTML
+Créez un formulaire contenant 2 champs :
++ identifiant
++ mot de passe
+
+( données attendues : toto@gmail.com / 12345 )
+
+Afficher, dans la console navigateur ou dans la page, 'Bienvenue" ou "Erreur" en fonction des données saisies
 
 #### Récupération des données d'un formulaire en javascript
 
