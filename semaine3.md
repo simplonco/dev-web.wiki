@@ -3,7 +3,6 @@
 ## Objectifs
 + HTML : HTML5 et sémantique, élements formulaires
 + CSS : sélecteurs avancés & CSS3
-+ Git : collaboration
 
 ## A faire dans la semaine
 
@@ -30,7 +29,7 @@ Bonus => **proposition d'inscription si mail inconnu**
 
 
 
-#### sites d'entrainement JS
+#### Sites d'entrainement JS
 + [code academy](https://www.codecademy.com/fr/tracks/javascript)
 + [khan academy ](https://fr.khanacademy.org/computing/computer-programming/programming) (jusqu'au chapitre 'objets')
 + [code combat](http://codecombat.com)
@@ -151,28 +150,28 @@ Les 3 autres positionnement utilisent 4 nouvelles propriétés : left, right, to
 
 ![TRBL](http://help.adobe.com/fr_FR/FlashPlatform/reference/actionscript/3/images/rectangle.jpg)
 
-+ **relative** : position TRBL par rapport à la position qu'il devrait occuper ( en général par paire )
++ **relative** : position TRBL par rapport à **la position qu'un objet devrait occuper si il était en position static**
 + **absolute** : TRBL par rapport à son plus proche parent positionné en relative, fixed ou absolute ( ou body s'il n'y en a aucun)
 
 [Exemple 1](http://alistapart.com/d/css-positioning-101/example_e.html)
 [Exemple 2](http://alistapart.com/d/css-positioning-101/example_f.html)
 
-+ **fixed** : position TRBL par rapport à l'écran ( viewport ), ne bouge pas en cas de scrolling. Il n'a pas d'incident sur son entourage.
++ **fixed** : position TRBL par rapport à l'écran ( viewport ), ne bouge pas en cas de scrolling. Il n'a pas d'incidence sur son entourage.
 
 Ces positionnements peuvent vous amener à devoir gérer :
 - la profondeur ou ordre d'affichage [**z-index** :memo: :fr:](http://www.alsacreations.com/astuce/lire/84-comment-fonctionne-la-proprit-css-z-index.html) : la plus grande valeur est au 1er plan; et ne fonctionne qu'avec des objets positionnés en fixed, relative ou absolute.
 
-Exemple de position relative
-
+**Exemple de position relative**
+Le carré bleu est positionné en *relative* » left:100px
 ![exemple relative](https://www.evernote.com/l/AAG8OtnG8BpLxpkNRDi82ybNV7ANi56nts8B/image.png)
 
-Exemple de position absolute ( sans width, height nin border )
+Exemple de position absolute : deux div imbriquées sans width, height ni border )
 
 ![exemple relative](https://www.evernote.com/l/AAE3u0LMJhlHiaRDUt-nRfh2ALzgXNDiHs4B/image.png)
 
+[:memo: Bon tour d'horizon détaillé du positionnement via float, display et position](http://learn.shayhowe.com/html-css/positioning-content/)
 
-
-[:memo: bon article CSS position :us: ](http://alistapart.com/article/css-positioning-101)
+[:memo: Bon article sur les positions CSS :us: ](http://alistapart.com/article/css-positioning-101)
 
 
 #### CSS TIPS
@@ -217,25 +216,79 @@ html {
 
 [Unités de mesure](http://outils-css.aliasdmc.fr/unites-de-longueurs-css.php)
 
-#### Correction exercice calcul mental
+# J3
 
-## Annexes de la semaine
+:warning: vérification tout le monde est inscrit au groupe simplon-lyon sur github
+
+#### CSS colors
++ hexadecimal #FFAA00
++ rgb( 1, 0.5, 0) » red green blue
++ rgba( 255, 160, 0, 0.3) » red green blue alpha(=opacité)
++ hsl(60,100%,100%) » hue saturation light » teinte saturation luminosité
+	+ hue R0 V120 B240
+	+ 100% = saturation max » 0 équivaut à un niveau de gris
+	+ 100% = luminosité max, 0 = noir
++ hsla( 60,100%,100%, 0.5 )
+
+**Opacité** : >= 0 && <= 1
+
+```html
+	opacity : 0.3;
+```
+:warning: mal géré par [vieux navigateurs](https://developer.mozilla.org/fr/docs/Web/CSS/opacity)
+
+[Référence color MDN :fr:](https://developer.mozilla.org/fr/docs/Web/CSS/color_value)
+#### CSS background
+
++ background-color
++ background-color transparent
++ background-image : url("...")
++ background-repeat » no-repeat, repeat,repeat-x, repeat-y
++ background-position » 1. décalage horizontal / 2.vertical || left top / right top / ...
+	+ pour centrer : 50%
+
+**raccourci** »»»  background : #color url("...") 50% no-repeat
+
+**Exercice**
+
+En partant de [ce code](http://jsbin.com/dinugehera/edit?html,output),
+représentez ces notifications en ajoutant seulement des styles css, sans rien toucher dns le body
+
+![img-modele](https://www.evernote.com/l/AAH8MzSrArBBbJSlookIlDitMMhIiQvJSk8B/image.png)
+
+Icones
++ http://rxlabz.com/simplon/files/icons/icon_check_white.png
++ http://www.rxlabz.com/simplon/files/icons/dialog-warning.png
+
+#### Corrections
++ **Calculatrice**
+
++ **Calcul mental**
+
++ **Password login tableaux**
+
++ **Password login Form**
+
+# Annexes de la semaine
 
 #### Scratch :cat:
 + [Scratch](https://scratch.mit.edu) : initiation ludique à la programmation
 + [Scratch : mode d'emploi](http://www.rxlabz.com/simplon/scratch/ScratchNotes1.pdf)
 
+#### Videos
+[:tv: Témoignage et conseil d'une dev junior](https://www.youtube.com/watch?v=B22o_yeDE_s)
 
 #### Git suite
 
 + Récupération d'un dossier depuis Github
 + création d'une branche locale
 ```bash
-git clone https://....
-git branch mesChangements
-git checkout mesChangements
-git commit -m "des changements..."
-git commit -m "encore des changements..."
+$ cd chemin/du/dossier/où/on/veut/télécharger/le/dossier
+$ git clone https://....
+$ git branch mesChangements
+$ git checkout mesChangements
+$ git commit -m "des changements..."
+$ git commit -m "encore des changements..."
 ```
 
 [:book: Contribution à un projet](https://git-scm.com/book/fr/v1/Git-distribué-Contribution-à-un-projet)
