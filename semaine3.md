@@ -163,9 +163,11 @@ Ces positionnements peuvent vous amener à devoir gérer :
 - la profondeur ou ordre d'affichage [**z-index** :memo: :fr:](http://www.alsacreations.com/astuce/lire/84-comment-fonctionne-la-proprit-css-z-index.html) : la plus grande valeur est au 1er plan; et ne fonctionne qu'avec des objets positionnés en fixed, relative ou absolute.
 
 Exemple de position relative
+
 ![exemple relative](https://www.evernote.com/l/AAG8OtnG8BpLxpkNRDi82ybNV7ANi56nts8B/image.png)
 
 Exemple de position absolute ( sans width, height nin border )
+
 ![exemple relative](https://www.evernote.com/l/AAE3u0LMJhlHiaRDUt-nRfh2ALzgXNDiHs4B/image.png)
 
 
