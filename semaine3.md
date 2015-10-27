@@ -144,7 +144,7 @@ Affichez, dans la console navigateur ou dans la page, 'Bienvenue" ou "Erreur" en
 
 #### CSS positionnement
 
-Comme expliqué [ici]() il y a 4 types de positionnement en CSS :
+Comme expliqué [ici](http://fr.learnlayout.com) il y a 4 types de positionnement en CSS :
 + **static** : c'est le type de positionnement par défaut qu'on utilise depuis le début
 
 Les 3 autres positionnement utilisent 4 nouvelles propriétés : left, right, top, bottom.
@@ -201,7 +201,7 @@ html {
 
 #### CSS extras
 
-[Entrainement sélecteurs CSS](CSS Dinner)
+[Entrainement sélecteurs CSS](http://flukeout.github.io)
 
 [Bonnes pratiques CSS](http://openweb.eu.org/articles/grands-principes-de-construction-moderne-de-css)
 
