@@ -131,7 +131,7 @@ Créez un formulaire contenant 2 champs :
 
 ( données attendues : toto@gmail.com / 12345 )
 
-Afficher, dans la console navigateur ou dans la page, 'Bienvenue" ou "Erreur" en fonction des données saisies
+Affichez, dans la console navigateur ou dans la page, 'Bienvenue" ou "Erreur" en fonction des données saisies
 
 #### Récupération des données d'un formulaire en javascript
 
