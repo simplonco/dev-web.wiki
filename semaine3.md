@@ -124,6 +124,14 @@ Créez une home page de journal avec des liens vers 2 pages d'articles
 
 [ Style de formulaire - Exemple :us: ](https://24ways.org/2009/have-a-field-day-with-html5-forms)
 
+
+#### Récupération des données d'un formulaire en javascript
+
+```javascript
+var form = document.getElementbyId("monFormulaire");
+console.log("nom " + form.nom.value);
+```
+
 #### Exercice login/password avec un formulaire HTML
 Créez un formulaire contenant 2 champs :
 + identifiant
@@ -133,12 +141,6 @@ Créez un formulaire contenant 2 champs :
 
 Affichez, dans la console navigateur ou dans la page, 'Bienvenue" ou "Erreur" en fonction des données saisies
 
-#### Récupération des données d'un formulaire en javascript
-
-```javascript
-var form = document.getElementbyId("monFormulaire");
-console.log("nom " + form.nom.value);
-```
 
 #### CSS positionnement
 
@@ -149,7 +151,7 @@ Les 3 autres positionnement utilisent 4 nouvelles propriétés : left, right, to
 
 ![TRBL](http://help.adobe.com/fr_FR/FlashPlatform/reference/actionscript/3/images/rectangle.jpg)
 
-+ **relative** : position TRBL par rapport à la position qu'il devrait occuper
++ **relative** : position TRBL par rapport à la position qu'il devrait occuper ( en général par paire )
 + **absolute** : TRBL par rapport à son plus proche parent positionné en relative, fixed ou absolute ( ou body s'il n'y en a aucun)
 
 [Exemple 1](http://alistapart.com/d/css-positioning-101/example_e.html)
@@ -159,6 +161,9 @@ Les 3 autres positionnement utilisent 4 nouvelles propriétés : left, right, to
 
 Ces positionnements peuvent vous amener à devoir gérer :
 - la profondeur ou ordre d'affichage [**z-index** :memo: :fr:](http://www.alsacreations.com/astuce/lire/84-comment-fonctionne-la-proprit-css-z-index.html) : la plus grande valeur est au 1er plan; et ne fonctionne qu'avec des objets positionnés en fixed, relative ou absolute.
+
+[:memo: CSS position 101 :us: ](http://alistapart.com/article/css-positioning-101)
+
 
 #### CSS TIPS
 :warning: pour éviter que les marges et les padding soit ajoutés à la largeur width d'un bloc
@@ -172,8 +177,10 @@ html {
   box-sizing: inherit;
 }
 ```
-[les 30 principaux sélecteurs CSS](http://code.tutsplus.com/fr/tutorials/the-30-css-selectors-you-must-memorize--net-16048)
+
 #### CSS auto-découverte
+
++ overflow : visible, hidden, scroll
 
 + h1, h2 » **union** : appliquer une même règle à plusieurs sélecteurs
 + .boite .item » **descendant** : appliquer une règle à des descendants
@@ -189,6 +196,8 @@ html {
 + :last-child
 + :nth-child(n)
 + :nth-last-child(n)
+
+[les 30 principaux sélecteurs CSS](http://code.tutsplus.com/fr/tutorials/the-30-css-selectors-you-must-memorize--net-16048)
 
 #### CSS extras
 
