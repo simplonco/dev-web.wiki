@@ -284,6 +284,26 @@ Icones
 
 + **Password login tableaux**
 
+# J4
+
+## JS : Pratiquer
+
+**Modérateur**
+
+![moderateur-img](https://www.evernote.com/l/AAHESRlpdc1LOJpm0Q50g5N0-H68u_9dy44B/image.png)
+
+Le programme supprime les smileys d'un texte saisi
+
+[ » Code de base](http://jsbin.com/rayuvohidi/1/edit?html,js,output)
+
+Quand l'utilisateur appuie sur "Modérer" tout texte saisi dans la textArea
+apparait dans la #result-box avec chaque smiley remplaçé par un '--'
+
+**calculatrice HTML/JS**
+Version avec interface graphique ( button html )
+
+![screen calculette](https://www.evernote.com/l/AAEAS5tq6IxCMoGKxWWkYUUoxeye6qLZ_C8B/image.png)
+
 # Annexes de la semaine
 
 #### Scratch :cat:
