@@ -222,7 +222,7 @@ html {
 
 #### CSS colors
 + hexadecimal #FFAA00
-+ rgb( 1, 0.5, 0) » red green blue
++ rgb( 255, 160, 0) » red green blue
 + rgba( 255, 160, 0, 0.3) » red green blue alpha(=opacité)
 + hsl(60,100%,100%) » hue saturation light » teinte saturation luminosité
 	+ hue R0 V120 B240
@@ -266,9 +266,9 @@ Icones
 
 + **Calcul mental**
 
-+ **Password login tableaux**
-
 + **Password login Form**
+
++ **Password login tableaux**
 
 # Annexes de la semaine
 
