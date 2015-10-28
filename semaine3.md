@@ -337,6 +337,6 @@ $ cd chemin/dossier/de/destination
 $ git clone chemin/github/du/projet.git
 ```
 
-[:book: Contribution à un projet](https://git-scm.com/book/fr/v1/Git-distribué-Contribution-à-un-projet)
+[:book: Contribution à un projet :fr: ](https://git-scm.com/book/fr/v1/Git-distribué-Contribution-à-un-projet)
 
-[Hello Github](https://guides.github.com/activities/hello-world/)
+[:book: Hello Github :us:](https://guides.github.com/activities/hello-world/)
