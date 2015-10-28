@@ -260,7 +260,7 @@ Icones
 + http://rxlabz.com/simplon/files/icons/icon_check_white.png
 + http://rxlabz.com/simplon/files/icons/dialog-warning.png
 
-
+[**Correction notifs css**](http://jsbin.com/rejara/edit?html,output)
 
 #### Webdesign / CSS awards
 
@@ -271,6 +271,7 @@ Icones
 + http://www.csswinner.com/winners
 
 
+#### Questionnaire
 [Votre avis sur la formation](http://goo.gl/forms/7NKqYfkLsS)
 
 #### Dojo Corrections
