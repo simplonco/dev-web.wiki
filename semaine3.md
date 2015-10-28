@@ -286,6 +286,8 @@ Icones
 
 # J4
 
+Prenez le temps de relire le support des semaines 1/2/3
+
 ### HTML/CSS : Pratiquer
 
 **Nouvelle version de votre CV**
