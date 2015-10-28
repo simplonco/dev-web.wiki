@@ -261,6 +261,16 @@ Icones
 + http://rxlabz.com/simplon/files/icons/dialog-warning.png
 
 
+
+#### Webdesign / CSS awards
+
++ http://www.awwwards.com/
++ http://www.thefwa.com/
++ http://www.cssdesignawards.com/
++ https://www.thebestdesigns.com/
++ http://www.csswinner.com/winners
+
+
 [Votre avis sur la formation](http://goo.gl/forms/7NKqYfkLsS)
 
 #### Dojo Corrections
