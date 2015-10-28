@@ -321,6 +321,9 @@ Version avec interface graphique ( button html )
 
 » permet des opérations à deux termes / facteurs : 5 + 4 , 11 * 57, 134 / 12...
 
+
+A voir aussi [Code wars](http://www.codewars.com), un autre site pratiquer le JS
+
 # Annexes de la semaine
 
 #### Scratch :cat:

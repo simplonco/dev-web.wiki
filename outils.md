@@ -33,3 +33,10 @@ Utiles pour tester quelque chose rapidement, partager un bout de code, le sauveg
 [Emojis ](http://www.emoji-cheat-sheet.com)
 
 
+# JS
+
+#### Sites d'entrainement JS
++ [code academy](https://www.codecademy.com/fr/tracks/javascript)
++ [khan academy ](https://fr.khanacademy.org/computing/computer-programming/programming) (jusqu'au chapitre 'objets')
++ [code combat](http://codecombat.com)
++ [code wars](http://codewars.com)
