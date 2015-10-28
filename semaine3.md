@@ -286,7 +286,19 @@ Icones
 
 # J4
 
-## JS : Pratiquer
+### HTML/CSS : Pratiquer
+
+**Nouvelle version de votre CV**
+
+**Reproduire au plus proche la page d'accueil de http://acme-world.com**
+
+![captyre-acme](https://www.evernote.com/l/AAETnNTLnt5M758O3QhLgDMog3UFlO6GedAB/image.png)
+
++ effet de survol sur bouton
+
+**Reproduire au plus proche la page de contact COMPLETE http://acme-world.com/contacts**
+
+### JS : Pratiquer
 
 **Modérateur**
 
@@ -300,9 +312,12 @@ Quand l'utilisateur appuie sur "Modérer" tout texte saisi dans la textArea
 apparait dans la #result-box avec chaque smiley remplaçé par un '--'
 
 **calculatrice HTML/JS**
+
 Version avec interface graphique ( button html )
 
 ![screen calculette](https://www.evernote.com/l/AAEAS5tq6IxCMoGKxWWkYUUoxeye6qLZ_C8B/image.png)
+
+» permet des opérations à deux termes / facteurs : 5 + 4 , 11 * 57, 134 / 12...
 
 # Annexes de la semaine
 
