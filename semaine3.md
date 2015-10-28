@@ -222,7 +222,7 @@ html {
 
 #### CSS colors
 + hexadecimal #FFAA00
-+ rgb( 255, 160, 0) » red green blue » pour chaque couleur une valeur de à à 255
++ rgb( 255, 160, 0) » red green blue » pour chaque couleur une valeur de 0 à 255
 + rgba( 255, 160, 0, 0.3) » red green blue alpha(=opacité)
 + hsl(60,100%,100%) » hue saturation light » teinte saturation luminosité
 	+ hue R0 V120 B240
@@ -259,6 +259,9 @@ représentez ces notifications en ajoutant seulement des styles css, sans rien t
 Icones
 + http://rxlabz.com/simplon/files/icons/icon_check_white.png
 + http://rxlabz.com/simplon/files/icons/dialog-warning.png
+
+
+[Votre avis sur la formation](http://goo.gl/forms/7NKqYfkLsS)
 
 #### Dojo Corrections
 
