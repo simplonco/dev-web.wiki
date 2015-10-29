@@ -39,14 +39,17 @@ console.log();
 
 [Exemples](http://jsbin.com/cugice/edit?js,console)
 
-#### Exercice Devine un chiffre
+**Exercice Devine un chiffre**
+
 Le programme demande de deviner un chiffre entre 0 et 9 en 2 tentatives.
 [Correction](https://gist.github.com/rxlabz/b673abaee282b66edfa6)
 
-#### Exercice Calculette J2
+**Exercice Calculette J2**
+
 [Correction](https://gist.github.com/rxlabz/9c76a3ddbbdb0b9df3c3)
 
-#### Exercice login / password
+**Exercice login / password**
+
 + Demander l'identifiant puis le mot de passe
 + vérifier que :
 	+ l'identifiant saisi a plus de 4 caractères
@@ -55,13 +58,14 @@ Le programme demande de deviner un chiffre entre 0 et 9 en 2 tentatives.
 
 [correction](https://gist.github.com/rxlabz/1508411d9a7a2936b684)
 
-#### Exercice calcul mental
+**Exercice calcul mental**
+
 + le programme tire au hasard une opération ( + * - ) et deux chiffres
 + le programme demande le résultat de l'opération à l'utilisateur » ex : "combien font 4 * 7"
 + affiche si la réponse est juste ou fausse
 
 
-**Tableaux**
+#### Tableaux
 
 + Créer un tableau
 ```html
