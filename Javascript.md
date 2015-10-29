@@ -30,9 +30,18 @@ console.log();
 + inégalité !==
 + comparaisons > >= < <=
 + Opérateurs logiques
-	+ ET && `(age > 18) && (age < 65)`
+	+ ET && `(age > 18) && (age < 65)` » si age
 	+ OU ||`(age < 18) || (age > 65)`
 + [typeof](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Opérateurs/L_opérateur_typeof)
+il arrive parfois d'avoir besoin de vérifier si une variable contient un texte un nombre, ou autre chose encore.
+```javascript
+if( typeof uneVariable === "string" ){
+	// instructions executées si uneVariable contient bien un texte
+} else if( typeof uneVariable === "number" ){
+	// instructions executées si uneVariable contient bien un nombre
+}
+```
+
 + :warning: Attention aux conversions Texte-Nombre
 	+ [Référence Number - MDN](https://developer.mozilla.org/fr-FR/docs/Web/JavaScript/Reference/Global_Objects/Number)
 	+ [NaN » Not A Number](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/NaN) [isNaN](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/isNaN)

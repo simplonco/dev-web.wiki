@@ -288,7 +288,7 @@ Icones
 
 # J4
 
-Cette journée est destinée à revoir les points abordés qui restent obscurs et/ou qui demandent d'être revus.
+Cette journée est destinée à revoir les points abordés qui restent obscurs et/ou qui demandent à être revus.
 
 Pour ceux qui ont envie de nouveaux défis, voilà quelques pistes HTML/CSS et JS.
 
@@ -323,6 +323,10 @@ Version avec interface graphique ( button html )
 ![screen calculette](https://www.evernote.com/l/AAEAS5tq6IxCMoGKxWWkYUUoxeye6qLZ_C8B/image.png)
 
 » permet des opérations à deux termes / facteurs : 5 + 4 , 11 * 57, 134 / 12...
+
+# J5
+
+![thanks](https://media0.giphy.com/media/FyH83LEK2hytq/200.gif)
 
 # Annexes de la semaine
 
