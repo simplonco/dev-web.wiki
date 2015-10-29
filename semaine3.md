@@ -274,7 +274,7 @@ Icones
 #### Questionnaire
 [Votre avis sur la formation](http://goo.gl/forms/7NKqYfkLsS)
 
-#### Dojo Corrections
+#### Corrections JS / Dojo
 
 + **Calculatrice**
 
@@ -283,6 +283,8 @@ Icones
 + **Password login Form**
 
 + **Password login tableaux**
+
++ **numberToRoman**
 
 # J4
 
@@ -293,10 +295,9 @@ Prenez le temps de relire le support des semaines 1/2/3
 **Nouvelle version de votre CV**
 
 **Reproduire au plus proche la page d'accueil de http://acme-world.com**
++ notez l'effet de survol sur les principaux boutons du menu » essayez de les refaire : d'abord sans, puis avec l'animation
 
 ![captyre-acme](https://www.evernote.com/l/AAETnNTLnt5M758O3QhLgDMog3UFlO6GedAB/image.png)
-
-+ effet de survol sur bouton
 
 **Reproduire au plus proche la page de contact COMPLETE http://acme-world.com/contacts**
 
@@ -320,8 +321,6 @@ Version avec interface graphique ( button html )
 ![screen calculette](https://www.evernote.com/l/AAEAS5tq6IxCMoGKxWWkYUUoxeye6qLZ_C8B/image.png)
 
 » permet des opérations à deux termes / facteurs : 5 + 4 , 11 * 57, 134 / 12...
-
-Et s'il en faut encore, un autre site pratiquer le JS, bien plus difficile : [Code wars](http://www.codewars.com)
 
 # Annexes de la semaine
 
