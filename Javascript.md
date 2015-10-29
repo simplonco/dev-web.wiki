@@ -108,8 +108,9 @@ function ditBonjour(){
 + paramétres
 
 ```javascript
-function addition(){
-
+function addition(valeur1 , valeur2){
+	var resultat = valeur1 + valeur2;
+	console.log('resultat : ' + resultat );
 }
 ```
 [Exemples de fonctions - JSBin](http://jsbin.com/fujida/1/edit?js,console)
@@ -120,6 +121,7 @@ function addition(){
 **prompt( message )** permet d'afficher une petite fenêtre avec un message et une zone de réponse
 
 **console.log( message )** permet d'afficher un texte dans la console du navigateur
+» message que se laisse le développeur  en phase de développement pour obtenir des informations sur le déroulement du programme
 
 #### Exercice
 Reprendre l'exercice login/password en acceptant cette fois plusieurs paires mail/mdp et en donnant 4 essais à l'utilisateur.
@@ -182,12 +184,55 @@ le programme écrit les nombres entre 0 et 100.
 
 Vous pouvez essayer d'utiliser le modulo %
 
+[correction](http://jsbin.com/quvaci/2/edit?js,output)
+
+
 **Exercice calcul moyenne**
 
 Un programme demande de saisir 10 notes ( une par une et de 0 à 20 ) et affiche la moyenne à la fin
 
+[correction](https://gist.github.com/anonymous/f958b7b9d32b877175a5)
+
+#### HTML/CSS/JS
+
 [Exemple JS dans une page HTML](http://jsbin.com/jigaxe/1/edit?html,output)
 
+#### Récupération des données d'un formulaire en javascript
+
+```javascript
+var form = document.getElementbyId("monFormulaire");
+console.log("nom " + form.nom.value);
+```
+
+#### Exercice login/password avec un formulaire HTML
+Créez un formulaire contenant 2 champs :
++ identifiant
++ mot de passe
+
+( données attendues : toto@gmail.com / 12345 )
+
+Affichez, dans la console navigateur ou dans la page, 'Bienvenue" ou "Erreur" en fonction des données saisies
+
+#### Défis
+
+**Modérateur**
+
+![moderateur-img](https://www.evernote.com/l/AAHESRlpdc1LOJpm0Q50g5N0-H68u_9dy44B/image.png)
+
+Le programme supprime les smileys d'un texte saisi
+
+[ » Code de base](http://jsbin.com/rayuvohidi/1/edit?html,js,output)
+
+Quand l'utilisateur appuie sur "Modérer" tout texte saisi dans la textArea
+apparait dans la #result-box avec chaque smiley remplaçé par un '--'
+
+**calculatrice HTML/JS**
+
+Version avec interface graphique ( button html )
+
+![screen calculette](https://www.evernote.com/l/AAEAS5tq6IxCMoGKxWWkYUUoxeye6qLZ_C8B/image.png)
+
+» permet des opérations à deux termes / facteurs : 5 + 4 , 11 * 57, 134 / 12...
 
 # :books: Bibliographie
 [:book: :fr: Eloquent Javascript](http://fr.eloquentjavascript.net) Le Javascript de a à z
