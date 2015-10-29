@@ -288,6 +288,10 @@ Icones
 
 # J4
 
+Cette journée est destinée à revoir les points abordés qui restent obscurs et/ou qui demandent d'être revus.
+
+Pour ceux qui ont envie de nouveaux défis, voilà quelques pistes HTML/CSS et JS.
+
 ### HTML/CSS : Pratiquer
 
 **Nouvelle version de votre CV**
