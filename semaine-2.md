@@ -285,7 +285,7 @@ $ git push -u origin master
 + [Try git](https://try.github.io/levels/1/challenges/1)
 + [Hello Github](https://guides.github.com/activities/hello-world/)
 
-+ [:book: Git :fr:]
++ [:book: Git :fr:](https://git-scm.com/book/fr/v1)
 
 # :books: Bibliographie
 [:book: :fr: Eloquent Javascript](http://fr.eloquentjavascript.net) Le Javascript de a à z
