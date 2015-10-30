@@ -1,4 +1,6 @@
-[Semaine 1](https://github.com/Simplon-lyon/dev-web/wiki/semaine-1) : HTML / CSS
+Support Simplon-Lyon Promo 1
+
+[Semaine 1](https://github.com/Simplon-lyon/dev-web/wiki/semaine-1) : HTML / CSS & Bash
 
 [Semaine 2](https://github.com/Simplon-lyon/dev-web/wiki/semaine-2) : Intro JS & Git
 
