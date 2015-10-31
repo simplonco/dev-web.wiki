@@ -24,7 +24,7 @@ Pour initialiser le suivi git d'un dossier de votre machine,
 Pour créer une sauvegarde / un *commit* il faut d'abord ajouter
 les fichiers ayant été modifiés, et que l'on souhaite intégrer à la sauvegarde.
 
-`git add .` permet de d'ajouter tous les fichiers modifiés à la sauvegarde.'
+`git add .` permet de d'ajouter tous les fichiers modifiés à la sauvegarde.
 ```bash
 $ git add fichier1.html fichier2.js
 $ git add .
@@ -43,7 +43,7 @@ $ git commit -m "message de commit"
 $ git log
 ```
 
-## Attacher un github distant à un dossier git local
+## Attacher un :octocat: github distant à un dossier git local
 
 ```bash
 $ git remote add origin https://github.com.../projet.git
@@ -60,13 +60,13 @@ Pour supprimer l'origin de la config
 $ git remote rm origin
 ```
 
-## Envoyer une nouvelle version sur Github
+## Envoyer une nouvelle version sur Github :octocat:
 
 ```bash
 $ git push -u origin master
 ```
 
-## Récupérer une nouvelle version depuis Github
+## Récupérer une nouvelle version depuis Github :octocat:
 
 Si le dossier a été modifié sur github, vous devez mettre à jour votre version locale,
 avant d'envoyer vos nouvelles modifications.
@@ -82,7 +82,7 @@ mais il arrive que des conflits apparaissent. Dans ces cas, Git nous donne la po
 de choisir quelles modifications garder, entre celle définies dans l'origin distant et celles
  de notre version locale.
 
-## Importer un dossier depuis github
+## Importer un dossier depuis github :octocat:
 
 ```bash
 $ git clone https://github.com/.../nomProjet.git
