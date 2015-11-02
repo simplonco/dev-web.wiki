@@ -58,8 +58,6 @@ nouveau ocmposant html5 pour gérer de façons précises les images responsives
 
 [:memo: Contrôle vidéo html/js - détaillé :fr:](https://zestedesavoir.com/tutoriels/449/les-balises-audio-et-video-en-html5/)
 
-[:memo: MDN : Utilisation audio et video :fr:](https://developer.mozilla.org/fr/docs/Web/HTML/Utilisation_d'audio_et_video_en_HTML5)
-
 ### Unités de mesures en CSS
 
 [:memo: Les unités de mesure CSS :fr:](http://www.w3.org/Style/Examples/007/units.fr.html)
