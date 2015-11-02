@@ -11,11 +11,16 @@
 
 **Mise en ligne du README.md** : Ajouter un readme.md dans vos rendus github
 
-**Création des groupes de 6 pour projet exploration/restitution**
+**Lancement du projet exploration/restitution**
+
+Par groupe de 6 :
+ + étudiez le thème proposé
+ + créez un site de 3 pages minimums
+ + préparer un atelier d'initiation pour le autres groupes
 
 Thèmes :
-+ SVG
-+ Canvas
++ SVG : Céline, Teddy, Nikita, Irina, Charline, Elodie
++ Canvas : Yohan, Adeline, Vincent, Jimmy
 + Position Flex
 + Transitions / Animations
 
