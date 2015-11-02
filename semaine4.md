@@ -1,9 +1,9 @@
 # Semaine 4
 
 ## Objectifs
-+ JS : solidifier les bases et approfondir
++ JS : solidifier les bases et pratiquer
 + HTML / CSS
-+ Git : solidifier bases + branches
++ Git : solidifier bases + branches et/ou collaboration
 
 # J1
 
