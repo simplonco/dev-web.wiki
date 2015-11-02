@@ -24,11 +24,11 @@ Git est un gestionnaire de version principalement utilisé en ligne de commande 
 Pour créer une sauvegarde / un *commit* il faut d'abord ajouter
 les fichiers ayant été modifiés, et que l'on souhaite intégrer à la sauvegarde.
 
-`git add .` permet de d'ajouter tous les fichiers modifiés à la sauvegarde.
 ```bash
 $ git add fichier1.html fichier2.js
 $ git add .
 ```
+Notez que `git add .` permet de d'ajouter tous les fichiers modifiés à la sauvegarde.
 
 Pour effectuer la sauvegarde, on utilise la commande *commit*,
 en précisant que l'on souhaite ajouter une description de la sauvegarde
