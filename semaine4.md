@@ -64,10 +64,11 @@ Thèmes :
 + rem » root em (2013)
 + vw vh » 1/100 largeur/hauteur écran
 + vmin vmax » plus petit ou plus grand de vw ou vh
+
 [:memo: quelle unité de mesure pour quel besoin :us:](http://thenewcode.com/775/Which-CSS-Measurements-To-Use-When)
 
 ### présentations airbnb
 
 # Annexes
 
-#### Trello : gestionnaire de tâches collaboratif
+#### [Trello](http://trello.com) : gestionnaire de tâches collaboratif
