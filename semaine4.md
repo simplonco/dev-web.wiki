@@ -9,9 +9,9 @@
 
 **Tour de table**
 
-**Mise en ligne du README.md** : Ajouter un readme.md dans vos dossiers de rebdu
+**Mise en ligne du README.md** : Ajouter un readme.md dans vos rendus github
 
-**Création des groupes de 6 pour projet site/tuto/restitution**
+**Création des groupes de 6 pour projet exploration/restitution**
 
 Thèmes :
 + SVG
