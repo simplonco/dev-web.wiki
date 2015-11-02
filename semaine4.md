@@ -50,11 +50,15 @@ Thèmes :
 #### audio / video
 
 [:memo: Alsacréations Video :fr:](http://www.alsacreations.com/article/lire/1125-introduction-balise-video-html5-mp4-h264-webm-ogg-theora.html)
+
 [:memo: Open Classrooms : Audio / Video :fr:](https://openclassrooms.com/courses/apprenez-a-creer-votre-site-web-avec-html5-et-css3/la-video-et-l-audio)
+
 [:memo: Contrôle audio/vidéo html/js - détaillé :fr:](http://www.puce-et-media.com/laudio-video-en-html5/)
+
 [:memo: MDN : Utilisation audio et video :fr:](https://developer.mozilla.org/fr/docs/Web/HTML/Utilisation_d'audio_et_video_en_HTML5)
 
 ### Unités de mesures en CSS
+
 [:memo: Les unités de mesure CSS :fr:](http://www.w3.org/Style/Examples/007/units.fr.html)
 + em / fonction de la taille de la police
 + rem » root em (2013)
