@@ -42,6 +42,7 @@ Thèmes :
 + srcSet / sizes
 
 [< picture >](http://www.html5rocks.com/en/tutorials/responsive/picture-element/)
+nouveau ocmposant html5 pour gérer de façons précises les images responsives
 
 **»» Gimp** application de retouche photo
 
@@ -54,6 +55,8 @@ Thèmes :
 [:memo: Open Classrooms : Audio / Video :fr:](https://openclassrooms.com/courses/apprenez-a-creer-votre-site-web-avec-html5-et-css3/la-video-et-l-audio)
 
 [:memo: Contrôle audio/vidéo html/js - détaillé :fr:](http://www.puce-et-media.com/laudio-video-en-html5/)
+
+[:memo: Contrôle vidéo html/js - détaillé :fr:](https://zestedesavoir.com/tutoriels/449/les-balises-audio-et-video-en-html5/)
 
 [:memo: MDN : Utilisation audio et video :fr:](https://developer.mozilla.org/fr/docs/Web/HTML/Utilisation_d'audio_et_video_en_HTML5)
 
