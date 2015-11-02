@@ -3,6 +3,8 @@
 Git est un gestionnaire de version principalement utilisé en ligne de commande (CLI - Command Line Interface).
 + [:book: Git :fr:](https://git-scm.com/book/fr/v1)
 
++ [Bon tutos :us:](https://www.atlassian.com/git/tutorials/setting-up-a-repository/git-init)
+
 ## Initialiser le suivi git pour un dossier local
 + ouvrez le terminal et déplacez vous jusqu'au dossier que vous souhaitez initialiser
 + initialisez

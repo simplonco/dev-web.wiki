@@ -1,9 +1,9 @@
 # Semaine 4
 
 ## Objectifs
-+ JS : solidifier les bases et pratiquer
-+ HTML / CSS
-+ Git : solidifier bases + branches et/ou collaboration
++ JS : consolider les bases et pratiquer
++ HTML / CSS : Intégration de médias
++ Git : consolider les bases + branches et/ou collaboration
 
 # J1
 
@@ -19,12 +19,51 @@ Par groupe de 6 :
  + préparer un atelier d'initiation pour le autres groupes
 
 Thèmes :
-+ SVG : Céline, Teddy, Nikita, Irina, Charline, Elodie
-+ Canvas : Yohan, Adeline, Vincent, Jimmy, Benoit, Amel
-+ Position Flex : Séverin, Chloé, Thierry, Emmanuelle, Samuel, Antoine
-+ Transitions / Animations : Sephora, Angelo, Lina, Jérôme, David, Michèle
++ **SVG** : Céline, Teddy, Nikita, Irina, Charline, Elodie
++ **Canvas** : Yohan, Adeline, Vincent, Jimmy, Benoit, Amel
++ **Position Flex** : Séverin, Chloé, Thierry, Emmanuelle, Samuel, Antoine
++ **Transitions / Animations CSS** : Sephora, Angelo, Lina, Jérôme, David, Michèle
 
 **Correction / live code / pratique JS**
 
 [**Questionnaire compréhension S1/S2/S3**](http://goo.gl/forms/rLuYeVL2Ld)
 
+# J2
+
+**Préparation entretien individuel pour S5 J1&2**
+
+## Gestion des médias en HTML
+
+#### Image <img ...>
++ **src** :warning: toujours en chemin relatif !!!
+	+ format : jpg, png, gif, svg
++ width / height » px || %
++ alt » texte alternatif
++ srcSet / sizes
+
+[< picture >](http://www.html5rocks.com/en/tutorials/responsive/picture-element/)
+
+**»» Gimp** application de retouche photo
+
+**»» Inscape** application de dessin vectoriel
+
+#### audio / video
+
+[:memo: Alsacréations Video :fr:](http://www.alsacreations.com/article/lire/1125-introduction-balise-video-html5-mp4-h264-webm-ogg-theora.html)
+[:memo: Open Classrooms : Audio / Video :fr:](https://openclassrooms.com/courses/apprenez-a-creer-votre-site-web-avec-html5-et-css3/la-video-et-l-audio)
+[:memo: Contrôle audio/vidéo html/js - détaillé :fr:](http://www.puce-et-media.com/laudio-video-en-html5/)
+[:memo: MDN : Utilisation audio et video :fr:](https://developer.mozilla.org/fr/docs/Web/HTML/Utilisation_d'audio_et_video_en_HTML5)
+
+### Unités de mesures en CSS
+[:memo: Les unités de mesure CSS :fr:](http://www.w3.org/Style/Examples/007/units.fr.html)
++ em / fonction de la taille de la police
++ rem » root em (2013)
++ vw vh » 1/100 largeur/hauteur écran
++ vmin vmax » plus petit ou plus grand de vw ou vh
+[:memo: quelle unité de mesure pour quel besoin :us:](http://thenewcode.com/775/Which-CSS-Measurements-To-Use-When)
+
+### présentations airbnb
+
+# Annexes
+
+#### Trello : gestionnaire de tâches collaboratif
