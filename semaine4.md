@@ -45,8 +45,11 @@ Thèmes :
 nouveau ocmposant html5 pour gérer de façons précises les images responsives
 
 **»» Gimp** application de retouche photo
+```bash
+sudo apt-get install gimp
+```
 
-**»» Inscape** application de dessin vectoriel
+**»» Inkscape** application de dessin vectoriel
 
 #### audio / video
 
