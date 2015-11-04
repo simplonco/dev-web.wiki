@@ -5,6 +5,14 @@ Git est un gestionnaire de version principalement utilisé en ligne de commande 
 
 + [Bon tutos :us:](https://www.atlassian.com/git/tutorials/setting-up-a-repository/git-init)
 
+
+## Configurer l'utilisateur git
+Avant d'utiliser git on doit le configurer pour qu'il associe notre nom et notre mail à nos sauvegardes
+```bash
+$ git config --global user.name "votreNom"
+$ git config --global user.email votre@mail.com
+```
+
 ## Initialiser le suivi git pour un dossier local
 + ouvrez le terminal et déplacez vous jusqu'au dossier que vous souhaitez initialiser
 + initialisez
@@ -45,13 +53,8 @@ $ git commit -m "message de commit"
 $ git log
 ```
 
-## Attacher un :octocat: github distant à un dossier git local
 
-Avant de se connecter à Github, il faut configurer le nom et le user de l'utilisateur
-```bash
-$ git config --global user.name "votreNom"
-$ git config --global user.email votre@mail.com
-```
+## Attacher un :octocat: github distant à un dossier git local
 
 ```bash
 $ git remote add origin https://github.com.../projet.git
