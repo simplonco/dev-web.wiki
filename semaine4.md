@@ -64,11 +64,11 @@ sudo apt-get install gimp
 
 ### [présentations airbnb](rendu1)
 
-# J3
+# J3 en autonomie
 
 **Pratique JS**
 
-Pour le groupe "consolidation", je conseille, dans l'ordre et en mode dojo :
+Pour le groupe "consolidation", je me permets de vous conseiller, dans l'ordre et en mode dojo :
 - fizzbuzz
 - moyenne
 - numberToRoman
@@ -76,11 +76,13 @@ Pour le groupe "consolidation", je conseille, dans l'ordre et en mode dojo :
 
 Pour le reste, vous avez de quoi faire je pense :)
 
+# J4
+
+# Survol de scratch : 1h
+
 # Annexes
 
 ### Unités de mesures en CSS
-
-
 
 [:memo: Les unités de mesure CSS :fr:](http://www.w3.org/Style/Examples/007/units.fr.html)
 + em / fonction de la taille de la police

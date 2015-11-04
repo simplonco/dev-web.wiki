@@ -47,6 +47,12 @@ $ git log
 
 ## Attacher un :octocat: github distant à un dossier git local
 
+Avant de se connecter à Github, il faut configurer le nom et le user de l'utilisateur
+```bash
+$ git config --global user.name "votreNom"
+$ git config --global user.email votre@mail.com
+```
+
 ```bash
 $ git remote add origin https://github.com.../projet.git
 ```
