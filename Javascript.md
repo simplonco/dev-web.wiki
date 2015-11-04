@@ -10,6 +10,8 @@
 + Exercice : le programme demande la couleur du cheval blanc d'Henri 4, puis combien y a-t-il de 7 nains ?
 » [correction](https://gist.github.com/rxlabz/5a075775239fe0272d6e)
 
+![Schema Henri IV](https://www.evernote.com/l/AAE_ew09fhxGjYCEqfiYZk1Y3RLeuGivHWoB/image.png)
+
 #### Exercices
 Calculatrice : le programme demande :
 + de choisir une opération (+ / - * ) ,
