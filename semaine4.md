@@ -76,10 +76,6 @@ Pour le groupe "consolidation", je me permets de vous conseiller, dans l'ordre e
 
 Pour le reste, vous avez de quoi faire je pense :)
 
-# J4
-
-# Survol de scratch : 1h
-
 # Annexes
 
 ### Unités de mesures en CSS
