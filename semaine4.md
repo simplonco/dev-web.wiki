@@ -61,7 +61,26 @@ sudo apt-get install gimp
 
 [:memo: Contrôle vidéo html/js - détaillé :fr:](https://zestedesavoir.com/tutoriels/449/les-balises-audio-et-video-en-html5/)
 
+
+### [présentations airbnb](rendu1)
+
+# J3
+
+**Pratique JS**
+
+Pour le groupe "consolidation", je conseille, dans l'ordre et en mode dojo :
+- fizzbuzz
+- moyenne
+- numberToRoman
+- calculette HTML
+
+Pour le reste, vous avez de quoi faire je pense :)
+
+# Annexes
+
 ### Unités de mesures en CSS
+
+
 
 [:memo: Les unités de mesure CSS :fr:](http://www.w3.org/Style/Examples/007/units.fr.html)
 + em / fonction de la taille de la police
@@ -71,8 +90,5 @@ sudo apt-get install gimp
 
 [:memo: quelle unité de mesure pour quel besoin :us:](http://thenewcode.com/775/Which-CSS-Measurements-To-Use-When)
 
-### présentations airbnb
-
-# Annexes
 
 #### [Trello](http://trello.com) : gestionnaire de tâches collaboratif
