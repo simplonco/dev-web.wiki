@@ -90,11 +90,12 @@ Pour le reste, vous avez de quoi faire je pense :)
 
 # Annexes
 
+[le JS pour les chats](http://jsforcats.com)
+
+[les CSS pour les chats](https://robots.thoughtbot.com/basic-css-selectors-explained-with-cats)
+
+![miaou](http://i.huffpost.com/gadgets/slideshows/303212/slide_303212_2573048_free.gif)
+
 que serait le web sans les :cat:
-
-http://jsforcats.com
-
-https://robots.thoughtbot.com/basic-css-selectors-explained-with-cats
-
 
 
