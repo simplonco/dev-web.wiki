@@ -78,7 +78,7 @@ Pour le reste, vous avez de quoi faire je pense :)
 
 # J4
 
-**trello.com**
+#### [Trello](http://trello.com) : gestionnaire de tâches collaboratif
 
 **Survol Scratch**
 
@@ -90,15 +90,11 @@ Pour le reste, vous avez de quoi faire je pense :)
 
 # Annexes
 
-### Unités de mesures en CSS
+que serait le web sans les :cat:
 
-[:memo: Les unités de mesure CSS :fr:](http://www.w3.org/Style/Examples/007/units.fr.html)
-+ em / fonction de la taille de la police
-+ rem » root em (2013)
-+ vw vh » 1/100 largeur/hauteur écran
-+ vmin vmax » plus petit ou plus grand de vw ou vh
+http://jsforcats.com
 
-[:memo: quelle unité de mesure pour quel besoin :us:](http://thenewcode.com/775/Which-CSS-Measurements-To-Use-When)
+https://robots.thoughtbot.com/basic-css-selectors-explained-with-cats
 
 
-#### [Trello](http://trello.com) : gestionnaire de tâches collaboratif
+
