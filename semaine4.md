@@ -76,6 +76,18 @@ Pour le groupe "consolidation", je me permets de vous conseiller, dans l'ordre e
 
 Pour le reste, vous avez de quoi faire je pense :)
 
+# J4
+
+**trello.com**
+
+**Survol Scratch**
+
+#### JS Dojo
+
+# J5
+
+![friday](https://averagenobodies.files.wordpress.com/2014/05/the-big-lebowski-dancing-o.gif)
+
 # Annexes
 
 ### Unités de mesures en CSS

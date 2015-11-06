@@ -8,7 +8,9 @@
 + condition » [exemple](https://gist.github.com/rxlabz/3573e6790778df5eeb02)
 
 + Exercice : le programme demande la couleur du cheval blanc d'Henri 4, puis combien y a-t-il de 7 nains ?
-» [correction](https://gist.github.com/rxlabz/5a075775239fe0272d6e)
+» [correction JSBin](http://jsbin.com/sikupuwoko/1/edit?js)
+
+» [correction repl.it](https://gist.github.com/rxlabz/5a075775239fe0272d6e)
 
 ![Schema Henri IV](https://www.evernote.com/l/AAE_ew09fhxGjYCEqfiYZk1Y3RLeuGivHWoB/image.png)
 
