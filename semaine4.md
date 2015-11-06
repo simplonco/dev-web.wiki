@@ -90,6 +90,8 @@ Pour le reste, vous avez de quoi faire je pense :)
 
 # Annexes
 
+![miaouuu](http://jsforcats.com/images/customers5.jpg)
+
 [le JS pour les chats](http://jsforcats.com)
 
 [les CSS pour les chats](https://robots.thoughtbot.com/basic-css-selectors-explained-with-cats)
