@@ -82,7 +82,7 @@ Pour le reste, vous avez de quoi faire je pense :)
 
 **Survol Scratch**
 
-#### JS Dojo
+**Pratique JS**
 
 # J5
 
