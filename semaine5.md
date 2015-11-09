@@ -30,14 +30,14 @@
 **String**
 + indexOf( elementRecherche ): renvoie la position
 + substring( positionPremierCaractere, limiteNonIncluse ): renvoie la sous chaine correspondante
-+ split( char ) [exemple]()
++ split( char ) [exemple](http://jsbin.com/miketegiqu/edit?js)
 
 **Array**
 
 + monTableau.push(items)
 + monTableau.pop()
 + monTableau.shift()
-+ monTableau.unshift( elements ) [exemples](http://jsbin.com/miketegiqu/edit?js)
++ monTableau.unshift( elements )
 
 #### Paramètres de fonctions
 
