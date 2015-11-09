@@ -24,7 +24,6 @@
 + monTableau.pop()
 + monTableau.shift()
 + monTableau.unshift( elements )
-+ monTableau.shift()
 
 #### Paramètres de fonctions
 

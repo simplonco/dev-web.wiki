@@ -42,7 +42,7 @@ Thèmes :
 + srcSet / sizes
 
 [< picture >](http://www.html5rocks.com/en/tutorials/responsive/picture-element/)
-nouveau ocmposant html5 pour gérer de façons précises les images responsives
+nouveau composant html5 pour gérer de façons précises les images responsives
 
 **»» Gimp** application de retouche photo
 ```bash
