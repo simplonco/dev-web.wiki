@@ -8,7 +8,20 @@
 #### JS
 + rappels : conditions, boucles, tableaux
 
-+ ( operateur ternaire )
++ ( operateur ternaire ) 
+[exemples](http://jsbin.com/xuhereyucu/1/edit?js)
+
+**exemples**
+
+[Boucles lettres](http://jsbin.com/sezuniruwo/8/edit?js)
+
+[pyramides #](http://jsbin.com/lazetepefo/1/edit?js,console)
+
+[pyramides numérique](http://jsbin.com/cozoralaqu/1/edit?js,console)
+
+[pyramides lettre](http://jsbin.com/cefegibiwi/1/edit?js,console)
+
+[exercice : nom & mails](http://jsbin.com/cabigemiyu/edit?js)
 
 ## Fonctions et méthodes
 
@@ -17,14 +30,14 @@
 **String**
 + indexOf( elementRecherche ): renvoie la position
 + substring( positionPremierCaractere, limiteNonIncluse ): renvoie la sous chaine correspondante
-+ split( char )
++ split( char ) [exemple]()
 
 **Array**
 
 + monTableau.push(items)
 + monTableau.pop()
 + monTableau.shift()
-+ monTableau.unshift( elements )
++ monTableau.unshift( elements ) [exemples](http://jsbin.com/miketegiqu/edit?js)
 
 #### Paramètres de fonctions
 
