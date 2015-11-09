@@ -16,6 +16,7 @@
 
 **String**
 + indexOf( elementRecherche ): renvoie la position
++ substring( depart, limiteNonIncluse ): renvoie la sous chaine correspondante
 + split( char )
 
 **Array**
