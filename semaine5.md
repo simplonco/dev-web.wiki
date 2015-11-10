@@ -84,6 +84,8 @@ A chaque réponse juste, le score de l'utilisateur augmente et le programme tire
 S'il se trompe, ou qu'il répond à toutes les questions,
 le programme lui indique son score dans une alerte.
 
+#### Devine un nombre entre 1 et 100
+Cette fois on a autant de chances que nécessaire !
 
 
 ## Scope / Portée de variable
