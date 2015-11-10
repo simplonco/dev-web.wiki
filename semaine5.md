@@ -79,8 +79,8 @@ console.log( utilisateur.nom );
 
 
 #### [Henri IV 2 : le retour](http://jsbin.com/fucirixiru/1/edit?js,output)
-Le programme pose 5 questions tirées aléatoirement.
-A chaque réponse juste, le score de l'utilisateur augmente.
+Le programme pose une question tirée aléatoirement parmi les 4 proposées.
+A chaque réponse juste, le score de l'utilisateur augmente et le programme tire une autre question ( jamais 2 fois la même).
 S'il se trompe, ou qu'il répond à toutes les questions,
 le programme lui indique son score dans une alerte.
 
