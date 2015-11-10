@@ -73,6 +73,19 @@ console.log( utilisateur.nom );
 
 ```
 
+## J2
+
+#### refaire anciens exercices en utilisant des fonctions, des boucles...
+
+
+#### [Henri IV 2 : le retour](http://jsbin.com/fucirixiru/1/edit?js,output)
+Le programme pose 5 questions tirées aléatoirement.
+A chaque réponse juste, le score de l'utilisateur augmente.
+S'il se trompe, ou qu'il répond à toutes les questions,
+le programme lui indique son score dans une alerte.
+
+
+
 ## Scope / Portée de variable
 
 Si une variable est déclarée en dehors de toute fonction, elle est *globale*. Tous les scripts de la page peuvent y accéder.
