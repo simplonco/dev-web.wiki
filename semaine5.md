@@ -73,6 +73,25 @@ console.log( utilisateur.nom );
 
 ```
 
+#### Exercice
+Une page HTML contient un formulaire constitué de 3 champs :
+- prenom
+- nom
+- ville
+
+Au chargement de la page, on veut pré-remplir les champs du formulaires avec les données d'un objet JS
+
+```javascript
+var user = {
+	prenom:'bob',
+	nom:'Dupont',
+	age:34
+};
+
+```
+
+Le formulaire propose un bouton *Update* qui affiche dans la console l'objet avec les valeurs modifiées dans les champs du formulaire.
+
 ## J2
 
 #### refaire anciens exercices en utilisant des fonctions, des boucles...
