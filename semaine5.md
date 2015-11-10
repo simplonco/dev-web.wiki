@@ -64,7 +64,8 @@ function ditBonjour( prenom ){
 }
 
 function addition(a,b){
-	console.log( "resultat " + a + b );
+	var resultat = a + b;
+	console.log( "resultat " + resultat );
 }
 
 ```
