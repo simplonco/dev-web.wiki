@@ -56,7 +56,7 @@ function ditBonjour(){
 #### Fonctions et paramètres/arguments
 
 Une fonction peut parfois avoir besoin d'informations particulières pour pouvoir fonctionner
-( exemple : les formations de l'ardoise magique').
+( exemple : les fonctions de l'[ardoise magique](http://rxlabz.com/simplon/ardoise)').
 
 ```javascript
 function ditBonjour( prenom ){
@@ -77,7 +77,8 @@ function addition(a,b){
 
 ## Object
 
-Object permet de créer des *objets* possédant plusieurs propriétés nommées
+Les Object permettent de créer des *entités* possédant des propriétés nommées.
+Chaque propriétés peut contenir n'importe quelle sorte de données ( chaines de caractères, nombres, tableaux, object ...).
 
 ```javascript
 var utilisateur = { nom:"Dupont", prenom:"Luc" };
@@ -96,8 +97,7 @@ utilisateur.nom
 utilisateur["nom"]
 ```
 
-Pour parcourir toutes les propriétés d'un Object on peut utiliser une variante de la boucle for :
-
+Pour parcourir toutes les propriétés d'un Object on peut utiliser une variante de la boucle **for** :
 ```javascript
 
 for( var propriete in utilisateur){
@@ -118,12 +118,12 @@ Au chargement de la page, on veut pré-remplir les champs du formulaires avec le
 var user = {
 	prenom:'bob',
 	nom:'Dupont',
-	age:34
+	ville:75001
 };
 
 ```
 
-Le formulaire propose un bouton *Update* qui affiche dans la console l'objet avec les nouvelles valeurs modifiées dans les champs du formulaire.
+Le formulaire propose un bouton *Update* qui affiche, dans la console, l'objet modifié avec les valeurs saisies dans les champs du formulaire.
 
 ## J2
 
@@ -139,36 +139,33 @@ le programme lui indique son score dans une alerte.
 #### Devine un nombre entre 1 et 100
 Cette fois on a autant de chances que nécessaire !
 
-## Scope / Portée de variable
+#### Scope / Portée de variable
 
 Si une variable est déclarée en dehors de toute fonction, elle est *globale*. Tous les scripts de la page peuvent y accéder.
 Si elle est déclarée dans une fonction, elle n'existe que dans le bloc de la fonction.
 
 [Exemple](http://jsbin.com/lewufuroqi/2/edit?js,console,output)
 
-## DOM / JS
+#### DOM / JS
 
 **document.getElementById("elementId")** » renvoie l'objet HTML qui a l'id demandé ( unique )
 
 [modification de styles css via js](http://jsbin.com/cepewicavi/edit?html,output)
+
 [exemple d'animation en js](http://jsbin.com/faqudahaga/1/edit?html,output)
-
-**document.getElementByClass("className")** »
-
-**document.getElementByTag("elementId")**
 
 ## J3
 
 ![carlton](https://33.media.tumblr.com/82a98ba71d60495ae0789aa876429f7f/tumblr_n0cpp9fflP1sia4voo1_400.gif)
 
-[:movie: The zen of javascript ](https://www.youtube.com/watch?v=QHs55-5FzgA) - 26mn:us:
-Conf pour une approche zen des étrangetés du JS, même des développeurs expérimentés sont surpris par le JS.
+[:tv: The zen of javascript ](https://www.youtube.com/watch?v=QHs55-5FzgA) - 26mn:us:
+Conf pour une approche zen des étrangetés du JS ( comme quoi même les développeurs expérimentés sont surpris par le JS ).
 
 Le Javascript pourquoi et comment faire :
-- des sites web animés et interactifs => [CreateJS](http://www.createjs.com):multimedia / [GreenSock](https://greensock.com/gsap) : animation
+- des sites web animés et interactifs => [CreateJS](http://www.createjs.com) : multimedia / [GreenSock](https://greensock.com/gsap) : animation
 - des applications webs => [Vue.js](http://vuejs.org) [React](https://facebook.github.io/react/) / [Angular](https://angularjs.org)
 - des jeux web, voire mobile et bureau  => [Phaser](http://phaser.io)
-- des applications mobiles : [Phonegap](http://phonegap.com) / [Ionic](http://ionicframework.com)
+- des applications mobiles Phonegap => [Phonegap](http://phonegap.com) / [Ionic](http://ionicframework.com)
 - des serveurs ou des applications en lignes de commande => [NodeJS](https://nodejs.org/en/)
 - des applications de bureau => Exemple Atom => développé avec [Electron](http://electron.atom.io)
 
@@ -190,6 +187,10 @@ permettant la manipulation/modification du document.
 
 #### Manipulation du DOM
 
+**document.getElementByClass("className")** »
+
+**document.getElementByTag("elementId")**
+
 **Création dynamique d'élements HTML**
 
 Créer et ajouter un élément HTML
@@ -203,7 +204,6 @@ maListe.appendChild(li);
 [Exemple](http://jsbin.com/zudasejeza/2/edit?html,js,output)
 
 **[Ajout / suppression de classes CSS](http://jsbin.com/biwofireye/edit?html,css,js,output)**
-
 
 **Exercices**
 
