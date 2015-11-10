@@ -27,25 +27,41 @@
 
 #### Exemples
 
-**String**
+#### [String](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/String)
 + indexOf( elementRecherche ): renvoie la position
 + substring( positionPremierCaractere, limiteNonIncluse ): renvoie la sous chaine correspondante
 + split( char ) [exemple](http://jsbin.com/miketegiqu/edit?js)
 
-**Array**
+=> [Référence MDN](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/String)
+
+#### [Array](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/Array)
 
 + monTableau.push(items)
 + monTableau.pop()
 + monTableau.shift()
 + monTableau.unshift( elements )
 
-#### Paramètres de fonctions
+=> [Référence MDN](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/Array)
+
+#### Déclarer ses propres fonctions
+
+Les fonctions permettent de définir des blocs d'instructions, le plus souvent définie par un nom.
 
 ```javascript
-function donneSalutation( prenom ){
+function ditBonjour(){
+	alert("Bonjour");
+}
+```
+
+#### Fonctions et paramètres/arguments
+
+Une fonction peut parfois avoir besoin d'informations particulières pour pouvoir fonctionner
+( exemple : les formations de l'ardoise magique').
+
+```javascript
+function ditBonjour( prenom ){
 	console.log( "Salut " + prenom );
 }
-
 
 function addition(a,b){
 	console.log( "resultat " + a + b );
@@ -55,13 +71,12 @@ function addition(a,b){
 
 #### Fonctions avec valeurs renvoyées
 
-+ function
-+ function avec paramètres
+
 + function avec valeur renvoyée
 
 ## Object
 
-Object permet de créer des objets possédant plusieurs propriétés nommées
+Object permet de créer des *objets* possédant plusieurs propriétés nommées
 
 ```javascript
 var utilisateur = { nom:"Dupont", prenom:"Luc" };
@@ -70,6 +85,23 @@ console.log( utilisateur.prenom );
 
 utilisateur.nom = "Martin";
 console.log( utilisateur.nom );
+```
+
+Pour accéder à une propriété d'objet
+
+```javascript
+utilisateur.nom
+// ou
+utilisateur["nom"]
+```
+
+Pour parcourir toutes les propriétés d'un Object on peut utiliser une variante de la boucle for :
+
+```javascript
+
+for( var propriete in utilisateur){
+	console.log( propriete + ' : ' + utilisateur[proprieté]);
+}
 
 ```
 
@@ -90,7 +122,7 @@ var user = {
 
 ```
 
-Le formulaire propose un bouton *Update* qui affiche dans la console l'objet avec les valeurs modifiées dans les champs du formulaire.
+Le formulaire propose un bouton *Update* qui affiche dans la console l'objet avec les nouvelles valeurs modifiées dans les champs du formulaire.
 
 ## J2
 
@@ -106,11 +138,12 @@ le programme lui indique son score dans une alerte.
 #### Devine un nombre entre 1 et 100
 Cette fois on a autant de chances que nécessaire !
 
-
 ## Scope / Portée de variable
 
 Si une variable est déclarée en dehors de toute fonction, elle est *globale*. Tous les scripts de la page peuvent y accéder.
- Si elle est déclarée dans une
+Si elle est déclarée dans une fonction, elle n'existe que dans le bloc de la fonction.
+
+[Exemple](http://jsbin.com/lewufuroqi/2/edit?js,console,output)
 
 ## DOM / JS
 
@@ -125,15 +158,63 @@ Si une variable est déclarée en dehors de toute fonction, elle est *globale*. 
 
 ## J3
 
+![carlton](https://33.media.tumblr.com/82a98ba71d60495ae0789aa876429f7f/tumblr_n0cpp9fflP1sia4voo1_400.gif)
+
 [:movie: The zen of javascript ](https://www.youtube.com/watch?v=QHs55-5FzgA) - 26mn:us:
 Conf pour une approche zen des étrangetés du JS, même des développeurs expérimentés sont surpris par le JS.
 
-![carlton](https://33.media.tumblr.com/82a98ba71d60495ae0789aa876429f7f/tumblr_n0cpp9fflP1sia4voo1_400.gif)
+Le Javascript pourquoi et comment faire :
+- des sites web animés et interactifs => [CreateJS](http://www.createjs.com):multimedia / [GreenSock](https://greensock.com/gsap) : animation
+- des applications webs => [Vue.js](http://vuejs.org) [React](https://facebook.github.io/react/) / [Angular](https://angularjs.org)
+- des jeux web, voire mobile et bureau  => [Phaser](http://phaser.io)
+- des applications mobiles : [Phonegap](http://phonegap.com) / [Ionic](http://ionicframework.com)
+- des serveurs ou des applications en lignes de commande => [NodeJS](https://nodejs.org/en/)
+- des applications de bureau => Exemple Atom => développé avec [Electron](http://electron.atom.io)
 
 ## J4
 
-#### Ajout / suppression de class
+#### Object
 
-+ modifier un objet
-+ ajouter un objet
-+ supprimer un objet
+Exemples : Ecole, Rectangle, Jeu
+
+#### Le DOM
+
+Le [DOM](https://developer.mozilla.org/fr/docs/Web/JavaScript/JavaScript_technologies_overview) - *Document Object Model* est en quelque sorte une représentation JS d'un document HTML.
+Cette représentation offre une **API** - Application Programming Interface -
+permettant la manipulation/modification du document.
+
+[Manipulation du HTML en JS ](https://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javascript/manipuler-le-code-html-partie-1-2) - OpenClassroom
+
+[What is the DOM?](https://css-tricks.com/dom/)
+
+#### Manipulation du DOM
+
+**Création dynamique d'élements HTML**
+
+Créer et ajouter un élément HTML
+
+```javascript
+var liste = document.getElementById('maListe')
+var li = document.createElement('li');
+li.innerText = Math.random();
+maListe.appendChild(li);
+```
+[Exemple](http://jsbin.com/zudasejeza/2/edit?html,js,output)
+
+**[Ajout / suppression de classes CSS](http://jsbin.com/biwofireye/edit?html,css,js,output)**
+
+
+**Exercices**
+
+Pour ces exercices vous pourriez éventuellement avoir besoin de :
++ [setTimeInterval]() / [setTimeOut](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setTimeout)
+
++ **Memo** créez un jeu de memo
+
+![memo_Game](https://www.evernote.com/l/AAF1deL0fNBI85MWJaZHIL7d03LcyCOEknkB/image.png)
+
+5 paires de cartes "recto-verso" ( exemple : verso : gris et recto : rouge, vert, bleu, jaune, orange) sont affichées à l'écran, côté verso.
+Quand on clique sur une carte la couleur de la carte s'affiche pendant 4 secondes.
+Le joueur a 4 seconde pour "retourner" l'autre carte de même couleur
+Dès que le joueur clique
+
