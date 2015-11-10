@@ -114,12 +114,26 @@ Si une variable est déclarée en dehors de toute fonction, elle est *globale*. 
 
 ## DOM / JS
 
-**document.getElementById("elementId")**
+**document.getElementById("elementId")** » renvoie l'objet HTML qui a l'id demandé ( unique )
 
-**document.getElementByClass("className")**
+[modification de styles css via js](http://jsbin.com/cepewicavi/edit?html,output)
+[exemple d'animation en js](http://jsbin.com/faqudahaga/1/edit?html,output)
+
+**document.getElementByClass("className")** »
 
 **document.getElementByTag("elementId")**
 
-+ modifier un objet : contenu, class
+## J3
+
+[:movie: The zen of javascript ](https://www.youtube.com/watch?v=QHs55-5FzgA) - 26mn:us:
+Conf pour une approche zen des étrangetés du JS, même des développeurs expérimentés sont surpris par le JS.
+
+![carlton](https://33.media.tumblr.com/82a98ba71d60495ae0789aa876429f7f/tumblr_n0cpp9fflP1sia4voo1_400.gif)
+
+## J4
+
+#### Ajout / suppression de class
+
++ modifier un objet
 + ajouter un objet
 + supprimer un objet
