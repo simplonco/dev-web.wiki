@@ -214,8 +214,10 @@ Pour ces exercices vous pourriez éventuellement avoir besoin de :
 
 ![memo_Game](https://www.evernote.com/l/AAF1deL0fNBI85MWJaZHIL7d03LcyCOEknkB/image.png)
 
-5 paires de cartes "recto-verso" ( exemple : verso : gris et recto : rouge, vert, bleu, jaune, orange) sont affichées à l'écran, côté verso.
+4 paires de cartes "recto-verso" ( exemple : verso : gris et recto : rouge, vert, bleu, orange) sont affichées à l'écran, côté verso.
 Quand on clique sur une carte la couleur de la carte s'affiche pendant 4 secondes.
 Le joueur a 4 seconde pour "retourner" l'autre carte de même couleur
-Dès que le joueur clique
+Les paires trouvées restent retournées.
+Un compte à rebours de 20 secondes démarre à la 1ère carte retournée
+
 
