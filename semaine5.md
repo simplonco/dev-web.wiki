@@ -72,8 +72,7 @@ function addition(a,b){
 
 #### Fonctions avec valeurs renvoyées
 
-
-+ function avec valeur renvoyée
+[Exemple](http://jsbin.com/cefofojova/edit?js)
 
 ## Object
 
@@ -135,6 +134,8 @@ Le programme pose une question tirée aléatoirement parmi les 4 proposées.
 A chaque réponse juste, le score de l'utilisateur augmente et le programme tire une autre question ( jamais 2 fois la même).
 S'il se trompe, ou qu'il répond à toutes les questions,
 le programme lui indique son score dans une alerte.
+
+[Correction](http://jsbin.com/qivuzewehi/edit?js)
 
 #### Devine un nombre entre 1 et 100
 Cette fois on a autant de chances que nécessaire !
