@@ -215,10 +215,11 @@ boite.classList.remove('actif');
 
 ```
 
-**Exercices**
+**Exercice**
 
-Pour ces exercices vous pourriez éventuellement avoir besoin de :
+Pour cet exercice vous pourriez éventuellement avoir besoin de :
 + [setTimeInterval]() / [setTimeOut](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setTimeout)
++ [addEventListener](https://developer.mozilla.org/fr/docs/Web/API/EventTarget/addEventListener) : pour ajouter "dynamiquement" des écouteurs d'évenements, par exemple des écouteurs de clickv
 
 + **Memo** créez un jeu de memo
 
