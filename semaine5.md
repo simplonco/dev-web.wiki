@@ -205,6 +205,15 @@ maListe.appendChild(li);
 
 **[Ajout / suppression de classes CSS](http://jsbin.com/biwofireye/edit?html,css,js,output)**
 
+```javascript
+var boite = document.getElementById('boite1');
+boite.classList.add('actif');
+...
+
+boite.classList.remove('actif');
+
+```
+
 **Exercices**
 
 Pour ces exercices vous pourriez éventuellement avoir besoin de :
@@ -221,3 +230,7 @@ Les paires trouvées restent retournées.
 Un compte à rebours de 20 secondes démarre à la 1ère carte retournée
 
 
+# Annexes
+[Learn RX](https://github.com/ReactiveX/learnrx)
+
+une approche alternative pour la manipulation de tableau, sans utiliser de boucle
