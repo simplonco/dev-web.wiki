@@ -236,7 +236,7 @@ Pour cet exercice vous pourriez éventuellement avoir besoin de :
 
 ## J5
 
-![happy friday](http://giphy.com/gifs/e5QbQXey8Bn2g)
+![happy friday](https://media2.giphy.com/media/M7QKJTHewvAZy/200.gif)
 
 # Annexes
 [Learn RX](https://github.com/ReactiveX/learnrx) :
