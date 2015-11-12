@@ -217,11 +217,9 @@ boite.classList.remove('actif');
 
 **Exercice**
 
-Pour cet exercice vous pourriez éventuellement avoir besoin de :
-+ [setTimeInterval]() / [setTimeOut](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setTimeout)
-+ [addEventListener](https://developer.mozilla.org/fr/docs/Web/API/EventTarget/addEventListener) : pour ajouter "dynamiquement" des écouteurs d'évenements, par exemple des écouteurs de clickv
 
-+ **Memo** créez un jeu de memo
+
+**Memo** créez un jeu de memo
 
 ![memo_Game](https://www.evernote.com/l/AAF1deL0fNBI85MWJaZHIL7d03LcyCOEknkB/image.png)
 
@@ -231,8 +229,15 @@ Le joueur a 4 seconde pour "retourner" l'autre carte de même couleur
 Les paires trouvées restent retournées.
 Un compte à rebours de 20 secondes démarre à la 1ère carte retournée
 
+Pour cet exercice vous pourriez éventuellement avoir besoin de :
++ [setTimeInterval]() / [setTimeOut](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setTimeout)
++ [addEventListener](https://developer.mozilla.org/fr/docs/Web/API/EventTarget/addEventListener) : pour ajouter "dynamiquement" des écouteurs d'évenements, par exemple des écouteurs de click
+
+
+## J5
+
+![happy friday](http://giphy.com/gifs/e5QbQXey8Bn2g)
 
 # Annexes
-[Learn RX](https://github.com/ReactiveX/learnrx)
-
-une approche alternative pour la manipulation de tableau, sans utiliser de boucle
+[Learn RX](https://github.com/ReactiveX/learnrx) :
+une approche alternative pour la manipulation de tableaux, sans utiliser de boucle. Pour le moment ça sera surtout utile pour codewars.
