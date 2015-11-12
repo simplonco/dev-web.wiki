@@ -77,7 +77,7 @@ function addition(a,b){
 ## Object
 
 Les Object permettent de créer des *entités* possédant des propriétés nommées.
-Chaque propriétés peut contenir n'importe quelle sorte de données ( chaines de caractères, nombres, tableaux, object ...).
+Chaque propriété peut contenir n'importe quelle sorte de données ( chaines de caractères, nombres, tableaux, object ...).
 
 ```javascript
 var utilisateur = { nom:"Dupont", prenom:"Luc" };
@@ -188,9 +188,9 @@ permettant la manipulation/modification du document.
 
 #### Manipulation du DOM
 
-**document.getElementByClass("className")** »
+**document.Document.getElementsByClassName("className")** »
 
-**document.getElementByTag("elementId")**
+**document.getElementsByTagName("elementId")**
 
 **Création dynamique d'élements HTML**
 
