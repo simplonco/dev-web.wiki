@@ -71,8 +71,27 @@ sudo apt-get install gimp
 Pour le groupe "consolidation", je me permets de vous conseiller, dans l'ordre et en mode dojo :
 - fizzbuzz
 - moyenne
-- numberToRoman
-- calculette HTML
+
+- **numberToRoman** écrivez un programme qui peut convertir les nombres en nombres romains ( de 1 à 10... de 1 à 100?... de 1 à 1000? )
+
+**Modérateur**
+
+![moderateur-img](https://www.evernote.com/l/AAHESRlpdc1LOJpm0Q50g5N0-H68u_9dy44B/image.png)
+
+Le programme supprime les smileys d'un texte saisi
+
+[ » Code de base](http://jsbin.com/rayuvohidi/1/edit?html,js,output)
+
+Quand l'utilisateur appuie sur "Modérer" tout texte saisi dans la textArea
+apparait dans la #result-box avec chaque smiley remplaçé par un '--'
+
+**calculatrice HTML/JS**
+
+Version avec interface graphique ( button html )
+
+![screen calculette](https://www.evernote.com/l/AAEAS5tq6IxCMoGKxWWkYUUoxeye6qLZ_C8B/image.png)
+
+» permet des opérations à deux termes / facteurs : 5 + 4 , 11 * 57, 134 / 12...
 
 Pour le reste, vous avez de quoi faire je pense :)
 

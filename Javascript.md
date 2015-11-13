@@ -7,6 +7,8 @@
 + chaines de caractères String [:book: :fr: Référence MDN ](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/String)
 + condition » [exemple](https://gist.github.com/rxlabz/3573e6790778df5eeb02)
 
++ ( operateur ternaire ) [exemples](http://jsbin.com/vudejakoxo/1/edit?js)
+
 + Exercice : le programme demande la couleur du cheval blanc d'Henri 4, puis combien y a-t-il de 7 nains ?
 » [correction JSBin](http://jsbin.com/sikupuwoko/1/edit?js)
 
@@ -32,7 +34,9 @@ Les conditions
 console.log();
 ```
 + inégalité !==
+
 + comparaisons > >= < <=
+
 + Opérateurs logiques
 	+ ET && `(age > 18) && (age < 65)` » si age
 	+ OU ||`(age < 18) || (age > 65)`
@@ -191,10 +195,23 @@ for(var i = 0; i < 5 ; i++){
 }
 ```
 
+**exemples**
+
 [Exemple boucles](http://jsbin.com/racucu/2/edit?js,console)
 
+[Boucles lettres](http://jsbin.com/sezuniruwo/8/edit?js)
+
+[Boucles pyramides #](http://jsbin.com/lazetepefo/1/edit?js,console)
+
+[Boucles pyramides numérique](http://jsbin.com/cozoralaqu/1/edit?js,console)
+
+[Boucles pyramides lettre](http://jsbin.com/cefegibiwi/1/edit?js,console)
+
+
+#### Exercices
+
 **Exercice Fizzbuzz**
-le programme écrit les nombres entre 0 et 100.
+le programme affiche dans la console tous les nombres entre 1 et 100.
 + Pour chaque multiple de 5 il écrit "buzz"
 + Pour chaque multiple de 7 il écrit "fizz"
 + Pour chaque multiple de 5 et 7 il écrit "fizzbuzz"
@@ -203,32 +220,112 @@ Vous pouvez essayer d'utiliser le modulo %
 
 [correction](http://jsbin.com/quvaci/2/edit?js,output)
 
-
 **Exercice calcul moyenne**
 
 Un programme demande de saisir 10 notes ( une par une et de 0 à 20 ) et affiche la moyenne à la fin
 
-[correction](https://gist.github.com/anonymous/f958b7b9d32b877175a5)
+[correction](http://jsbin.com/mohodoz/edit?js,console)
 
-#### HTML/CSS/JS
+## Fonctions et méthodes
 
-[Exemple JS dans une page HTML](http://jsbin.com/jigaxe/1/edit?html,output)
+#### Exemples
 
-#### Récupération des données d'un formulaire en javascript
+#### [String](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/String)
++ indexOf( elementRecherche ): renvoie la position
++ substring( positionPremierCaractere, limiteNonIncluse ): renvoie la sous chaine correspondante
++ split( char ) [exemple](http://jsbin.com/miketegiqu/edit?js)
+
+=> [Référence MDN](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/String)
+
+#### [Array](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/Array)
+
++ monTableau.push(items)
++ monTableau.pop()
++ monTableau.shift()
++ monTableau.unshift( elements )
+
+=> [Référence MDN](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/Array)
+
+#### Déclarer ses propres fonctions
+
+Les fonctions permettent de définir des blocs d'instructions, le plus souvent définie par un nom.
 
 ```javascript
-var form = document.getElementbyId("monFormulaire");
-console.log("nom " + form.nom.value);
+function ditBonjour(){
+	alert("Bonjour");
+}
 ```
 
-#### Exercice login/password avec un formulaire HTML
-Créez un formulaire contenant 2 champs :
-+ identifiant
-+ mot de passe
+#### Fonctions et paramètres/arguments
 
-( données attendues : toto@gmail.com / 12345 )
+Une fonction peut parfois avoir besoin d'informations particulières pour pouvoir fonctionner
+( exemple : les fonctions de l'[ardoise magique](http://rxlabz.com/simplon/ardoise)').
 
-Affichez, dans la console navigateur ou dans la page, 'Bienvenue" ou "Erreur" en fonction des données saisies
+```javascript
+function ditBonjour( prenom ){
+	console.log( "Salut " + prenom );
+}
+
+function addition(a,b){
+	var resultat = a + b;
+	console.log( "resultat " + resultat );
+}
+
+```
+
+#### Fonctions avec valeurs renvoyées
+
+[Exemple](http://jsbin.com/cefofojova/edit?js)
+
+## Object
+
+Les Object permettent de créer des *entités* possédant des propriétés nommées.
+Chaque propriété peut contenir n'importe quelle sorte de données ( chaines de caractères, nombres, tableaux, object ...).
+
+```javascript
+var utilisateur = { nom:"Dupont", prenom:"Luc" };
+console.log( utilisateur.nom );
+console.log( utilisateur.prenom );
+
+utilisateur.nom = "Martin";
+console.log( utilisateur.nom );
+```
+
+Pour accéder à une propriété d'objet
+
+```javascript
+utilisateur.nom
+// ou
+utilisateur["nom"]
+```
+
+Pour parcourir toutes les propriétés d'un Object on peut utiliser une variante de la boucle **for** :
+```javascript
+
+for( var propriete in utilisateur){
+	console.log( propriete + ' : ' + utilisateur[proprieté]);
+}
+
+```
+
+**Exercice : Object & formulaire HTML**
+Une page HTML contient un formulaire constitué de 3 champs :
+- prenom
+- nom
+- ville
+
+Au chargement de la page, on veut pré-remplir les champs du formulaires avec les données d'un objet JS
+
+```javascript
+var user = {
+	prenom:'bob',
+	nom:'Dupont',
+	ville:75001
+};
+
+```
+
+Le formulaire propose un bouton *Update* qui affiche, dans la console, l'objet modifié avec les valeurs saisies dans les champs du formulaire.
 
 #### Défis
 
@@ -251,7 +348,67 @@ Version avec interface graphique ( button html )
 
 » permet des opérations à deux termes / facteurs : 5 + 4 , 11 * 57, 134 / 12...
 
+**numberToRoman**
+écrivez un programme qui peut convertir les nombres en nombres romains ( de 1 à 10... de 1 à 100?... de 1 à 1000? )
+
+#### HTML/CSS/JS
+
+[Exemple JS dans une page HTML](http://jsbin.com/jigaxe/1/edit?html,output)
+
+#### Récupération des données d'un formulaire en javascript
+
+```javascript
+var form = document.getElementbyId("monFormulaire");
+console.log("nom " + form.nom.value);
+```
+
+#### Exercice login/password avec un formulaire HTML
+Créez un formulaire contenant 2 champs :
++ identifiant
++ mot de passe
+
+( données attendues : toto@gmail.com / 12345 )
+
+Affichez, dans la console navigateur ou dans la page, 'Bienvenue" ou "Erreur" en fonction des données saisies
+
+
+
+#### Exercice
+Une page HTML contient un formulaire constitué de 3 champs :
+- prenom
+- nom
+- ville
+
+Au chargement de la page, on veut pré-remplir les champs du formulaires avec les données d'un objet JS
+
+```javascript
+var user = {
+	prenom:'bob',
+	nom:'Dupont',
+	ville:75001
+};
+
+```
+
+
+
+
+
+
+# :tv: Conférences
+
+[Introduction to JS and browser DOM](https://www.youtube.com/watch?v=ljNi8nS5TtQ) par le créateur de AngularJS
+
+[JS the good parts](https://www.youtube.com/watch?v=hQVTIJBZook)
+
+[:tv: The zen of javascript ](https://www.youtube.com/watch?v=QHs55-5FzgA) - 26mn:us:
+Conf pour une approche zen des étrangetés du JS ( comme quoi même les développeurs expérimentés sont surpris par le JS ).
+
+
 # :books: Bibliographie
+
+[le JS pour les chats](http://jsforcats.com)
+
 [:book: :fr: Eloquent Javascript](http://fr.eloquentjavascript.net) Le Javascript de a à z
 
 [WTFJS :us: ](http://wtfjs.com) un comportement parfois "étrange"...
