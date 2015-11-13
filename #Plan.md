@@ -7,3 +7,5 @@ Support Simplon-Lyon Promo 1
 [Semaine 3](https://github.com/Simplon-lyon/dev-web/wiki/semaine3) : HTML / CSS / pratique JS
 
 [Semaine 4](https://github.com/Simplon-lyon/dev-web/wiki/semaine4) : Pratique JS / HTML
+
+[Semaine 5](https://github.com/Simplon-lyon/dev-web/wiki/semaine5) : JS
