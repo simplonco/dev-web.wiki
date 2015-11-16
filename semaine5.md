@@ -188,7 +188,7 @@ permettant la manipulation/modification du document.
 
 #### Manipulation du DOM
 
-**document.Document.getElementsByClassName("className")** »
+document.getElementsByClassName("className") » permet de récupérer une collection/tableau d'objet HTML
 
 **document.getElementsByTagName("elementId")**
 
@@ -216,8 +216,6 @@ boite.classList.remove('actif');
 ```
 
 **Exercice**
-
-
 
 **Memo** créez un jeu de memo
 
