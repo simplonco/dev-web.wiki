@@ -6,3 +6,16 @@ Objectifs :
 + Intro à Bootstrap
 
 [Questionnaire semaine 5](http://goo.gl/forms/Gu310ab0n9)
+
+
+[Questionnaire Simplon](https://docs.google.com/forms/d/1ium7o3SnHUIqAIXNuHJ4fal9WVgBcdlDhParrIPCrm4/viewform)
+
+## JS : Rappels
+
+- Object
+=> correction exercice pré-remplissage formulaire
+- Fonctions : paramètres et renvoi
+- DOM : manipulation de HTML avec JS : modification , création
+
+
+
