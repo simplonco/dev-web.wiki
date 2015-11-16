@@ -10,12 +10,15 @@ Objectifs :
 
 [Questionnaire Simplon](https://docs.google.com/forms/d/1ium7o3SnHUIqAIXNuHJ4fal9WVgBcdlDhParrIPCrm4/viewform)
 
-## JS : Rappels
+## J1
 
-- Object
+#### JS : Rappels
+
+- **Object**
 => correction exercice pré-remplissage formulaire
-- Fonctions : paramètres et renvoi
-- DOM : manipulation de HTML avec JS : modification , création
+- **Fonctions** : paramètres et renvoi
+- **DOM** : manipulation de HTML avec JS : modification , création
 
+#### Point projet Exploration / Restitution
 
 
