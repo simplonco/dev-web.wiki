@@ -80,7 +80,8 @@ La syntaxe est :
 
 [Media queries @open-classroom :fr:](http://www.alsacreations.com/article/lire/930-css3-media-queries.html)
 
-[Responsive design :us:](http://learn.shayhowe.com/advanced-html-css/responsive-web-design/)
+[Responsive design :us:](http://learn.shayhowe.com/advanced-html-css/responsive-web-design/) => bien détaillé
 
 [Common RWD techniques :us:](http://www.sitepoint.com/common-techniques-in-responsive-web-design/) avec de bonnes illustrations
 
+[MDN media queries :fr: ](https://developer.mozilla.org/fr/docs/Web/CSS/Media_queries) : liste de medias features expliquées
