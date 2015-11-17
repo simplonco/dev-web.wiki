@@ -26,13 +26,14 @@ Rendu le 16/12 => Atelier 21, 22, 23 décembre
 
 ## Exercice DOM/JS - sélection pays/capitale
 
+=> [Base](http://jsbin.com/maxodo/edit?html,output)
 => [Correction](http://jsbin.com/maxodo/edit?html,output)
 
 ## Intro Responsive Web Design
 
 #### media queries
 
-les medias queries permettent de définir des feuilles ou des régles CSS en fonctions de caractéristiques du navigateurs, et du device
+les medias queries permettent de définir des feuilles ou des régles CSS en fonctions de caractéristiques du navigateur, et du device
 utilisé pour affiché une page html
 
 ```html
@@ -103,3 +104,13 @@ body{
 [Common RWD techniques :us:](http://www.sitepoint.com/common-techniques-in-responsive-web-design/) avec de bonnes illustrations
 
 [MDN media queries :fr: ](https://developer.mozilla.org/fr/docs/Web/CSS/Media_queries) : liste de medias features expliquées
+
+[Exemple - Responsive layout](http://jsbin.com/fawiko/1/edit?html,output)
+
+
+## Annexes
+
+**[Luke Wroblewsi - UX Expert]**(http://www.lukew.com)
+[:tv: Conférence générale part1](https://www.youtube.com/watch?v=ZhnN1CdwvTs)
+[:tv: Conférence générale part2](https://www.youtube.com/watch?v=br_szl80J1M)
+[:tv: Série de mini vidéos pour Intel](https://www.youtube.com/watch?v=xAKnPtbfNfY&list=PLg-UKERBljNy2Yem3RJkYL1V70dpzkysC)
