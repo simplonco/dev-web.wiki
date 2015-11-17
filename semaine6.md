@@ -24,11 +24,15 @@ Rendu le 16/12 => Atelier 21, 22, 23 décembre
 
 # J2
 
+## Exercice DOM/JS - sélection pays/capitale
+
+=> [Correction](http://jsbin.com/maxodo/edit?html,output)
+
 ## Intro Responsive Web Design
 
 #### media queries
 
-les medias queries permettent de définir des régles CSS en fonctions de caractéristiques du navigateurs, et du device
+les medias queries permettent de définir des feuilles ou des régles CSS en fonctions de caractéristiques du navigateurs, et du device
 utilisé pour affiché une page html
 
 ```html
@@ -63,7 +67,21 @@ La syntaxe est :
 
 ```css
 
-@media screen and (min-width:800px)
+body{
+	font-size:1.2em;
+}
+
+@media screen and (min-width:1024px){
+	body{
+		font-size:1.5em;
+	}
+}
+
+@media screen and (min-width:800px){
+	body{
+		font-size:2em;
+	}
+}
 
 ```
 
