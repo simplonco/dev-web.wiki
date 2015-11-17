@@ -21,3 +21,66 @@ Objectifs :
 #### Point projet Exploration / Restitution
 Rendu le 16/12 => Atelier 21, 22, 23 décembre
 
+
+# J2
+
+## Intro Responsive Web Design
+
+#### media queries
+
+les medias queries permettent de définir des régles CSS en fonctions de caractéristiques du navigateurs, et du device
+utilisé pour affiché une page html
+
+```html
+
+<!-- feuille de style pour écran ( ordinateur, tablettes, mobiles )-->
+<link rel="stylesheet" href="styles.css" media="screen"/>
+
+<!-- feuille de style pour impression-->
+<link rel="stylesheet" href="impression.css" media="print"/>
+
+<!-- feuille de style pour écran ( ordinateur, tablettes )-->
+<link rel="stylesheet" href="styles_bigscreen.css" media="screen and (min-width:800px)"/>
+
+<!-- feuille de style pour écran ( ordinateur, tablettes )-->
+<link rel="stylesheet" href="styles_smallscreen.css" media="screen and (max-width:800px)"/>
+
+```
+
+Dans les feuilles de styles, certaines règles peuvent n'être appliquées que dans certaines conditions
+
+La syntaxe est :
+
+@media [logic] mediaType [and (condition) [and...]]
+
+**Exemples**
+
+@media screen and (condition)
+
+@media only screen and (condition1) and( condition2 )
+
+@media not print and (condition1)
+
+```css
+
+@media screen and (min-width:800px)
+
+```
+
+**Les différents critères de condition**:
++ min-width, max-width, min-height, max-height
++ device-width, device-height
++ orientation
++ aspect-ratio, device-aspect-ratio
++ device-pixel-ratio
++ resolution
+
+
+[Media queries @alsacreations :fr:](http://www.alsacreations.com/article/lire/930-css3-media-queries.html)
+
+[Media queries @open-classroom :fr:](http://www.alsacreations.com/article/lire/930-css3-media-queries.html)
+
+[Responsive design :us:](http://learn.shayhowe.com/advanced-html-css/responsive-web-design/)
+
+[Common RWD techniques :us:](http://www.sitepoint.com/common-techniques-in-responsive-web-design/) avec de bonnes illustrations
+
