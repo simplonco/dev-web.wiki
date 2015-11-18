@@ -9,3 +9,5 @@ Support Simplon-Lyon Promo 1
 [Semaine 4](https://github.com/Simplon-lyon/dev-web/wiki/semaine4) : Pratique JS / HTML
 
 [Semaine 5](https://github.com/Simplon-lyon/dev-web/wiki/semaine5) : JS
+
+[Semaine 6](https://github.com/Simplon-lyon/dev-web/wiki/semaine6) : JS/ RWD, Bootstrap
