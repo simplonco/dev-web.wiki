@@ -108,9 +108,19 @@ body{
 [Exemple - Responsive layout](http://jsbin.com/fawiko/1/edit?html,output)
 
 
+## J3
+
+**Pratique HTML / RWD**
+
+Reprenez les maquettes HTML réalisés durant les 1ères semaines (
+[maquette 4 colonnes](http://ironsummitmedia.github.io/startbootstrap-4-col-portfolio/) ,
+[maquette 1 colonnes](http://ironsummitmedia.github.io/startbootstrap-1-col-portfolio/) ,
+[Site basique](http://ironsummitmedia.github.io/startbootstrap-small-business/) et Airbnb) et essayez de les rendre plus "responsive".
+
 ## Annexes
 
 **[Luke Wroblewsi - UX Expert]**(http://www.lukew.com)
-[:tv: Conférence générale part1](https://www.youtube.com/watch?v=ZhnN1CdwvTs)
-[:tv: Conférence générale part2](https://www.youtube.com/watch?v=br_szl80J1M)
+
+:tv: Conférence [part1](https://www.youtube.com/watch?v=ZhnN1CdwvTs) [part2](https://www.youtube.com/watch?v=br_szl80J1M)
+
 [:tv: Série de mini vidéos pour Intel](https://www.youtube.com/watch?v=xAKnPtbfNfY&list=PLg-UKERBljNy2Yem3RJkYL1V70dpzkysC)
