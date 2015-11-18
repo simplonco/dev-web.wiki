@@ -26,7 +26,7 @@ Rendu le 16/12 => Atelier 21, 22, 23 décembre
 
 ## Exercice DOM/JS - sélection pays/capitale
 
-=> [Base](http://jsbin.com/maxodo/edit?html,output)
+=> [Base](http://jsbin.com/miyiwi/1/edit?html,output)
 => [Correction](http://jsbin.com/maxodo/edit?html,output)
 
 ## Intro Responsive Web Design
@@ -112,10 +112,16 @@ body{
 
 **Pratique HTML / RWD**
 
-Reprenez les maquettes HTML réalisés durant les 1ères semaines (
+Reprenez les maquettes HTML réalisées durant les 1ères semaines (
 [maquette 4 colonnes](http://ironsummitmedia.github.io/startbootstrap-4-col-portfolio/) ,
 [maquette 1 colonnes](http://ironsummitmedia.github.io/startbootstrap-1-col-portfolio/) ,
 [Site basique](http://ironsummitmedia.github.io/startbootstrap-small-business/) et Airbnb) et essayez de les rendre plus "responsive".
+
+#### Pratique JS**
+** Exercice DOM/JS - pays/capitale v2**
+Cette fois ce ne sont pas les élements de la liste qui sont cliquables,
+mais 2 boutons *suivant* et *précédent*, qui permettent de faire défiler les différents pays. cf. [base](http://jsbin.com/kefava/edit?html,js,output)
+A l'ouverture de la page, le 1er élement de la liste doit être 'selected' et affiché dans la zone détail.
 
 ## Annexes
 
