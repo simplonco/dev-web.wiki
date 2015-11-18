@@ -58,6 +58,8 @@ La syntaxe est :
 
 @media [logic] mediaType [and (condition) [and...]]
 
+où logic = *only* || *not*, et [mediaType](https://developer.mozilla.org/fr/docs/Web/CSS/Media_queries) = screen || print || tv || ..
+
 **Exemples**
 
 @media screen and (condition)
@@ -94,6 +96,7 @@ body{
 + device-pixel-ratio
 + resolution
 
+[Exemple - Responsive layout](http://jsbin.com/fawiko/1/edit?html,output)
 
 [Media queries @alsacreations :fr:](http://www.alsacreations.com/article/lire/930-css3-media-queries.html)
 
@@ -104,9 +107,6 @@ body{
 [Common RWD techniques :us:](http://www.sitepoint.com/common-techniques-in-responsive-web-design/) avec de bonnes illustrations
 
 [MDN media queries :fr: ](https://developer.mozilla.org/fr/docs/Web/CSS/Media_queries) : liste de medias features expliquées
-
-[Exemple - Responsive layout](http://jsbin.com/fawiko/1/edit?html,output)
-
 
 ## J3
 
