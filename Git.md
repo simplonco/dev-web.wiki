@@ -128,7 +128,7 @@ $ git rm --cached fichierACommitPlusTard.js
 
 ## Branches
 
-La branche principale s'appelle **master**. Il est possible, et utile de créer de nouvelle branches.
+ Il est possible, et utile de créer de nouvelle branches.
 Un nouvelle branche permet d'expérimenter différentes solutions sans altérer l'état "principal" du projet.
 
 Git permet de facilement passer d'une branche à une autre, et même de les faire évoluer en parallèle.
@@ -157,3 +157,88 @@ $ git branch -d nomDeMaBranche
 ```
 
 [ :memo: Plus d'infos sur les branches](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
+
+### Git
+#### Les branches
+Les branches git permettent d'apporter des modifications à un dossier, tout en préservant l'état original, et en permettant facilement d'y revenir ( sans rien perdre de son "test").
+La branche principale s'appelle **master**.
+La branche principale d'un projet reste toujours en principe sur le dernier "état fonctionnel",
+et les modifications se font sur des branches jusqu'à ce qu'on soit sûr
+qu'elles fonctionnent.
+
+```bash
+git branch maBrancheDeTest
+git checkout maBrancheTest
+```
+ou en condensé
+
+```bash
+git checkout -b maBrancheTest
+```
+Une fois que l'on a effectué et commité les modifications souhaitées, on peut revenir à la branche principale,
+*master* et fusionner les modifications effectuées dans l'autre branche.
+
+```bash
+git checkout master
+git merge maBrancheTest
+```
+
+A présent la branche master contient les modifications effectuée sur *maBrancheTest*.
+On peut maintenant supprimer la branche désormais inutile.
+
+ ```bash
+git branch **-d** maBrancheTest
+ ```
+
+#### Collaborer sur un projet : Fork et pull request
+Le fork permet de créer dans son compte github,
+une copie d'un projet existant, de manière à pouvoir y apporter des modifications,
+et les proposer au propriétaire du projet par la suite
+
+Une fois un projet forké sur github ( ou bitbucket.com ), on peut le cloner sur son poste avec la commande habituelle :
+ `git clone https://github.com/moi/leprojet.git`
+
+Une fois cloné, il faut créer une branche sur laquelle on apportera nos modifications.
+
+```bash
+git checkout -b mesModifications
+```
+
+Une fois les modifications terminées, on peut pusher notre branche sur Github
+```bash
+git push -u origin mesModifications
+```
+
+Pour faire un pull request il faut s'assurer que nos modifications sont applicables à la dernière version
+du dossier original. En effet si des changements ont été effectués depuis nos modifications pourraient créer des conflits.
+Pour s'assurer que notre fork est bien à jour, il faut ajouter le .git original ( celui du projet que l'on a forké )
+dans la liste de nos remotes, avec le nom *upstream*
+
+ ```bash
+git remote add upstream http://github.com/auteur/projet.git
+git branch -a
+ ```
+`git branch -a` permet de voir toutes les branches du projet : locales et distantes
+
+ Ensuite pour mettre à jour notre projet local,
+ et y intégrer les modifications qui ont été effectuées sur le dépot original (la branche upstream/master)
+ ```bash
+git fetch upstream
+git merge upstream/master
+```
+
+Ensuite sur Github on peut créer une 'pull request' pour ajouter nos modifications au projet original.
+
+[:tv: Forker / merger / pull requester sur Github :fr: 15mn](https://youtu.be/D5QGiIM1j20?t=13m19s)
+
+**De la lecture sur le sujet**
+
+![wwstime](https://media0.giphy.com/media/WQD6NEEsVTvxK/200.gif)
+
+[:memo: Différents workflow pour travailler à plusieurs sur un projet :us:](https://www.atlassian.com/git/tutorials/comparing-workflows/centralized-workflow)
+
+[:memo: using pull requests :us:](https://help.github.com/articles/using-pull-requests/)
+
+[:memo: Fork a repo :us:](https://help.github.com/articles/fork-a-repo/)
+
+[:memo: fork, branches, commits & pull request :us:](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/Development-workflow-with-Git:-Fork,-Branching,-Commits,-and-Pull-Request)
