@@ -125,6 +125,34 @@ A l'ouverture de la page, le 1er élement de la liste doit être 'selected' et a
 
 ## J4
 
+#### Introduction à [Bootstrap](http://getbootstrap.com)
+
+Bootstrap est un framework/librairie CSS offrant :
+- un système de grilles responsives
+- l'homogéneisation de certains comportements entre les principaux navigateurs
+- des composants ( [Dropdown](http://getbootstrap.com/components/#dropdowns),
+[Button group](http://getbootstrap.com/components/#btn-groups), [Navigation bar](http://getbootstrap.com/components/#navbar)
+[alertes modales](http://getbootstrap.com/javascript/#modals)...)
+- un thème HTML/CSS de base et des [thèmes alternatifs](https://bootswatch.com/)
+- une librairie d'icones
+- ...
+
+[:memo: Prendre bootstrap en main - OC](https://openclassrooms.com/courses/prenez-en-main-bootstrap)
+
+[:tv: Utiliser Bootstrap :fr:](http://www.grafikart.fr/tutoriels/html-css/bootstrap-twitter-182)
+
+BootStrap : [Prise en main :us:](http://www.tutorialrepublic.com/twitter-bootstrap-tutorial/bootstrap-get-started.php) ,
+[gestion de formulaires :us:](http://www.tutorialrepublic.com/twitter-bootstrap-tutorial/bootstrap-forms.php)
+
+[Composants Bootstrap :us:](http://www.w3schools.com/bootstrap/bootstrap_get_started.asp)
+
+#### Autres frameworks CSS
+
+[Foundation](http://foundation.zurb.com) : "concurrent" de Bootstrap
+[PureCSS](http://purecss.io) : un autre...
+
+
+
 ### Git
 #### Les branches
 Les branches git permettent d'apporter des modifications à un dossier, tout en préservant l'état original, et en permettant facilement d'y revenir ( sans rien perdre de son "test").
@@ -167,32 +195,6 @@ git push -u origin mesModifications
 [:memo: fork, branches, commits & pull request :us:](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/Development-workflow-with-Git:-Fork,-Branching,-Commits,-and-Pull-Request)
 [:tv: Forker un projet sur Github :fr:](https://youtu.be/D5QGiIM1j20?t=13m19s)
 
-#### Introduction à [Bootstrap](http://getbootstrap.com)
-
-Bootstrap est un framework/librairie CSS offrant :
-- un système de grilles responsives
-- l'homogéneisation de certains comportements entre les principaux navigateurs
-- des composants ( [Dropdown](http://getbootstrap.com/components/#dropdowns),
-[Button group](http://getbootstrap.com/components/#btn-groups), [Navigation bar](http://getbootstrap.com/components/#navbar)
-[alertes modales](http://getbootstrap.com/javascript/#modals)...)
-- un thème HTML/CSS de base et des [thèmes alternatifs](https://bootswatch.com/)
-- une librairie d'icones
-
-[:memo: Prendre bootstrap en main - OC](https://openclassrooms.com/courses/prenez-en-main-bootstrap)
-
-[:tv: Utiliser Bootstrap :fr:](http://www.grafikart.fr/tutoriels/html-css/bootstrap-twitter-182)
-
-BootStrap : [Prise en main :us:](http://www.tutorialrepublic.com/twitter-bootstrap-tutorial/bootstrap-get-started.php) ,
-[gestion de formulaires :us:](http://www.tutorialrepublic.com/twitter-bootstrap-tutorial/bootstrap-forms.php)
-
-[Composants Bootstrap :us:](http://www.w3schools.com/bootstrap/bootstrap_get_started.asp)
-
-#### Autres frameworks CSS
-
-[Foundation](http://foundation.zurb.com) : "concurrent" de Bootstrap
-[PureCSS](http://purecss.io) : un autre
-
-**Grilles CSS**
 
 
 ## Annexes
