@@ -149,6 +149,7 @@ BootStrap : [Prise en main :us:](http://www.tutorialrepublic.com/twitter-bootstr
 #### Autres frameworks CSS
 
 [Foundation](http://foundation.zurb.com) : "concurrent" de Bootstrap
+
 [PureCSS](http://purecss.io) : un autre...
 
 
@@ -190,9 +191,13 @@ Une fois les modifications terminées, on peut pusher notre branche sur Github
 git push -u origin mesModifications
 ```
 [:memo: Différents workflow pour travailler à plusieurs sur un projet :us:](https://www.atlassian.com/git/tutorials/comparing-workflows/centralized-workflow)
+
 [:memo: using pull requests :us:](https://help.github.com/articles/using-pull-requests/)
+
 [:memo: Fork a repo :us:](https://help.github.com/articles/fork-a-repo/)
+
 [:memo: fork, branches, commits & pull request :us:](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/Development-workflow-with-Git:-Fork,-Branching,-Commits,-and-Pull-Request)
+
 [:tv: Forker un projet sur Github :fr:](https://youtu.be/D5QGiIM1j20?t=13m19s)
 
 
