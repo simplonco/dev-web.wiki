@@ -117,8 +117,8 @@ Reprenez les maquettes HTML réalisées durant les 1ères semaines (
 [maquette 1 colonnes](http://ironsummitmedia.github.io/startbootstrap-1-col-portfolio/) ,
 [Site basique](http://ironsummitmedia.github.io/startbootstrap-small-business/) et Airbnb) et essayez de les rendre plus "responsive".
 
-#### Pratique JS**
-** Exercice DOM/JS - pays/capitale v2**
+#### Pratique JS
+**Exercice DOM/JS - pays/capitale v2**
 Cette fois ce ne sont pas les élements de la liste qui sont cliquables,
 mais 2 boutons *suivant* et *précédent*, qui permettent de faire défiler les différents pays. cf. [base](http://jsbin.com/kefava/edit?html,js,output)
 A l'ouverture de la page, le 1er élement de la liste doit être 'selected' et affiché dans la zone détail.
