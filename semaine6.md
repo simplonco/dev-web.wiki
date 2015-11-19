@@ -257,4 +257,4 @@ Ensuite sur Github on peut créer une 'pull request' pour ajouter nos modificati
 
 :tv: Conférence [part1](https://www.youtube.com/watch?v=ZhnN1CdwvTs) [part2](https://www.youtube.com/watch?v=br_szl80J1M)
 
-[:tv: Série de mini vidéos sur l'ergo](https://www.youtube.com/watch?v=xAKnPtbfNfY&list=PLg-UKERBljNy2Yem3RJkYL1V70dpzkysC)
+[:tv: Série de vidéos sur l'ergonomie d'applications mobiles'](https://www.youtube.com/watch?v=xAKnPtbfNfY&list=PLg-UKERBljNy2Yem3RJkYL1V70dpzkysC)
