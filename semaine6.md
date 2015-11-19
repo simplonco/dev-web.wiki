@@ -137,6 +137,13 @@ Bootstrap est un framework/librairie CSS offrant :
 - une librairie d'icones
 - ...
 
+:book: Documentation officielle
+
++ [CSS :us:](http://getbootstrap.com/css)
++ [Composants :us: ](http://getbootstrap.com/components)
++ [Composants JS :us:](http://getbootstrap.com/javascript)
+
+
 [:memo: Prendre bootstrap en main - OC](https://openclassrooms.com/courses/prenez-en-main-bootstrap)
 
 [:tv: Utiliser Bootstrap :fr:](http://www.grafikart.fr/tutoriels/html-css/bootstrap-twitter-182)
