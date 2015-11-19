@@ -123,10 +123,82 @@ Cette fois ce ne sont pas les élements de la liste qui sont cliquables,
 mais 2 boutons *suivant* et *précédent*, qui permettent de faire défiler les différents pays. cf. [base](http://jsbin.com/kefava/edit?html,js,output)
 A l'ouverture de la page, le 1er élement de la liste doit être 'selected' et affiché dans la zone détail.
 
+## J4
+
+### Git
+#### Les branches
+Les branches git permettent d'apporter des modifications à un dossier, tout en préservant l'état original, et en permettant facilement d'y revenir ( sans rien perdre de son "test").
+
+Souvent la branche principale d'un projet reste sur le dernier "état fonctionnel",
+et les modifications se font sur des branches jusqu'à ce qu'on soit sûr
+qu'elles fonctionnent.
+
+```bash
+git branch maBrancheDeTest
+git checkout maBrancheTest
+```
+ou en condensé
+
+```bash
+git checkout -b maBrancheTest
+```
+
+#### Collaborer sur un projet
+Le fork permet de créer dans son compte github,
+une copie d'un projet existant, de manière à pouvoir y apporter des modifications,
+et les proposer au propriétaire du projet par la suite
+
+Une fois un projet forké, on peut le cloner sur son poste avec la commande habituelle :
+ `git clone`
+
+Une fois cloné, il faut créer une branche sur laquelle on apportera nos modifications.
+
+```bash
+git checkout -b mesModifications
+```
+
+Une fois les modifications terminées, on peut pusher notre branche sur Github
+```bash
+git push -u origin mesModifications
+```
+[:memo: Différents workflow pour travailler à plusieurs sur un projet :us:](https://www.atlassian.com/git/tutorials/comparing-workflows/centralized-workflow)
+[:memo: using pull requests :us:](https://help.github.com/articles/using-pull-requests/)
+[:memo: Fork a repo :us:](https://help.github.com/articles/fork-a-repo/)
+[:memo: fork, branches, commits & pull request :us:](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/Development-workflow-with-Git:-Fork,-Branching,-Commits,-and-Pull-Request)
+[:tv: Forker un projet sur Github :fr:](https://youtu.be/D5QGiIM1j20?t=13m19s)
+
+#### Introduction à [Bootstrap](http://getbootstrap.com)
+
+Bootstrap est un framework/librairie CSS offrant :
+- un système de grilles responsives
+- l'homogéneisation de certains comportements entre les principaux navigateurs
+- des composants ( [Dropdown](http://getbootstrap.com/components/#dropdowns),
+[Button group](http://getbootstrap.com/components/#btn-groups), [Navigation bar](http://getbootstrap.com/components/#navbar)
+[alertes modales](http://getbootstrap.com/javascript/#modals)...)
+- un thème HTML/CSS de base et des [thèmes alternatifs](https://bootswatch.com/)
+- une librairie d'icones
+
+[:memo: Prendre bootstrap en main - OC](https://openclassrooms.com/courses/prenez-en-main-bootstrap)
+
+[:tv: Utiliser Bootstrap :fr:](http://www.grafikart.fr/tutoriels/html-css/bootstrap-twitter-182)
+
+BootStrap : [Prise en main :us:](http://www.tutorialrepublic.com/twitter-bootstrap-tutorial/bootstrap-get-started.php) ,
+[gestion de formulaires :us:](http://www.tutorialrepublic.com/twitter-bootstrap-tutorial/bootstrap-forms.php)
+
+[Composants Bootstrap :us:](http://www.w3schools.com/bootstrap/bootstrap_get_started.asp)
+
+#### Autres frameworks CSS
+
+[Foundation](http://foundation.zurb.com) : "concurrent" de Bootstrap
+[PureCSS](http://purecss.io) : un autre
+
+**Grilles CSS**
+
+
 ## Annexes
 
-**[Luke Wroblewsi - UX Expert]**(http://www.lukew.com)
+**[Luke Wroblewsi, User Xperience Expert](http://www.lukew.com)**
 
 :tv: Conférence [part1](https://www.youtube.com/watch?v=ZhnN1CdwvTs) [part2](https://www.youtube.com/watch?v=br_szl80J1M)
 
-[:tv: Série de mini vidéos pour Intel](https://www.youtube.com/watch?v=xAKnPtbfNfY&list=PLg-UKERBljNy2Yem3RJkYL1V70dpzkysC)
+[:tv: Série de mini vidéos sur l'ergo](https://www.youtube.com/watch?v=xAKnPtbfNfY&list=PLg-UKERBljNy2Yem3RJkYL1V70dpzkysC)
