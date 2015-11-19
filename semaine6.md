@@ -190,7 +190,7 @@ A présent la branche master contient les modifications effectuée sur *maBranch
 On peut maintenant supprimer la branche désormais inutile.
 
  ```bash
-git branch **-d** maBrancheTest
+git branch -d maBrancheTest
  ```
 
 #### Collaborer sur un projet : Fork et pull request
