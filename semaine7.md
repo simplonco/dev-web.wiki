@@ -1,6 +1,6 @@
-Semaine 7
+# Semaine 7
 
-Objectifs :
+## Objectifs :
 - JS : JQuery
 - HTML : Composant Bootstrap
 - Git : Rebase
