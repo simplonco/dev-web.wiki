@@ -9,7 +9,8 @@
 
 [Questionnaire semaine 6](http://goo.gl/forms/gAUPQBGKLd) : JS-DOM, Bootstrap, Git
 
-
+#### Rappels JS
+[Les Tableaux](http://jsbin.com/vojeni)
 
 #### Exercice d'entrainement JS
 
@@ -19,5 +20,5 @@ Devine un nombre entre 1 et 10, avec tentative jusqu'à ce qu'on trouve
 
 [Exercice JS/DOM](http://jsbin.com/zogape/edit?html,output) : liste d'utilisateurs
 
-
 [Correction Memo animé](http://jsbin.com/quvasa/edit?html,console,output)
+
