@@ -200,7 +200,7 @@ Créer et ajouter un élément HTML
 var liste = document.getElementById('maListe')
 var li = document.createElement('li');
 li.innerText = Math.random();
-maListe.appendChild(li);
+liste.appendChild(li);
 ```
 [Exemple](http://jsbin.com/zudasejeza/2/edit?html,js,output)
 
