@@ -10,7 +10,7 @@
 [Questionnaire semaine 6](http://goo.gl/forms/gAUPQBGKLd) : JS-DOM, Bootstrap, Git
 
 #### Rappels JS
-[Les Tableaux](http://jsbin.com/vojeni)
+[Les Tableaux](http://jsbin.com/vojeni/edit?html,console)
 
 #### Exercice d'entrainement JS
 
