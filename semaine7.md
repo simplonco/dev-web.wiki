@@ -59,6 +59,9 @@ var totalNotes = [10, 12, 15, 8].reduce( function( cumul, valeur ) { return cumu
 
 La particularité de ces fonctions est d'attendre une fonction en paramètre
 
+[Learn RX](https://github.com/ReactiveX/learnrx) :
+une approche alternative pour la manipulation de tableaux, sans utiliser de boucle.
+
 
 
 #### Correction Memo
