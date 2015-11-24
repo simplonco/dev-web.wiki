@@ -36,7 +36,29 @@ var jours = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "diman
 var mois = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "aout", "septembre", "octobre", "novembre", "décembre"];
 ```
 
-Comme les tableaux représentent plusieurs éléments il est plus que conseillé d'utiliser des noms de variables au pluriel.
+Comme les tableaux représentent plusieurs éléments, il est plus que conseillé d'utiliser des noms de variables au pluriel.
+
+Les tableaux proposent plusieurs fonctions/méthodes permettant de manipuler leur contenu :
+```javascript
+tableau.push( nouvelElement); // ajoute un élement
+jours.indexOf( "jeudi"); // renvoie la position de l'item "jeudi" dans le tableau, ou -1 s'iil n'est pas dans le tableau
+jours.pop( ); // supprime le dernier élement
+jours.shift( ); // supprime le 1er élement
+```
+
+Un autre type de fonctions sont proposées par les tableaux.
+
+```javascript
+jours.forEach( function(item){...} );
+var joursMajuscule = jours.map( function(item){return item.toUpperCase()} );
+var joursde5lettres = jours.filter( function(item){return item.length == 5} );
+
+var totalNotes = [10, 12, 15, 8].reduce( function( cumul, valeur ) { return cumul + valeur });
+
+```
+
+La particularité de ces fonctions est d'attendre une fonction en paramètre
+
 
 
 #### Correction Memo
