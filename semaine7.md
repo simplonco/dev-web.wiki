@@ -62,7 +62,39 @@ La particularité de ces fonctions est d'attendre une fonction en paramètre
 [Learn RX](https://github.com/ReactiveX/learnrx) :
 une approche alternative pour la manipulation de tableaux, sans utiliser de boucle.
 
-
-
 #### Correction Memo
 [Correction Memo animé](http://jsbin.com/quvasa/edit?html,console,output)
+
+
+**[Installation de NodeJS](http://nodejs.org)**
+:warning: il est préférable d'installer NodeJS via `apt-get` cf. Annexes de bas de page
+
+# J4
+
+#### Consolidation JS
+
+**Les fonctions**
+
+**Les objets**
+
+#### [JQuery](https://jquery.com)
+Librairie javascript qui peut faire gagner du temps pour pas mal de choses :
+- accès aux élements de la dom
+- petites transitions
+- composants
+
+:warning: à utiliser avec parcimonie [http://youmightnotneedjquery.com](http://youmightnotneedjquery.com)
+
+#### [Composant Bootstrap](http://getbootstrap.com/components)
+
+# Annexes
+
+[Phonegap](http://phonegap.com)
+:warning: c'est un peu plus laborieux sous linux apparament :
+[Tuto install phonegap on ubuntu](http://jeffmcmahan.info/blog/installing-cordova-on-linux/)
+[Tuto install phonegap on ubuntu](http://dasunhegoda.com/installrun-phonegap-ubuntu/797/)
+[Phonegap on ubuntu - step by step](http://www.fifthfloorstudio.net/?p=648)
+[un autre tuto Phonegap sous ubuntu](http://www.levibotelho.com/development/the-complete-guide-to-running-phonegap-on-ubuntu/)
+
+
+**[Héberger/Publier des pages web HTML/CSS/JS sur Google drive](https://support.google.com/drive/answer/2881970?hl=fr)**
