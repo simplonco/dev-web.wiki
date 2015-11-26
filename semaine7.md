@@ -88,7 +88,9 @@ Librairie javascript qui peut faire gagner du temps pour pas mal de choses :
 - petites transitions
 - composants
 
-:warning: on a pas toujours besoin de JQuery, et il est important d'au moins comprendre comment on pourrait faire les mêmes choses en JS [http://youmightnotneedjquery.com](http://youmightnotneedjquery.com)
+:warning: on n'a pas toujours besoin de JQuery, et il est important d'au moins comprendre comment on pourrait faire les mêmes choses en JS [http://youmightnotneedjquery.com](http://youmightnotneedjquery.com)
+
+[Intro à JQuery - OC :fr:](https://openclassrooms.com/courses/simplifiez-vos-developpements-javascript-avec-jquery)
 
 #### [Composant Bootstrap](http://getbootstrap.com/components)
 

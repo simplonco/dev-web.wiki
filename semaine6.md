@@ -186,7 +186,7 @@ git checkout master
 git merge maBrancheTest
 ```
 
-A présent la branche master contient les modifications effectuée sur *maBrancheTest*.
+A présent la branche master contient les modifications effectuées sur *maBrancheTest*.
 On peut maintenant supprimer la branche désormais inutile.
 
  ```bash
