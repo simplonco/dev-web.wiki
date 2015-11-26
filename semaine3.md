@@ -178,7 +178,6 @@ Exemple de position absolute : deux div imbriquées sans width, height ni border
 :warning: pour éviter que les marges et les padding soit ajoutés à la largeur width d'un bloc
 
 ```html
-/* annule le sizing des */
 html {
   box-sizing: border-box;
 }
@@ -210,11 +209,11 @@ html {
 
 #### CSS extras
 
-[Entrainement sélecteurs CSS](http://flukeout.github.io)
+:dart:	[Entrainement sélecteurs CSS](http://flukeout.github.io)
 
-[Bonnes pratiques CSS](http://openweb.eu.org/articles/grands-principes-de-construction-moderne-de-css)
+:memo: [Bonnes pratiques CSS :fr:](http://openweb.eu.org/articles/grands-principes-de-construction-moderne-de-css)
 
-[Unités de mesure](http://outils-css.aliasdmc.fr/unites-de-longueurs-css.php)
+:memo [Unités de mesure :fr:](http://outils-css.aliasdmc.fr/unites-de-longueurs-css.php)
 
 # J3
 
@@ -262,7 +261,7 @@ Icones
 
 [**Correction notifs css**](http://jsbin.com/rejara/edit?html,output)
 
-#### Webdesign / CSS awards
+#### :trophy: Webdesign / CSS awards
 
 + http://www.awwwards.com/
 + http://www.thefwa.com/
