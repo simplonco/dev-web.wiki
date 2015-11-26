@@ -87,7 +87,6 @@ Librairie javascript qui peut faire gagner du temps pour pas mal de choses :
 - petites transitions
 - composants
 
-[jQuery : apparition / disparition fondu ](http://jsbin.com/fequko/edit?html,output)
 
 ```html
 <!doctype html>
@@ -114,6 +113,12 @@ Librairie javascript qui peut faire gagner du temps pour pas mal de choses :
 # J5
 
 ![touchthis](https://media.giphy.com/media/GPuVXyAmkMco0/giphy.gif)
+
+Vous reprendrez bien un peu de JQuery avant le week-end ? :yum:
+
+[jQuery : apparition fadeIn() / disparition fondu ](http://jsbin.com/pohorug/edit?html,output)
++ [fadeIn()](http://api.jquery.com/fadein/)
++ [fadeOut()](http://api.jquery.com/fadeout/)
 
 [:memo:Intro à JQuery - OC :fr:](https://openclassrooms.com/courses/simplifiez-vos-developpements-javascript-avec-jquery)
 
