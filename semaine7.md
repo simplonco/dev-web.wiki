@@ -70,7 +70,6 @@ Des petits défis JS pour découvrir une approche alternative pour la manipulati
 #### Correction Memo
 [Correction Memo animé](http://jsbin.com/quvasa/edit?html,console,output)
 
-
 **[Installation de NodeJS](http://nodejs.org)**
 :warning: il est préférable d'installer NodeJS via `apt-get` cf. Annexes de bas de page
 
@@ -80,13 +79,33 @@ Des petits défis JS pour découvrir une approche alternative pour la manipulati
 
 **[Les fonctions :fr:](http://fr.eloquentjavascript.net/chapter3.html)**
 
-**[Les objets :fr:](http://jsforcats.com/#objects)**
+**[Les objets et petits chats :us:](http://jsforcats.com/#objects)**
 
 #### [JQuery](https://jquery.com)
 Librairie javascript qui peut faire gagner du temps pour pas mal de choses :
 - accès aux élements de la dom
 - petites transitions
 - composants
+
+[jQuery : apparition / disparition fondu ](http://jsbin.com/fequko/edit?html,output)
+
+```html
+<!doctype html>
+<head>
+	<meta charset="UTF-8">
+	<script src="//code.jquery.com/jquery-1.11.3.min.js"></script>
+</head>
+<body>
+
+<img id="image" src="http://i.ebayimg.com/00/$T2eC16hHJHgE9n0yHGLBBRY0mkvCKw~~_35.JPG" alt="image">
+
+<button onclick="$('#image').fadeOut()">Disparition</button>
+<button onclick="$('#image').fadeIn()">Apparition</button>
+
+</body>
+</html>
+```
+[jQuery : animation, manipulation DOM](http://jsbin.com/fequko/edit?html,output)
 
 [:memo:Intro à JQuery - OC :fr:](https://openclassrooms.com/courses/simplifiez-vos-developpements-javascript-avec-jquery)
 
