@@ -78,9 +78,9 @@ Des petits défis JS pour découvrir une approche alternative pour la manipulati
 
 #### Consolidation JS
 
-**[Les fonctions](http://fr.eloquentjavascript.net/chapter3.html)**
+**[Les fonctions :fr:](http://fr.eloquentjavascript.net/chapter3.html)**
 
-**[Les objets](http://jsforcats.com/#objects)**
+**[Les objets :fr:](http://jsforcats.com/#objects)**
 
 #### [JQuery](https://jquery.com)
 Librairie javascript qui peut faire gagner du temps pour pas mal de choses :
