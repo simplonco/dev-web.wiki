@@ -90,18 +90,29 @@ Librairie javascript qui peut faire gagner du temps pour pas mal de choses :
 
 :warning: on n'a pas toujours besoin de JQuery, et il est important d'au moins comprendre comment on pourrait faire les mêmes choses en JS [http://youmightnotneedjquery.com](http://youmightnotneedjquery.com)
 
-[Intro à JQuery - OC :fr:](https://openclassrooms.com/courses/simplifiez-vos-developpements-javascript-avec-jquery)
+[:memo:Intro à JQuery - OC :fr:](https://openclassrooms.com/courses/simplifiez-vos-developpements-javascript-avec-jquery)
+
+```html
+<script src="http://code.jquery.com/jquery-1.11.3.min.js"></script>
+```
 
 #### [Composant Bootstrap](http://getbootstrap.com/components)
 
+[gestion de formulaires :us:](http://www.tutorialrepublic.com/twitter-bootstrap-tutorial/bootstrap-forms.php)
+
 # Annexes
 
-[Phonegap](http://phonegap.com)
+**[Héberger/Publier des pages web HTML/CSS/JS sur Google drive](https://support.google.com/drive/answer/2881970?hl=fr)**
+
+**[Phonegap](http://phonegap.com)**
 :warning: c'est un peu plus laborieux sous linux apparament :
+
 [Tuto install phonegap on ubuntu](http://jeffmcmahan.info/blog/installing-cordova-on-linux/)
+
 [Tuto install phonegap on ubuntu](http://dasunhegoda.com/installrun-phonegap-ubuntu/797/)
+
 [Phonegap on ubuntu - step by step](http://www.fifthfloorstudio.net/?p=648)
+
 [un autre tuto Phonegap sous ubuntu](http://www.levibotelho.com/development/the-complete-guide-to-running-phonegap-on-ubuntu/)
 
 
-**[Héberger/Publier des pages web HTML/CSS/JS sur Google drive](https://support.google.com/drive/answer/2881970?hl=fr)**
