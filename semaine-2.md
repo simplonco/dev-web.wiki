@@ -64,7 +64,10 @@ Les conditions
 + booléen : true false
 + égalité === en JS il est prudent d'utiliser systèmatiquement le strictement égal ===
 ```javascript
-console.log();
+console.log( 2 == '2');
+console.log( 2 === '2');
+console.log( 'a' !== 'b');
+console.log( 'A' == 'B');
 ```
 + inégalité !==
 + comparaisons > >= < <=

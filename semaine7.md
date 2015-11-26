@@ -22,8 +22,7 @@ Devine un nombre entre 1 et 10, avec tentative jusqu'à ce qu'on trouve
 
 #### Consolidation JS
 
-[Les Tableaux](http://jsbin.com/vojeni/edit?html,console)
-
+**Tableaux, les bases**
 Les tableaux ( *Array*, *listes* ) permettent de regrouper plusieurs objets dans une même entité.
 Chaque élément d'une *liste* est rangé dans une case numérotée, commençant par la case 0.
 
@@ -45,22 +44,28 @@ jours.indexOf( "jeudi"); // renvoie la position de l'item "jeudi" dans le tablea
 jours.pop( ); // supprime le dernier élement
 jours.shift( ); // supprime le 1er élement
 ```
+[Exemples - JsBin](http://jsbin.com/vojeni/edit?html,console)
 
-Un autre type de fonctions sont proposées par les tableaux.
+[:memo: Tableaux et objets JS pour les chats](http://jsforcats.com/#objects)
+
+
+**forEach, map, filter, reduce, every : des fonctions dans des fonctions... **
+
+Un autre type de fonctions est proposé par les tableaux. La particularité de ces fonctions est d'attendre une autre fonction en paramètre.
+En gros, ces foncitons permettent d'appeler une fonction en lui passant, tour à tour, chaque élément d'un tableau.
+Les boucles permettent de faire cela, mais ces méthodes permettent d'être plus "concis", de se focaliser sur la logique,
+sans parasiter son code avec des *variables compteurs*.
 
 ```javascript
-jours.forEach( function(item){...} );
+jours.forEach( function(item){...} ); //
 var joursMajuscule = jours.map( function(item){return item.toUpperCase()} );
 var joursde5lettres = jours.filter( function(item){return item.length == 5} );
 
 var totalNotes = [10, 12, 15, 8].reduce( function( cumul, valeur ) { return cumul + valeur });
-
 ```
 
-La particularité de ces fonctions est d'attendre une fonction en paramètre
-
-[Learn RX](https://github.com/ReactiveX/learnrx) :
-une approche alternative pour la manipulation de tableaux, sans utiliser de boucle.
+[:fire: Learn RX : Introduction interactive à la programmation (reactive) fonctionnelle :us:](https://github.com/ReactiveX/learnrx) :
+Des petits défis JS pour découvrir une approche alternative pour la manipulation de tableaux, *sans utiliser de boucle*.
 
 #### Correction Memo
 [Correction Memo animé](http://jsbin.com/quvasa/edit?html,console,output)
