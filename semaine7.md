@@ -83,7 +83,7 @@ Librairie javascript qui peut faire gagner du temps pour pas mal de choses :
 - petites transitions
 - composants
 
-:warning: à utiliser avec parcimonie [http://youmightnotneedjquery.com](http://youmightnotneedjquery.com)
+:warning: on a pas toujours besoin de JQuery, et il est important d'au moins comprendre comment on pourrait faire les mêmes choses en JS [http://youmightnotneedjquery.com](http://youmightnotneedjquery.com)
 
 #### [Composant Bootstrap](http://getbootstrap.com/components)
 
