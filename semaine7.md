@@ -73,9 +73,9 @@ une approche alternative pour la manipulation de tableaux, sans utiliser de bouc
 
 #### Consolidation JS
 
-**Les fonctions**
+**[Les fonctions](http://fr.eloquentjavascript.net/chapter3.html)**
 
-**Les objets**
+**[Les objets](http://jsforcats.com/#objects)**
 
 #### [JQuery](https://jquery.com)
 Librairie javascript qui peut faire gagner du temps pour pas mal de choses :
