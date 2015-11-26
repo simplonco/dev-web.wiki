@@ -49,7 +49,7 @@ jours.shift( ); // supprime le 1er élement
 [:memo: Tableaux et objets JS pour les chats](http://jsforcats.com/#objects)
 
 
-**forEach, map, filter, reduce, every : des fonctions dans des fonctions... **
+**forEach, map, filter, reduce, every : des fonctions dans des fonctions...**
 
 Un autre type de fonctions est proposé par les tableaux. La particularité de ces fonctions est d'attendre une autre fonction en paramètre.
 En gros, ces foncitons permettent d'appeler une fonction en lui passant, tour à tour, chaque élément d'un tableau.
