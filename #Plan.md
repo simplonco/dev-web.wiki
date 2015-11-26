@@ -14,12 +14,14 @@ Support Simplon-Lyon Promo 1
 
 [Semaine 7](https://github.com/Simplon-lyon/dev-web/wiki/semaine7) : JS : Bootstrap, JQuery, Git
 
-Semaine 8 : JS : POO, Underscore, NodeJS, Mocha
+Semaine 8 : Bootstrap, JQuery, Git
 
 Semaine 9 : Intro au Webdesign, Ergonomie, Bonnes pratiques HTML / CSS
 
-Semaine 10 : Back-end :  Introduction PHP/MYSQL
+Semaine 10 : JS : POO, Underscore, NodeJS, Mocha
 
-Semaine 11 : PHP/MYSQL/HTML
+Semaine 11 : Back-end :  Introduction PHP/MYSQL
 
-Semaine 12 : PHP/MYSQL/HTML, Wordpress
+Semaine 12 : PHP/MYSQL/HTML
+
+Semaine 13 : PHP/MYSQL/HTML - Wordpress

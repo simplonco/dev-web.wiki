@@ -88,17 +88,18 @@ Librairie javascript qui peut faire gagner du temps pour pas mal de choses :
 - petites transitions
 - composants
 
+[:memo:Intro à JQuery - OC :fr:](https://openclassrooms.com/courses/simplifiez-vos-developpements-javascript-avec-jquery)
+
 :warning: on n'a pas toujours besoin de JQuery, et il est important d'au moins comprendre comment on pourrait faire les mêmes choses en JS [http://youmightnotneedjquery.com](http://youmightnotneedjquery.com)
+
+# J5
+
+![touchthis](http://giphy.com/gifs/animated-stone-moonwalk-GPuVXyAmkMco0)
 
 [:memo:Intro à JQuery - OC :fr:](https://openclassrooms.com/courses/simplifiez-vos-developpements-javascript-avec-jquery)
 
-```html
-<script src="http://code.jquery.com/jquery-1.11.3.min.js"></script>
-```
-
 #### [Composant Bootstrap](http://getbootstrap.com/components)
-
-[gestion de formulaires :us:](http://www.tutorialrepublic.com/twitter-bootstrap-tutorial/bootstrap-forms.php)
+[Gestion de formulaires :us:](http://www.tutorialrepublic.com/twitter-bootstrap-tutorial/bootstrap-forms.php)
 
 # Annexes
 
