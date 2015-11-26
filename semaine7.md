@@ -24,8 +24,6 @@ Devine un nombre entre 1 et 10, avec tentative jusqu'à ce qu'on trouve
 
 **Tableaux, les bases**
 Les tableaux ( *Array*, *listes* ) permettent de regrouper plusieurs objets dans une même entité.
-Chaque élément d'une *liste* est rangé dans une case numérotée, commençant par la case 0.
-
 Les tableaux sont représentés à l'aide de crochets **\[ element0,element1,element2 \]**
 
 ```javascript
@@ -33,6 +31,11 @@ var tableauVide = [];
 var plats = ["Gratin de courgettes", "Soupe de potirons", "Quiche lorraine", "Frites", "Petits pois", "Riz"];
 var jours = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"];
 var mois = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "aout", "septembre", "octobre", "novembre", "décembre"];
+```
+Chaque élément d'une *liste* est rangé dans une case numérotée, en partant d'une case *n°0*
+```javascript
+console.log( '1er jour : ', jours[0] );
+console.log( '2nd jour : ', jours[1] );
 ```
 
 Comme les tableaux représentent plusieurs éléments, il est plus que conseillé d'utiliser des noms de variables au pluriel.
@@ -104,7 +107,7 @@ Librairie javascript qui peut faire gagner du temps pour pas mal de choses :
 </body>
 </html>
 ```
-[jQuery : animation, manipulation DOM](http://jsbin.com/fequko/edit?html,output)
+
 
 [:memo:Intro à JQuery - OC :fr:](https://openclassrooms.com/courses/simplifiez-vos-developpements-javascript-avec-jquery)
 
@@ -120,7 +123,14 @@ Vous reprendrez bien un peu de JQuery avant le week-end ? :yum:
 + [fadeIn()](http://api.jquery.com/fadein/)
 + [fadeOut()](http://api.jquery.com/fadeout/)
 
+[jQuery : animation, manipulation DOM](http://jsbin.com/fequko/edit?html,output)
++ [append()](http://api.jquery.com/append/) remplace document.getElementById().appendChild( .. );
+
 [:memo:Intro à JQuery - OC :fr:](https://openclassrooms.com/courses/simplifiez-vos-developpements-javascript-avec-jquery)
+[:memo:Sites dynamiques avec JQuery - OC :fr:](https://openclassrooms.com/courses/un-site-web-dynamique-avec-jquery?status=published)
+
+[Learn JQuery](https://learn.jquery.com/) » tutos articles :us:
+[:book: référence un peu plus pratique que la doc officielle]()
 
 #### [Composant Bootstrap](http://getbootstrap.com/components)
 [Gestion de formulaires :us:](http://www.tutorialrepublic.com/twitter-bootstrap-tutorial/bootstrap-forms.php)
