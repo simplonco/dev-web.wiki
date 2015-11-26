@@ -94,7 +94,7 @@ Librairie javascript qui peut faire gagner du temps pour pas mal de choses :
 
 # J5
 
-![touchthis](http://giphy.com/gifs/animated-stone-moonwalk-GPuVXyAmkMco0)
+![touchthis](https://media.giphy.com/media/GPuVXyAmkMco0/giphy.gif)
 
 [:memo:Intro à JQuery - OC :fr:](https://openclassrooms.com/courses/simplifiez-vos-developpements-javascript-avec-jquery)
 
