@@ -144,7 +144,7 @@ une appli pour gérer des sessions [Pomodoro :us:](http://pomodorotechnique.com)
 + prendre une courte pause (5 minutes) ;
 + tous les quatre pomodori prendre une pause un peu plus longue (15-20 minutes).
 
-![pmodoro-exo](https://www.evernote.com/l/AAEudu9zSUBAL5tWJYR7UKqEWMthCAYINy0)
+![pmodoro-exo](https://www.evernote.com/shard/s1/sh/2e76ef73-4940-402f-9b56-25847b50aa84/58cb61080608372d/res/99a3402c-3ba9-462a-abfd-5c2c9a639a2f/skitch.png?resizeSmall&width=832)
 
 ou
 
