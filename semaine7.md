@@ -134,8 +134,6 @@ Vous reprendrez bien un peu de JQuery avant le week-end ? :yum:
 
 [Learn JQuery](https://learn.jquery.com/) » tutos, articles, FAQ :us:
 
-[:book: référence un peu plus pratique que la doc officielle]()
-
 #### [Composant Bootstrap](http://getbootstrap.com/components)
 [Gestion de formulaires :us:](http://www.tutorialrepublic.com/twitter-bootstrap-tutorial/bootstrap-forms.php)
 
