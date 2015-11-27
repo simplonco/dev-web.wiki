@@ -2,8 +2,8 @@
 
 ## Objectifs :
 - JS : JQuery
-- HTML : Composant Bootstrap
-- Git : Rebase
+- HTML : Composants Bootstrap
+- ~~Git : Rebase~~
 
 # J1
 
@@ -34,7 +34,7 @@ var mois = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "a
 ```
 Chaque élément d'une *liste* est rangé dans une case numérotée, en partant d'une case *n°0*
 ```javascript
-console.log( '1er jour : ', jours[0] );
+console.log( '1er jour : ', jours[0] ); // affiche "lundi"
 console.log( '2nd jour : ', jours[1] );
 ```
 
@@ -49,8 +49,8 @@ jours.shift( ); // supprime le 1er élement
 ```
 [Exemples - JsBin](http://jsbin.com/vojeni/edit?html,console)
 
-[:memo: Tableaux et objets JS pour les chats](http://jsforcats.com/#objects)
-
+[:book: EloquentJS : structures de données (et chatons) :fr:](http://fr.eloquentjavascript.net/chapter4.html)
+[:memo: Tableaux et objects JS pour les chats :us:](http://jsforcats.com/#objects)
 
 **forEach, map, filter, reduce, every : des fonctions dans des fonctions...**
 
@@ -69,6 +69,8 @@ var totalNotes = [10, 12, 15, 8].reduce( function( cumul, valeur ) { return cumu
 
 [:fire: Learn RX : Introduction interactive à la programmation (reactive) fonctionnelle :us:](https://github.com/ReactiveX/learnrx) :
 Des petits défis JS pour découvrir une approche alternative pour la manipulation de tableaux, *sans utiliser de boucle*.
+
+:journal:[Un peu de programmation fonctionnelle en JS :fr:](http://www.24joursdeweb.fr/2014/un-peu-de-programmation-fonctionnelle-en-javascript/)
 
 #### Correction Memo
 [Correction Memo animé](http://jsbin.com/quvasa/edit?html,console,output)
@@ -119,17 +121,19 @@ Librairie javascript qui peut faire gagner du temps pour pas mal de choses :
 
 Vous reprendrez bien un peu de JQuery avant le week-end ? :yum:
 
-[jQuery : apparition fadeIn() / disparition fondu ](http://jsbin.com/pohorug/edit?html,output)
-+ [fadeIn()](http://api.jquery.com/fadein/)
-+ [fadeOut()](http://api.jquery.com/fadeout/)
+[Exemple jQuery : apparition fadeIn() / disparition fondu ](http://jsbin.com/pohorug/edit?html,output)
++ cf. [fadeIn()](http://api.jquery.com/fadein/)
++ cf. [fadeOut()](http://api.jquery.com/fadeout/)
 
-[jQuery : animation, manipulation DOM](http://jsbin.com/fequko/edit?html,output)
-+ [append()](http://api.jquery.com/append/) remplace document.getElementById().appendChild( .. );
+[Correction jQuery : animation, manipulation DOM](http://jsbin.com/fequko/edit?html,output)
++ cf. [append()](http://api.jquery.com/append/) remplace document.getElementById().appendChild( .. );
 
 [:memo:Intro à JQuery - OC :fr:](https://openclassrooms.com/courses/simplifiez-vos-developpements-javascript-avec-jquery)
+
 [:memo:Sites dynamiques avec JQuery - OC :fr:](https://openclassrooms.com/courses/un-site-web-dynamique-avec-jquery?status=published)
 
-[Learn JQuery](https://learn.jquery.com/) » tutos articles :us:
+[Learn JQuery](https://learn.jquery.com/) » tutos, articles, FAQ :us:
+
 [:book: référence un peu plus pratique que la doc officielle]()
 
 #### [Composant Bootstrap](http://getbootstrap.com/components)
