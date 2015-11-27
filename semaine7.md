@@ -70,7 +70,7 @@ var totalNotes = [10, 12, 15, 8].reduce( function( cumul, valeur ) { return cumu
 [:fire: Learn RX : Introduction interactive à la programmation (reactive) fonctionnelle :us:](https://github.com/ReactiveX/learnrx) :
 Des petits défis JS pour découvrir une approche alternative pour la manipulation de tableaux, *sans utiliser de boucle*.
 
-:journal:[Un peu de programmation fonctionnelle en JS :fr:](http://www.24joursdeweb.fr/2014/un-peu-de-programmation-fonctionnelle-en-javascript/)
+:memo: [Un peu de programmation fonctionnelle en JS :fr:](http://www.24joursdeweb.fr/2014/un-peu-de-programmation-fonctionnelle-en-javascript/)
 
 #### Correction Memo
 [Correction Memo animé](http://jsbin.com/quvasa/edit?html,console,output)
@@ -134,6 +134,10 @@ Vous reprendrez bien un peu de JQuery avant le week-end ? :yum:
 
 [Learn JQuery](https://learn.jquery.com/) » tutos, articles, FAQ :us:
 
+#### [Composant Bootstrap](http://getbootstrap.com/components)
+[Gestion de formulaires :us:](http://www.tutorialrepublic.com/twitter-bootstrap-tutorial/bootstrap-forms.php)
+
+
 #### Challenges JS
 
 **Pomodoro app**
@@ -156,8 +160,6 @@ ou
 
 
 
-#### [Composant Bootstrap](http://getbootstrap.com/components)
-[Gestion de formulaires :us:](http://www.tutorialrepublic.com/twitter-bootstrap-tutorial/bootstrap-forms.php)
 
 # Annexes
 
