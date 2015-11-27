@@ -134,6 +134,28 @@ Vous reprendrez bien un peu de JQuery avant le week-end ? :yum:
 
 [Learn JQuery](https://learn.jquery.com/) » tutos, articles, FAQ :us:
 
+#### Challenges JS
+
+**Pomodoro app**
+une appli pour gérer des sessions [Pomodoro :us:](http://pomodorotechnique.com) [Wikipedia :fr:](https://fr.wikipedia.org/wiki/Technique_Pomodoro)
++ décider de la tâche à effectuer ;
++ démarrer le minuteur (25 minutes) ;
++ travailler sur la tâche jusqu'à ce que le minuteur sonne et la noter comme faite ;
++ prendre une courte pause (5 minutes) ;
++ tous les quatre pomodori prendre une pause un peu plus longue (15-20 minutes).
+
+![pmodoro-exo](https://www.evernote.com/l/AAEudu9zSUBAL5tWJYR7UKqEWMthCAYINy0)
+
+ou
+
+**Morpion**
+
+**Pendu**
+
+**Puissance4**
+
+
+
 #### [Composant Bootstrap](http://getbootstrap.com/components)
 [Gestion de formulaires :us:](http://www.tutorialrepublic.com/twitter-bootstrap-tutorial/bootstrap-forms.php)
 
