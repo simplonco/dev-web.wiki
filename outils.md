@@ -22,6 +22,11 @@ Utiles pour tester quelque chose rapidement, partager un bout de code, le sauveg
 + [Scratch](https://scratch.mit.edu) : initiation ludique à la programmation
 + [Scratch : mode d'emploi](http://www.rxlabz.com/simplon/scratch/ScratchNotes1.pdf)
 
+# SVG
+[Editeur SVG en ligne](http://progers.github.io/svgedit/releases/svg-edit-2.8/svg-editor.html)
+
+# Animation
+[Fonctions de Easings](http://easings.net/fr)
 
 # HTML
 
@@ -30,8 +35,7 @@ Utiles pour tester quelque chose rapidement, partager un bout de code, le sauveg
 <img src="http://placehold.it/200x80">
 ```
 
-[Emojis ](http://www.emoji-cheat-sheet.com)
-
+[Emojis](http://www.emoji-cheat-sheet.com)
 
 # JS
 
