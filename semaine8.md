@@ -30,11 +30,28 @@ Reproduire cette maquette de galerie photo.
 **:triangular_ruler: Unités de mesures en CSS**
 
 [:memo: Les unités de mesure CSS :fr:](http://www.w3.org/Style/Examples/007/units.fr.html)
-+ em / rem
-+ vw vh
 
-[:memo: quelle unité de mesure pour quel besoin :us:](http://thenewcode.com/775/Which-CSS-Measurements-To-Use-When)
+[ 7 nouvelles unités : em, rem, vw vh,vmin vmax...](http://webdesign.tutsplus.com/articles/7-css-units-you-might-not-know-about--cms-22573)
 
+[:memo: quelle unité de mesure choisir :us:](http://thenewcode.com/775/Which-CSS-Measurements-To-Use-When)
 
 ## Annexes
 
+**Dev**
+[Quelques outils / habits pour le front-end](http://www.alsacreations.com/tuto/lire/1683-guide-ultime-pour-accelerer-son-developpement-frontend.html)
+
+**Entreprenariat**
+
+37 Signals/ BaseCamp / Bootstraped startup
+[Getting Real](https://gettingreal.37signals.com)
+[Re-work](https://37signals.com/rework/)
+
+:tv: [Unlearn your MBA - David Heinemeier-Hansson](https://www.youtube.com/watch?v=MlhAkNWC1qo)
+:tv: [A secrete for making money online - David Heinemeier-Hansson](https://www.youtube.com/watch?v=0CDXJ6bMkMY&index=1&list=PLGUdxvommyXEs3sXclqdaxPmTHWla0LeH)
+:tv: [Basecamp, Bootstraping , startups... - Jason Fried](https://www.youtube.com/watch?v=UZGS_IOPZpk)
+:tv: [Basecamp, Bootstraping , startups... - Jason Fried](https://www.youtube.com/watch?v=AmvvGDfPE1U)
+
+:fire: Lean Startup
+:tv: [Lean Startup intro - Eric Ries](https://www.youtube.com/watch?v=fEvKo90qBns)
+
+[How to build a startup - Steve Blank - Free MOOC](https://www.udacity.com/course/how-to-build-a-startup--ep245)
