@@ -13,7 +13,7 @@ Questionnaire semaine 7
 
 Reproduire cette maquette de galerie photo.
 
-**Largeur supérieure à 1024px**
+**[Largeur supérieure à 1024px](https://www.evernote.com/l/AAFBVRlrJAFKnaO3PtfJ8bo_EnalLku_5LUB/image.png)**
 
 ![big](https://www.evernote.com/l/AAFBVRlrJAFKnaO3PtfJ8bo_EnalLku_5LUB/image.png)
 
