@@ -40,7 +40,7 @@ Reproduire cette maquette de galerie photo ( sans bootstrap... pour commencer ).
 
 #### JS : Les objets
 
-Les Object permettent de créer des *entités* possédant des propriétés nommées.
+Les Object permettent de créer et de décrire des *entités* possédant des propriétés nommées.
 Chaque propriété peut contenir n'importe quelle sorte de données ( chaines de caractères, nombres, tableaux, object ...).
 
 ```javascript
@@ -68,6 +68,11 @@ for( var propriete in utilisateur){
 }
 
 ```
+
+Les objets permettent de décrire, de *modéliser des données* + ou - complexes.
+Exemples :
+- [des informations de divs](http://jsbin.com/rezoqu/1/edit?html,js,output)
+- [des écoles](http://jsbin.com/qakila/edit?html,js,output)
 
 #### JS : Les évenements
 
