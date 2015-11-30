@@ -81,7 +81,7 @@ for( var propriete in utilisateur){
 Les objets permettent de décrire, de *modéliser des données* + ou - complexes.
 Exemples :
 - [des informations de divs](http://jsbin.com/rezoqu/10/edit?html,js,output) » créer une div par
-- [des écoles](http://jsbin.com/qakila/edit?html,js,output)
+
 - des formes
 ```javascript
 var rectangle = {
@@ -102,16 +102,23 @@ var classe5emeB = {
 	id:'B',
 	referent:{ nom:'Dupont', prenom:'Luc', matiere:'Fraçais' },
 	eleves: [
-		{ nom:'Wong', prenom:'Li', notes : [
-			{ matiere:'Francais', notes:11 },
-			{ matiere:'EPS', notes:14 },
-			{
-				matiere:'SVT',
-				notes:{ trimestre1:12, trimestre2:15, trimestre3:14}
-			}
-		] }
+		{
+			nom:'Wong',
+			prenom:'Li',
+			notes : [
+				{ matiere:'Francais', notes:11 },
+				{ matiere:'EPS', notes:14 },
+				{
+					matiere:'SVT',
+					notes:{
+						trimestre1:12,
+						trimestre2:15,
+						trimestre3:14
+					}
+				}
+			]
+		},
 		{ nom:'Dupont', prenom:'Luc', matiere:'Fraçais' },
-		{ nom:'Durand', prenom:'Iris', matiere:'Fraçais' },
 		// ...
 	]
 }
