@@ -2,7 +2,7 @@
 
 Objectifs :
 + RWD, Bootstrap, Foundation
-+ JS : Objets
++ JS : Objets, Evénements
 + Git : Fork / Collaborate
 
 ## J1
@@ -12,7 +12,9 @@ Objectifs :
 
 #### Exercice RWD : Galerie photos
 
-Reproduire cette maquette de galerie photo.
+:warning: à rendre via Github lundi 7/12
+
+Reproduire cette maquette de galerie photo ( sans bootstrap... pour commencer ).
 
 **[Largeur supérieure à 1024px](https://www.evernote.com/l/AAFBVRlrJAFKnaO3PtfJ8bo_EnalLku_5LUB/image.png)**
 
@@ -67,6 +69,78 @@ for( var propriete in utilisateur){
 
 ```
 
+#### JS : Les évenements
+
+Un événement est un signal indiquant que quelque chose s'est passé dans la page HTML, par exemple que l'utilisateur a interagi avec un élément.
+
+Exemples :
++ lorsqu'on click sur un bouton : le bouton émet un event 'click'
++ lorsqu'on survole une image : l'image émet un event 'mouseover'
+
+On peut définir des écouteurs d'évenements pour *capter* ces évenements, et déclencher une/des action(s) en conséquence.
+La déclaration d'écouteurs d'évenements peut se faire en html :
+```html
+<button id="monBouton" click="faitUnTruc()">Un bouton</button>
+```
+ ou en JS ( pur )
+ ```javascript
+document.getElementById('monBouton').addEventListener('click', function(ev){
+ 	console.log('le bouton a été cliqué');
+});
+ ```
+
+ ou via JQuery
+  ```javascript
+ $('#monBouton').on('click', function(event){
+  	console.log('le bouton a été cliqué');
+ });
+  ```
+
+L'ajout d'écouteurs d'évenements en JS est surtout utile lorsqu'on créé des éléments HTML *dynamiquement*.
+
+En JS, on peut également supprimer un écouteur.
+:warning: Si on veut pouvoir enlever un écouteur, il faut utiliser une fonction nommée
+
++ en JS ( pur )
+ ```javascript
+ function reagitAuClick(ev){
+  	console.log('le bouton a été cliqué');
+ }
+
+document.getElementById('monBouton').addEventListener('click', reagitAuClick);
+
+// ...
+document.getElementById('monBouton').removeEventListener('click', reagitAuClick);
+```
+
++ via JQuery
+```javascript
+ $('#monBouton').off('click', reagitAuClick);
+```
+
+**L'Objet Event**
+
+Lorsque on utilise un écouteur d'évenement, on peut récupérer l'objet *Event*, et utiliser les informations qu'il contient :
+ + `event.target` : référence d el'objet qui a émis l'évenement
++ position de la souris :
++ touche ctrl ou shift enfoncée
+
+```javascript
+document.getElementById('monBouton').addEventListener('click', function(event){
+ 	console.log('target', event.target);
+ 	console.log('ctrl', event.ctrlKey);
+ 	console.log('pageX', event.pageX);
+ 	console.log('pageY', event.pageY);
+});
+```
+
+**Bubbling**
+
+Le DOM peut être vu comme un arbre, et les certains évenements ( MouseEvent ), ont la possiblité de *remonter* l'arbre, ce qui permet d'écouter
+l'évenement sur le conteneur direct ou un de ses parents, plutôt que sur tous les élements enfants.
+
+[Exemple de bubbling](http://jsbin.com/vihice/edit?html,console,output) : dans cet exemple,
+l'écouteur est ajouté au conteneur des boutons, et pas sur les boutons eux même.
 
 ## Annexes
 
