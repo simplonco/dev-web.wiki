@@ -80,7 +80,7 @@ for( var propriete in utilisateur){
 
 Les objets permettent de décrire, de *modéliser des données* + ou - complexes.
 Exemples :
-- [des informations de divs](http://jsbin.com/rezoqu/10/edit?html,js,output) » créer une div par
+- [des informations de divs](http://jsbin.com/rezoqu/10/edit?html,js,output) » créez en HTML les divs décrites en JS
 
 - des formes
 ```javascript
