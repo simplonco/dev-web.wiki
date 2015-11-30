@@ -40,8 +40,17 @@ Reproduire cette maquette de galerie photo ( sans bootstrap... pour commencer ).
 
 #### JS : Les objets
 
-Les Object permettent de créer et de décrire des *entités* possédant des propriétés nommées.
+Les *Object* permettent de créer et de décrire des *entités* possédant des propriétés nommées.
 Chaque propriété peut contenir n'importe quelle sorte de données ( chaines de caractères, nombres, tableaux, object ...).
+
+```javascript
+var uneForme = {};
+uneForme.type = 'rect';
+uneForme.couleur = 'yellow';
+uneForme.largeur = 200;
+uneForme.hauteur = 50;
+```
+
 
 ```javascript
 var utilisateur = { nom:"Dupont", prenom:"Luc" };
