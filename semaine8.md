@@ -80,8 +80,43 @@ for( var propriete in utilisateur){
 
 Les objets permettent de décrire, de *modéliser des données* + ou - complexes.
 Exemples :
-- [des informations de divs](http://jsbin.com/rezoqu/1/edit?html,js,output)
+- [des informations de divs](http://jsbin.com/rezoqu/10/edit?html,js,output) » créer une div par
 - [des écoles](http://jsbin.com/qakila/edit?html,js,output)
+- des formes
+```javascript
+var rectangle = {
+	couleur:'red',
+	largeur:100,
+	hauteur:60
+}
+
+var rond = {
+	couleur:'red',
+	rayon:100
+}
+```
+- une classe
+```html
+var classe5emeB = {
+	niveau:5,
+	id:'B',
+	referent:{ nom:'Dupont', prenom:'Luc', matiere:'Fraçais' },
+	eleves: [
+		{ nom:'Wong', prenom:'Li', notes : [
+			{ matiere:'Francais', notes:11 },
+			{ matiere:'EPS', notes:14 },
+			{
+				matiere:'SVT',
+				notes:{ trimestre1:12, trimestre2:15, trimestre3:14}
+			}
+		] }
+		{ nom:'Dupont', prenom:'Luc', matiere:'Fraçais' },
+		{ nom:'Durand', prenom:'Iris', matiere:'Fraçais' },
+		// ...
+	]
+}
+```
+- ...
 
 #### JS : Les évenements
 
