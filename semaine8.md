@@ -71,7 +71,7 @@ for( var propriete in utilisateur){
 ## Annexes
 
 #### Dev
-[Quelques outils / habits pour le front-end](http://www.alsacreations.com/tuto/lire/1683-guide-ultime-pour-accelerer-son-developpement-frontend.html)
+[Quelques outils / bonnes pratiques pour le front-end](http://www.alsacreations.com/tuto/lire/1683-guide-ultime-pour-accelerer-son-developpement-frontend.html)
 
 #### Entreprenariat
 
