@@ -94,7 +94,7 @@ Exemples :
 On peut définir des écouteurs d'évenements pour *capter* ces évenements, et déclencher une/des action(s) en conséquence.
 La déclaration d'écouteurs d'évenements peut se faire en html :
 ```html
-<button id="monBouton" click="faitUnTruc()">Un bouton</button>
+<button id="monBouton" onclick="faitUnTruc()">Un bouton</button>
 ```
  ou en JS ( pur )
  ```javascript
