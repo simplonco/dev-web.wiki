@@ -2,12 +2,13 @@
 
 Objectifs :
 + RWD, Bootstrap, Foundation
-+ JS : Objects
++ JS : Objets
 + Git : Fork / Collaborate
 
 ## J1
 
-Questionnaire semaine 7
+**[Questionnaire semaine 7](http://goo.gl/forms/yzDyd0az43)**
+
 
 #### Exercice RWD : Galerie photos
 
@@ -35,23 +36,58 @@ Reproduire cette maquette de galerie photo.
 
 [:memo: quelle unité de mesure choisir :us:](http://thenewcode.com/775/Which-CSS-Measurements-To-Use-When)
 
+#### JS : Les objets
+
+Les Object permettent de créer des *entités* possédant des propriétés nommées.
+Chaque propriété peut contenir n'importe quelle sorte de données ( chaines de caractères, nombres, tableaux, object ...).
+
+```javascript
+var utilisateur = { nom:"Dupont", prenom:"Luc" };
+console.log( utilisateur.nom );
+console.log( utilisateur.prenom );
+
+utilisateur.nom = "Martin";
+console.log( utilisateur.nom );
+```
+
+Pour accéder à une propriété d'objet
+
+```javascript
+utilisateur.nom
+// ou
+utilisateur["nom"]
+```
+
+Pour parcourir toutes les propriétés d'un Object on peut utiliser une variante de la boucle **for** :
+```javascript
+
+for( var propriete in utilisateur){
+	console.log( propriete + ' : ' + utilisateur[proprieté]);
+}
+
+```
+
+
 ## Annexes
 
-**Dev**
+#### Dev
 [Quelques outils / habits pour le front-end](http://www.alsacreations.com/tuto/lire/1683-guide-ultime-pour-accelerer-son-developpement-frontend.html)
 
-**Entreprenariat**
+#### Entreprenariat
 
-37 Signals/ BaseCamp / Bootstraped startup
-[Getting Real](https://gettingreal.37signals.com)
-[Re-work](https://37signals.com/rework/)
-
+**37 Signals/ BaseCamp / Bootstraped startup**
 :tv: [Unlearn your MBA - David Heinemeier-Hansson](https://www.youtube.com/watch?v=MlhAkNWC1qo)
 :tv: [A secrete for making money online - David Heinemeier-Hansson](https://www.youtube.com/watch?v=0CDXJ6bMkMY&index=1&list=PLGUdxvommyXEs3sXclqdaxPmTHWla0LeH)
 :tv: [Basecamp, Bootstraping , startups... - Jason Fried](https://www.youtube.com/watch?v=UZGS_IOPZpk)
 :tv: [Basecamp, Bootstraping , startups... - Jason Fried](https://www.youtube.com/watch?v=AmvvGDfPE1U)
 
-:fire: Lean Startup
+[Getting Real](https://gettingreal.37signals.com)
+
+[Re-work](https://37signals.com/rework/)
+
+
+**:fire: Lean Startup**
+
 :tv: [Lean Startup intro - Eric Ries](https://www.youtube.com/watch?v=fEvKo90qBns)
 
 [How to build a startup - Steve Blank - Free MOOC](https://www.udacity.com/course/how-to-build-a-startup--ep245)
