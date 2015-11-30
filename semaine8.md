@@ -76,9 +76,13 @@ for( var propriete in utilisateur){
 #### Entreprenariat
 
 **37 Signals/ BaseCamp / Bootstraped startup**
+
 :tv: [Unlearn your MBA - David Heinemeier-Hansson](https://www.youtube.com/watch?v=MlhAkNWC1qo)
+
 :tv: [A secrete for making money online - David Heinemeier-Hansson](https://www.youtube.com/watch?v=0CDXJ6bMkMY&index=1&list=PLGUdxvommyXEs3sXclqdaxPmTHWla0LeH)
+
 :tv: [Basecamp, Bootstraping , startups... - Jason Fried](https://www.youtube.com/watch?v=UZGS_IOPZpk)
+
 :tv: [Basecamp, Bootstraping , startups... - Jason Fried](https://www.youtube.com/watch?v=AmvvGDfPE1U)
 
 [Getting Real](https://gettingreal.37signals.com)
