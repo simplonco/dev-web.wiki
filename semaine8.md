@@ -96,7 +96,7 @@ var rond = {
 }
 ```
 - une classe
-```html
+```javascript
 var classe5emeB = {
 	niveau:5,
 	id:'B',
