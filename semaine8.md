@@ -122,6 +122,10 @@ var classe5emeB = {
 		// ...
 	]
 }
+
+// accès aux notes du 1er eleve
+console.log('notes', classe5emeB.eleves[0].notes) ; // affiche les notes
+
 ```
 - ...
 
