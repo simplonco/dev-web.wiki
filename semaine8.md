@@ -206,21 +206,24 @@ l'écouteur est ajouté au conteneur des boutons, et pas sur les boutons eux mê
 Créez 5 divs *HTML en JS* à partir d'un tableau de couleurs `['red', 'pink', 'green', 'yellow', 'cyan']`
 , à chaque click sur une div on change la couleur de background de la page.
 
+
+
 ## Annexes
 
 #### [LocalStorage](http://www.alsacreations.com/article/lire/1402-web-storage-localstorage-sessionstorage.html)
 Permet de sauvegarder "sur le disque" des données saisies / éditées dans une page web » exemple sauvegarder les pomodoros,
 ou le meilleur temps au memo,...
 
-#### Dev
+#### Evenement personnalisés
+[Créer et émettre des évenements](https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Creating_and_triggering_events)
+[Cross-browser custom events](tjrus.com/blog/custom-javascript-events)
+
+#### Outils
 [Quelques outils / bonnes pratiques pour le front-end](http://www.alsacreations.com/tuto/lire/1683-guide-ultime-pour-accelerer-son-developpement-frontend.html)
 
-Pour les outils/technos à explorer :
-
-HTML / CSS
+**HTML / CSS**
 - Sass / Less » pré-processeurs CSS » pseudo languages qui apportent de nouvelles fonctionnalités aux CSS
 - Foundation
--
 
 
 #### Entreprenariat
