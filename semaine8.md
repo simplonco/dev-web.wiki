@@ -192,16 +192,36 @@ document.getElementById('monBouton').addEventListener('click', function(event){
 
 **Bubbling**
 
-Le DOM peut être vu comme un arbre, et les certains évenements ( MouseEvent ), ont la possiblité de *remonter* l'arbre, ce qui permet d'écouter
+Le DOM peut être vu comme un arbre, et certains évenements ( MouseEvent par exemple ) ont la possiblité de *remonter* l'arbre, ce qui permet d'écouter
 l'évenement sur le conteneur direct ou un de ses parents, plutôt que sur tous les élements enfants.
 
 [Exemple de bubbling](http://jsbin.com/vihice/edit?html,console,output) : dans cet exemple,
 l'écouteur est ajouté au conteneur des boutons, et pas sur les boutons eux même.
 
+## J2
+
+? 1er meetup le 23/12 avec présentation / demo / workshop ?
+
+#### Exercice JS / DOM
+Créez 6 divs à partir d'un tableau de couleurs `['red', 'pink', 'green', 'yellow', 'cyan']`
+, à chaque click sur une div on change la couleur de background de la page.
+
 ## Annexes
+
+#### [LocalStorage](http://www.alsacreations.com/article/lire/1402-web-storage-localstorage-sessionstorage.html)
+Permet de sauvegarder "sur le disque" des données saisies / éditées dans une page web » exemple sauvegarder les pomodoros,
+ou le meilleur temps au memo,...
 
 #### Dev
 [Quelques outils / bonnes pratiques pour le front-end](http://www.alsacreations.com/tuto/lire/1683-guide-ultime-pour-accelerer-son-developpement-frontend.html)
+
+Pour les outils/technos à explorer :
+
+HTML / CSS
+- Sass / Less » pré-processeurs CSS » pseudo languages qui apportent de nouvelles fonctionnalités aux CSS
+- Foundation
+-
+
 
 #### Entreprenariat
 
