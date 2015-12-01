@@ -214,6 +214,8 @@ Chaque div permet de changer la background de la page **UNE SEULE FOIS**.
 
 Reprendre exercice de gestion de liste d'utilisateur en améliorant l'aspect graphique à l'aide de Bootstrap.
 
+![bootstrap exo](https://www.evernote.com/l/AAGKjkctfMRAtZKgK0s6POoK1PZN780oyYcB/image.png)
+
 ## Annexes
 
 #### [LocalStorage](http://www.alsacreations.com/article/lire/1402-web-storage-localstorage-sessionstorage.html)
@@ -228,8 +230,8 @@ ou le meilleur temps au memo,...
 [Quelques outils / bonnes pratiques pour le front-end](http://www.alsacreations.com/tuto/lire/1683-guide-ultime-pour-accelerer-son-developpement-frontend.html)
 
 **HTML / CSS**
-- Sass / Less » pré-processeurs CSS » pseudo languages qui apportent de nouvelles fonctionnalités aux CSS
-- Foundation
+- [Sass](http://sass-lang.com) / [Less](http://lesscss.org) » pré-processeurs CSS » pseudo languages qui apportent de nouvelles fonctionnalités aux CSS
+- [Foundation](http://foundation.zurb.com) » concurrent de bootstrap
 
 
 #### Entreprenariat
