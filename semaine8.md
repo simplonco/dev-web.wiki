@@ -210,6 +210,8 @@ l'écouteur est ajouté au conteneur des boutons, et pas sur les boutons eux mê
 Créez 5 divs *HTML en JS* à partir d'un tableau de couleurs `['red', 'pink', 'green', 'yellow', 'cyan']`
 Chaque div permet de changer la background de la page **UNE SEULE FOIS**.
 
+[Correction](http://jsbin.com/wayete/1/edit?html,js,output)
+
 #### Exercice Bootstrap
 
 Reprendre exercice de gestion de liste d'utilisateur en améliorant l'aspect graphique à l'aide de Bootstrap.
