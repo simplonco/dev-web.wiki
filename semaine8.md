@@ -208,9 +208,11 @@ l'écouteur est ajouté au conteneur des boutons, et pas sur les boutons eux mê
 
 #### Exercice JS / DOM
 Créez 5 divs *HTML en JS* à partir d'un tableau de couleurs `['red', 'pink', 'green', 'yellow', 'cyan']`
-, à chaque click sur une div on change la couleur de background de la page.
+Chaque div permet de changer la background de la page **UNE SEULE FOIS**.
 
+#### Exercice Bootstrap
 
+Reprendre exercice de gestion de liste d'utilisateur en améliorant l'aspect graphique à l'aide de Bootstrap.
 
 ## Annexes
 
@@ -242,13 +244,13 @@ ou le meilleur temps au memo,...
 
 :tv: [Basecamp, Bootstraping , startups... - Jason Fried](https://www.youtube.com/watch?v=AmvvGDfPE1U)
 
-[Getting Real](https://gettingreal.37signals.com)
+:book: [Getting Real](https://gettingreal.37signals.com)
 
-[Re-work](https://37signals.com/rework/)
+:book: [Re-work](https://37signals.com/rework/)
 
 
 **:fire: Lean Startup**
 
 :tv: [Lean Startup intro - Eric Ries](https://www.youtube.com/watch?v=fEvKo90qBns)
 
-[How to build a startup - Steve Blank - Free MOOC](https://www.udacity.com/course/how-to-build-a-startup--ep245)
+:mortar_board: [How to build a startup - Steve Blank - Free MOOC](https://www.udacity.com/course/how-to-build-a-startup--ep245)
