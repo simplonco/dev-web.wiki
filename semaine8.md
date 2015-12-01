@@ -203,7 +203,7 @@ l'écouteur est ajouté au conteneur des boutons, et pas sur les boutons eux mê
 ? 1er meetup le 23/12 avec présentation / demo / workshop ?
 
 #### Exercice JS / DOM
-Créez 6 divs à partir d'un tableau de couleurs `['red', 'pink', 'green', 'yellow', 'cyan']`
+Créez 5 divs *HTML en JS* à partir d'un tableau de couleurs `['red', 'pink', 'green', 'yellow', 'cyan']`
 , à chaque click sur une div on change la couleur de background de la page.
 
 ## Annexes
