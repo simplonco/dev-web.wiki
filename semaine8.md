@@ -14,7 +14,15 @@ Objectifs :
 
 :warning: à rendre via Github lundi 7/12
 
-Reproduire cette maquette de galerie photo ( sans bootstrap... pour commencer ).
+Dans un 1er temps : reproduire cette maquette de galerie photo ( sans bootstrap... pour commencer ).
+
+Puis, pour pratiquer :
+
+- le js : créer dynamiquement les divs contenant les images à partir d'un tableau d'Object photo du type :
+
+[ { titre:'monImage1', description:'blabla', url:'http://...' }, { titre:'monImage2', description:'blabla', url:'http://...' },...]
+
+- le html/ css : améliorez le graphisme, ajoutez des transitions, des animations...
 
 **[Largeur supérieure à 1024px](https://www.evernote.com/l/AAFBVRlrJAFKnaO3PtfJ8bo_EnalLku_5LUB/image.png)**
 
@@ -202,6 +210,10 @@ l'évenement sur le conteneur direct ou un de ses parents, plutôt que sur tous 
 [Exemple de bubbling](http://jsbin.com/vihice/edit?html,console,output) : dans cet exemple,
 l'écouteur est ajouté au conteneur des boutons, et pas sur les boutons eux même.
 
+[:memo: Bubbling & capturing :us:](http://javascript.info/tutorial/bubbling-and-capturing)
+
+[:memo: Evenement JS - OC :fr:](https://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javascript/les-evenements-24)
+
 ## J2
 
 ? 1er meetup le 23/12 avec présentation / demo / workshop ?
@@ -217,6 +229,32 @@ Chaque div permet de changer la background de la page **UNE SEULE FOIS**.
 Reprendre exercice de gestion de liste d'utilisateur en améliorant l'aspect graphique à l'aide de Bootstrap.
 
 ![bootstrap exo](https://www.evernote.com/l/AAGKjkctfMRAtZKgK0s6POoK1PZN780oyYcB/image.png)
+
+#### Création d'un "template" / *boilerplate* de dossier pour nouveau projet web
+1. Exemple de mise en pratique du principe du **DRY** » **Don't Repeat Yourself**
+2. Essayer de re-pensez / **améliorez continuellement vos méthodes, outils, organisation** ( mais sans non plus y passer *trop* de temps... :)
+
+Le développement d'un projet web comporte un certain nombre de tâches répétitives.
+Il existe de nombreux outils, gratuit et opensource, ou pas, destinés à essayer de nous faire gagner du temps.
+Toutefois, même si l'intégration d'outils standards/référence, "prêt à l'emploi", est progressivement nécessaire,
+ il peut être utile d'apprendre à construire, améliorer ses propres "outils".
+
++ création d'un dossier avec fichiers de base:
+	+ style-base.css : définition des régles de styles *systèmatiques* cf [CSSReset]
+	+ scripts-base.js : avec des fonctions raccourcis "à la jQuery" ( ex : des fonctions byId(), byTag()... )
+	+ index.html intégrant les le fichier css et js
+
++ [initialisation git du dossier, et dépôt sur github](https://github.com/Simplon-lyon/dev-web/wiki/Git)
+
++ pour utiliser le template :
+	- cloner le projet depuis github `git clone http://github.com/VOUS/PROJET.git`
+	- supprimez le .git `rm -rf dossier_template/.git`
+	- renommez le dossier chargé `mv dossier_template/ nouveauProjet/`
+	- initialisez git dans le nouveau dossier `cd nouveauProjet/ ; git init`
+
+L'utilisation de ce template pourrait être simplifiée en créant par exemple un alias pour lancer toutes ces instructions en une commande... à suivre donc.
+
+
 
 ## Annexes
 
