@@ -254,7 +254,10 @@ Toutefois, même si l'intégration d'outils standards/référence, "prêt à l'e
 	- renommez le dossier chargé `mv dossier_template/ nouveauProjet/`
 	- initialisez git dans le nouveau dossier `cd nouveauProjet/ ; git init`
 
-L'utilisation de ce template pourrait être simplifiée en créant par exemple un alias pour lancer toutes ces instructions en une commande... à suivre donc.
+L'utilisation de ce template pourra être simplifiée en créant par exemple un alias pour lancer toutes ces instructions en une commande.
+Cela constitue également un petit préambule à l'utilisation des outils d'automatisation front-end modernes ( NPM, Webpack, Grunt, Gulp, ... ).
+
+à suivre donc...
 
 
 ## Annexes
