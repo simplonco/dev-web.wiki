@@ -235,13 +235,12 @@ Exemple *minimum*
 ## DRY : Don't Repeat Yourself
 ####Création d'un "template" / *boilerplate* de dossier pour nouveau projet web####
 
-1. Exemple de mise en pratique du principe du **DRY** » **Don't Repeat Yourself**
-2. Essayer de re-pensez / **améliorez continuellement vos méthodes, outils, organisation** ( mais sans non plus y passer *trop* de temps... :)
+L'idée est de mettre en pratique le principe du **DRY**. Il est nécessaire d'essayer de **repensez et d'améliorez continuellement ses méthodes, outils, organisation...** (  sans non plus y passer tout son temps... :) )
 
 Le développement d'un projet web comporte un certain nombre de tâches répétitives.
-Il existe de nombreux outils, gratuit et opensource, ou pas, destinés à essayer de nous faire gagner du temps.
+Il existe de nombreux outils, gratuits et opensource, ou pas, qui peuvent nous aider à gagner du temps.
 Toutefois, même si l'intégration d'outils standards/référence, "prêt à l'emploi", est progressivement nécessaire,
- il peut être utile d'apprendre à construire, améliorer ses propres "outils".
+ il peut être utile d'apprendre à se créer ses propres "outils".
 
 + création d'un dossier avec fichiers de base:
 	+ style-base.css : définition des régles de styles *systèmatiques* cf [CSSReset]
