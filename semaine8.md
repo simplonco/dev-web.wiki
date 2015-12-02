@@ -232,7 +232,8 @@ Exemple *minimum*
 
 ![bootstrap exo](https://www.evernote.com/l/AAGKjkctfMRAtZKgK0s6POoK1PZN780oyYcB/image.png)
 
-#### Création d'un "template" / *boilerplate* de dossier pour nouveau projet web
+## DRY : Don't Repeat Yourself
+**Création d'un "template" / *boilerplate* de dossier pour nouveau projet web**
 1. Exemple de mise en pratique du principe du **DRY** » **Don't Repeat Yourself**
 2. Essayer de re-pensez / **améliorez continuellement vos méthodes, outils, organisation** ( mais sans non plus y passer *trop* de temps... :)
 
