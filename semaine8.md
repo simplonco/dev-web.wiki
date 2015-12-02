@@ -3,6 +3,7 @@
 Objectifs :
 + RWD, Bootstrap, Foundation
 + JS : Objets, Evénements
++ DRY : Don't repeat Yourself
 + Git : Fork / Collaborate
 
 ## J1
@@ -24,17 +25,11 @@ Puis, pour pratiquer :
 
 - le html/ css : améliorez le graphisme, ajoutez des transitions, des animations...
 
-**[Largeur supérieure à 1024px](https://www.evernote.com/l/AAFBVRlrJAFKnaO3PtfJ8bo_EnalLku_5LUB/image.png)**
++ [Largeur supérieure à 1024px](https://www.evernote.com/l/AAFBVRlrJAFKnaO3PtfJ8bo_EnalLku_5LUB/image.png)
 
-![big](https://www.evernote.com/l/AAFBVRlrJAFKnaO3PtfJ8bo_EnalLku_5LUB/image.png)
++ [Largeur supérieure à 600px et inférieure ou égale à 1024px](https://www.evernote.com/l/AAFPgSRuDbNLx4Zaz1uAQD7oOFLix-m7SBYB/image.png)
 
-**[Largeur supérieure à 600px et inférieure ou égale à 1024px](https://www.evernote.com/l/AAFPgSRuDbNLx4Zaz1uAQD7oOFLix-m7SBYB/image.png)**
-
-![big](https://www.evernote.com/l/AAFPgSRuDbNLx4Zaz1uAQD7oOFLix-m7SBYB/image.png)
-
-**[Largeur inférieure à 600px](https://www.evernote.com/l/AAEGOQ6hoxNJwoIBLo9AuroWACd45SvurIQB/image.png)**
-
-![big](https://www.evernote.com/l/AAEGOQ6hoxNJwoIBLo9AuroWACd45SvurIQB/image.png)
++ [Largeur inférieure à 600px](https://www.evernote.com/l/AAEGOQ6hoxNJwoIBLo9AuroWACd45SvurIQB/image.png)
 
 :bulb: Rappels utiles :
 
@@ -239,7 +234,7 @@ L'idée est de mettre en pratique le principe du **DRY**. Il est nécessaire d'e
 
 Le développement d'un projet web comporte un certain nombre de tâches répétitives.
 Il existe de nombreux outils, gratuits et opensource, ou pas, qui peuvent nous aider à gagner du temps.
-Toutefois, même si l'intégration d'outils standards/référence, "prêt à l'emploi", est progressivement nécessaire,
+Toutefois, même si l'intégration dans son workflow, d'outils standards/référence, "prêt à l'emploi", est progressivement nécessaire,
  il peut être utile d'apprendre à se créer ses propres "outils".
 
 + création d'un dossier avec fichiers de base:
@@ -259,7 +254,6 @@ L'utilisation de ce template pourra être simplifiée en créant par exemple un 
 Cela constitue également un petit préambule à l'utilisation des outils d'automatisation front-end modernes ( NPM, Webpack, Grunt, Gulp, ... ).
 
 à suivre donc...
-
 
 ## Annexes
 
