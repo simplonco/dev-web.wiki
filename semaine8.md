@@ -226,7 +226,9 @@ Chaque div permet de changer la background de la page **UNE SEULE FOIS**.
 
 #### Exercice Bootstrap
 
-Reprendre exercice de gestion de liste d'utilisateur en améliorant l'aspect graphique à l'aide de Bootstrap.
+Reprendre exercice de gestion de liste d'utilisateurs en améliorant l'aspect graphique à l'aide de Bootstrap.
+
+Exemple *minimum*
 
 ![bootstrap exo](https://www.evernote.com/l/AAGKjkctfMRAtZKgK0s6POoK1PZN780oyYcB/image.png)
 
@@ -253,7 +255,6 @@ Toutefois, même si l'intégration d'outils standards/référence, "prêt à l'e
 	- initialisez git dans le nouveau dossier `cd nouveauProjet/ ; git init`
 
 L'utilisation de ce template pourrait être simplifiée en créant par exemple un alias pour lancer toutes ces instructions en une commande... à suivre donc.
-
 
 
 ## Annexes
