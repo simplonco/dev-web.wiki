@@ -43,8 +43,8 @@ Puis, pour pratiquer :
 
 #### JS : Les objets
 
-Les *Object* permettent de créer et de décrire des *entités* possédant des propriétés nommées.
-Chaque propriété peut contenir n'importe quelle sorte de données ( chaines de caractères, nombres, tableaux, object ...).
+Les *Object* permettent de créer et de décrire des *entités* auxquelles on peut définir soi même des propriétés.
+Chaque propriété peut contenir n'importe quelle sorte de données ( chaines de caractères, nombres, tableaux,... object ...).
 
 ```javascript
 var uneForme = {};
