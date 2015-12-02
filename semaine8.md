@@ -221,7 +221,7 @@ Chaque div permet de changer la background de la page **UNE SEULE FOIS**.
 
 #### Exercice Bootstrap
 
-Reprendre exercice de gestion de liste d'utilisateurs en améliorant l'aspect graphique à l'aide de Bootstrap.
+Reprendre exercice de [gestion de liste d'utilisateurs](http://jsbin.com/zogape/edit?html,output) en améliorant l'aspect graphique à l'aide de Bootstrap.
 
 Exemple *minimum*
 
@@ -261,7 +261,7 @@ Cela constitue également un petit préambule à l'utilisation des outils d'auto
 Permet de sauvegarder "sur le disque" des données saisies / éditées dans une page web » exemple sauvegarder les pomodoros,
 ou le meilleur temps au memo,...
 
-#### Evenement personnalisés
+#### Evénements personnalisés
 [Créer et émettre des évenements](https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Creating_and_triggering_events)
 [Cross-browser custom events](tjrus.com/blog/custom-javascript-events)
 
