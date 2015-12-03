@@ -1,7 +1,7 @@
 # Semaine 8
 
 Objectifs :
-+ RWD, Bootstrap, Foundation
++ RWD, Bootstrap, ~~Foundation~~
 + JS : Objets, Evénements
 + DRY : Don't repeat Yourself
 + Git : Fork / Collaborate
@@ -260,6 +260,10 @@ Cela constitue également un petit préambule à l'utilisation des outils d'auto
 Rappels J2
 
 #### Shell : Création d'alias pour l'utilisation du template de [dossier web](http://github.com/Simplon-lyon/web-default.git)
+dans ~.bash_aliases, créez un alias *npj* (*nouveau projet*).
+```bash
+alias npj=''
+```
 
 #### Point sur avancement du projet exploration / restitution
 
