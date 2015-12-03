@@ -17,6 +17,12 @@ Objectifs :
 
 Dans un 1er temps : reproduire cette maquette de galerie photo ( sans bootstrap... pour commencer ).
 
++ [Largeur supérieure à 1024px](https://www.evernote.com/l/AAFBVRlrJAFKnaO3PtfJ8bo_EnalLku_5LUB/image.png)
+
++ [Largeur supérieure à 600px et inférieure ou égale à 1024px](https://www.evernote.com/l/AAFPgSRuDbNLx4Zaz1uAQD7oOFLix-m7SBYB/image.png)
+
++ [Largeur inférieure à 600px](https://www.evernote.com/l/AAEGOQ6hoxNJwoIBLo9AuroWACd45SvurIQB/image.png)
+
 Puis, pour pratiquer :
 
 - le js : créer dynamiquement les divs contenant les images à partir d'un tableau d'Object photo du type :
@@ -25,11 +31,7 @@ Puis, pour pratiquer :
 
 - le html/ css : améliorez le graphisme, ajoutez des transitions, des animations...
 
-+ [Largeur supérieure à 1024px](https://www.evernote.com/l/AAFBVRlrJAFKnaO3PtfJ8bo_EnalLku_5LUB/image.png)
 
-+ [Largeur supérieure à 600px et inférieure ou égale à 1024px](https://www.evernote.com/l/AAFPgSRuDbNLx4Zaz1uAQD7oOFLix-m7SBYB/image.png)
-
-+ [Largeur inférieure à 600px](https://www.evernote.com/l/AAEGOQ6hoxNJwoIBLo9AuroWACd45SvurIQB/image.png)
 
 :bulb: Rappels utiles :
 
@@ -312,9 +314,9 @@ ou le meilleur temps au memo,...
 
 :tv: [A secrete for making money online - David Heinemeier-Hansson](https://www.youtube.com/watch?v=0CDXJ6bMkMY&index=1&list=PLGUdxvommyXEs3sXclqdaxPmTHWla0LeH)
 
-:tv: [Basecamp, Bootstraping , startups... - Jason Fried](https://www.youtube.com/watch?v=UZGS_IOPZpk)
+:tv: [Basecamp, Bootstraping , startups... 1 - Jason Fried](https://www.youtube.com/watch?v=UZGS_IOPZpk)
 
-:tv: [Basecamp, Bootstraping , startups... - Jason Fried](https://www.youtube.com/watch?v=AmvvGDfPE1U)
+:tv: [Basecamp, Bootstraping , startups... 2 - Jason Fried](https://www.youtube.com/watch?v=AmvvGDfPE1U)
 
 :book: [Getting Real](https://gettingreal.37signals.com)
 
