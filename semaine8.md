@@ -276,8 +276,8 @@ Permet de sauvegarder "sur le disque" des données saisies / éditées dans une 
 ou le meilleur temps au memo,...
 
 #### Evénements personnalisés
-[Créer et émettre des évenements](https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Creating_and_triggering_events)
-[Cross-browser custom events](tjrus.com/blog/custom-javascript-events)
++ [Créer et émettre des évenements](https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Creating_and_triggering_events)
++ [Cross-browser custom events](tjrus.com/blog/custom-javascript-events)
 
 #### Outils
 [Quelques outils / bonnes pratiques pour le front-end](http://www.alsacreations.com/tuto/lire/1683-guide-ultime-pour-accelerer-son-developpement-frontend.html)
@@ -288,6 +288,14 @@ ou le meilleur temps au memo,...
 
 
 #### Entreprenariat
+
+
+**:fire: Lean Startup**
+
+:tv: [Lean Startup intro - Eric Ries](https://www.youtube.com/watch?v=fEvKo90qBns)
+
+:mortar_board: [How to build a startup - Steve Blank - :tv: MOOC gratuit :us:](https://www.udacity.com/course/how-to-build-a-startup--ep245)
+
 
 **37 Signals/ BaseCamp / Bootstraped startup**
 
@@ -303,9 +311,3 @@ ou le meilleur temps au memo,...
 
 :book: [Re-work](https://37signals.com/rework/)
 
-
-**:fire: Lean Startup**
-
-:tv: [Lean Startup intro - Eric Ries](https://www.youtube.com/watch?v=fEvKo90qBns)
-
-:mortar_board: [How to build a startup - Steve Blank - Free MOOC](https://www.udacity.com/course/how-to-build-a-startup--ep245)
