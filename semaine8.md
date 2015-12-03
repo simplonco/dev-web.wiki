@@ -267,7 +267,7 @@ dans ~.bash_aliases, créez un alias *npj* (*nouveau projet*).
 alias npj='git clone http://github.com/VOUS/DOSSIER.git ; rm -rf dossier_template/.git ; mv dossier_template/ '
 ```
 
-**Utilisation* ( :warning: re-démarrez la console après enregistrement de l'alias )
+**Utilisation** ( :warning: re-démarrez la console après enregistrement de l'alias )
 ```bash
 npj monNouveauProjet/
 ```
