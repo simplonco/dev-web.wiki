@@ -262,8 +262,9 @@ Rappels J2
 #### Shell : Création d'alias pour l'utilisation du template de [dossier web](http://github.com/Simplon-lyon/web-default.git)
 dans ~.bash_aliases, créez un alias *npj* (*nouveau projet*).
 ```bash
-alias npj=''
+alias npj='git clone http://github.com/VOUS/DOSSIER.git ; '
 ```
+
 
 #### Point sur avancement du projet exploration / restitution
 
@@ -273,7 +274,11 @@ alias npj=''
 
 ![exciting](https://media4.giphy.com/media/xTiTnvMb8gkmBvwFiM/200.gif)
 
+#### [Utiliser la console sous Windows](http://playntek.fr/logiciel/cmder-l'invite-de-commande-de-windows-ultime)
+À creuser : Cmder, Powershell, cigwin, consoleZ
+
 ## Annexes
+
 
 #### [LocalStorage](http://www.alsacreations.com/article/lire/1402-web-storage-localstorage-sessionstorage.html)
 Permet de sauvegarder "sur le disque" des données saisies / éditées dans une page web » exemple sauvegarder les pomodoros,
@@ -288,7 +293,7 @@ ou le meilleur temps au memo,...
 
 **HTML / CSS**
 - [Sass](http://sass-lang.com) / [Less](http://lesscss.org) » pré-processeurs CSS » pseudo languages qui apportent de nouvelles fonctionnalités aux CSS
-- [Foundation](http://foundation.zurb.com) » concurrent de bootstrap
+- [Foundation](http://foundation.zurb.com) » concurrent de bootstrap » [:tv: Bootstrap 6 est sorti depuis qlq jours](https://www.youtube.com/watch?v=aEotvNIrrmg)
 
 
 #### Entreprenariat
