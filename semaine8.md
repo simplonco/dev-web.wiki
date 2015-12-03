@@ -290,7 +290,8 @@ npj monNouveauProjet/
 
 #### JS
 
-**Evénements personnalisés*
+**Evénements personnalisés**
+
 + [Créer et émettre des évenements](https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Creating_and_triggering_events)
 + [Cross-browser custom events](tjrus.com/blog/custom-javascript-events)
 
