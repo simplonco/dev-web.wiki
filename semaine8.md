@@ -287,15 +287,18 @@ npj monNouveauProjet/
 #### [Utiliser la console sous Windows](http://playntek.fr/logiciel/cmder-l'invite-de-commande-de-windows-ultime)
 À creuser : Cmder, Powershell, cigwin, consoleZ
 
-#### [LocalStorage](http://www.alsacreations.com/article/lire/1402-web-storage-localstorage-sessionstorage.html)
-Permet de sauvegarder "sur le disque" des données saisies / éditées dans une page web » exemple sauvegarder les pomodoros,
-ou le meilleur temps au memo,...
 
-#### Evénements personnalisés
+#### JS
+
+**Evénements personnalisés*
 + [Créer et émettre des évenements](https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Creating_and_triggering_events)
 + [Cross-browser custom events](tjrus.com/blog/custom-javascript-events)
 
-#### Outils
+[**LocalStorage**](http://www.alsacreations.com/article/lire/1402-web-storage-localstorage-sessionstorage.html)
+Permet de sauvegarder "sur le disque" des données saisies / éditées dans une page web » exemple sauvegarder les pomodoros,
+ou le meilleur temps au memo,...
+
+#### HTML / CSS
 [Quelques outils / bonnes pratiques pour le front-end](http://www.alsacreations.com/tuto/lire/1683-guide-ultime-pour-accelerer-son-developpement-frontend.html)
 
 **HTML / CSS**
@@ -304,7 +307,6 @@ ou le meilleur temps au memo,...
 
 
 #### Entreprenariat
-
 
 **:fire: Lean Startup**
 
