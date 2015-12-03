@@ -264,7 +264,12 @@ Rappels J2
 #### Shell : Création d'alias pour l'utilisation du template de [dossier web](http://github.com/Simplon-lyon/web-default.git)
 dans ~.bash_aliases, créez un alias *npj* (*nouveau projet*).
 ```bash
-alias npj='git clone http://github.com/VOUS/DOSSIER.git ; '
+alias npj='git clone http://github.com/VOUS/DOSSIER.git ; rm -rf dossier_template/.git ; mv dossier_template/ '
+```
+
+**Utilisation* ( :warning: re-démarrez la console après enregistrement de l'alias )
+```bash
+npj monNouveauProjet/
 ```
 
 
