@@ -281,11 +281,11 @@ npj monNouveauProjet/
 
 ![exciting](https://media4.giphy.com/media/xTiTnvMb8gkmBvwFiM/200.gif)
 
-#### [Utiliser la console sous Windows](http://playntek.fr/logiciel/cmder-l'invite-de-commande-de-windows-ultime)
-À creuser : Cmder, Powershell, cigwin, consoleZ
 
 ## Annexes
 
+#### [Utiliser la console sous Windows](http://playntek.fr/logiciel/cmder-l'invite-de-commande-de-windows-ultime)
+À creuser : Cmder, Powershell, cigwin, consoleZ
 
 #### [LocalStorage](http://www.alsacreations.com/article/lire/1402-web-storage-localstorage-sessionstorage.html)
 Permet de sauvegarder "sur le disque" des données saisies / éditées dans une page web » exemple sauvegarder les pomodoros,
