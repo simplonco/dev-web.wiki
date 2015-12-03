@@ -255,6 +255,18 @@ Cela constitue également un petit préambule à l'utilisation des outils d'auto
 
 à suivre donc...
 
+## J4
+
+Rappel J3
+
+#### Shell : Création d'alias
+
+#### Point sur avancement du projet exploration / restitution
+
+#### Git fork / pull request
+
+
+
 ## Annexes
 
 #### [LocalStorage](http://www.alsacreations.com/article/lire/1402-web-storage-localstorage-sessionstorage.html)

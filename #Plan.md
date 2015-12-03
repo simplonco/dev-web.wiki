@@ -14,7 +14,7 @@ Support Simplon-Lyon Promo 1
 
 [Semaine 7](https://github.com/Simplon-lyon/dev-web/wiki/semaine7) : JS : Bootstrap, JQuery, Git
 
-Semaine 8 : Bootstrap, JQuery, Git
+[Semaine 8](Semaine8) : JS : Object, Events / Bootstrap / DRY / Shell
 
 Semaine 9 : Intro au Webdesign, Ergonomie, Bonnes pratiques HTML / CSS
 
