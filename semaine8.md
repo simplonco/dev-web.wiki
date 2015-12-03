@@ -275,7 +275,7 @@ npj monNouveauProjet/
 
 #### Point sur avancement du projet exploration / restitution
 
-#### Git fork / pull request
+#### [Git fork / pull request](https://github.com/Simplon-lyon/dev-web/wiki/Git#collaborer-sur-un-projet--fork-et-pull-request)
 
 ## J5
 
