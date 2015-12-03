@@ -257,15 +257,17 @@ Cela constitue également un petit préambule à l'utilisation des outils d'auto
 
 ## J4
 
-Rappel J3
+Rappels J3
 
-#### Shell : Création d'alias
+#### Shell : Création d'alias pour l'utilisation du template de [dossier web](http://github.com/Simplon-lyon/web-default.git)
 
 #### Point sur avancement du projet exploration / restitution
 
 #### Git fork / pull request
 
+## J5
 
+![exciting](https://media4.giphy.com/media/xTiTnvMb8gkmBvwFiM/200.gif)
 
 ## Annexes
 
