@@ -49,10 +49,10 @@ Questionnaire Semaine 8 : RWD, JS : Object & Events, Bootstrap
 ##### Design Guidelines
 
 - [Apple Design guidelines](https://developer.apple.com/design/)
-	- [Apple iOS Human Interface Guidelines](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/)
-	- [Apple OSX Human Interface Guidelines](https://developer.apple.com/library/mac/documentation/UserExperience/Conceptual/OSXHIGuidelines/)
-	- [Apple watchOS Human Interface Guidelines](https://developer.apple.com/watch/human-interface-guidelines/)
-	- [Apple tvOS Human Interface Guidelines](https://developer.apple.com/tvos/human-interface-guidelines/)
+  - [Apple iOS Human Interface Guidelines](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/)
+  - [Apple OSX Human Interface Guidelines](https://developer.apple.com/library/mac/documentation/UserExperience/Conceptual/OSXHIGuidelines/)
+  - [Apple watchOS Human Interface Guidelines](https://developer.apple.com/watch/human-interface-guidelines/)
+  - [Apple tvOS Human Interface Guidelines](https://developer.apple.com/tvos/human-interface-guidelines/)
 
 - [Google Material Design](https://www.google.com/design/spec/material-design/introduction.html)
 	- [Google Design](https://design.google.com)
@@ -61,9 +61,9 @@ Questionnaire Semaine 8 : RWD, JS : Object & Events, Bootstrap
 - [Saleforce Lightning Design System](https://www.lightningdesignsystem.com) : [:newspaper: Présentation](https://medium.com/salesforce-ux/salesforce-lightning-design-system-lightning-experience-everywhere-dd15400da69#.i860zxfmh)
 
 ##### Inspiration
-[ffffound](http://ffffound.com) : galerie d'image
-[Dribbble](https://dribbble.com) : réseau social / portfolio pour designers
-[Behance](https://www.behance.net) : réseau social / portfolio pour designers ( racheté par Adobe )
++ [ffffound](http://ffffound.com) : galerie d'image
++ [Dribbble](https://dribbble.com) : réseau social / portfolio pour designers
++ [Behance](https://www.behance.net) : réseau social / portfolio pour designers ( racheté par Adobe )
 
 ### UI, Ergonomie, UX
 
