@@ -42,7 +42,7 @@ Questionnaire Semaine 8 : RWD, JS : Object & Events, Bootstrap
 - 2010 :
 - 2012 : ~~Skeuomorphism~~ » Flat, Responsive
 - [2015](2016 web design trends) : Video Background, SVG Anims
-- 2016 : [Prédiction1](http://www.creativebloq.com/web-design/trends-2016-111517914){:target="_blank"}
+- 2016 : [Prédiction1](http://www.creativebloq.com/web-design/trends-2016-111517914)
 
 ##### Design Guidelines
 
@@ -52,16 +52,16 @@ Questionnaire Semaine 8 : RWD, JS : Object & Events, Bootstrap
 	- [Apple watchOS Human Interface Guidelines](https://developer.apple.com/watch/human-interface-guidelines/)
 	- [Apple tvOS Human Interface Guidelines](https://developer.apple.com/tvos/human-interface-guidelines/)
 
-- [Google Material Design](https://www.google.com/design/spec/material-design/introduction.html){:target="_blank"}
-	- [Google Design](https://design.google.com){:target="_blank"}
+- [Google Material Design](https://www.google.com/design/spec/material-design/introduction.html)
+	- [Google Design](https://design.google.com)
 
-- [Microsoft : Design Universal Windows App](https://dev.windows.com/fr-fr/design){:target="_blank"}
-- [Saleforce Lightning Design System](https://www.lightningdesignsystem.com) : [:newspaper: Présentation](https://medium.com/salesforce-ux/salesforce-lightning-design-system-lightning-experience-everywhere-dd15400da69#.i860zxfmh){:target="_blank"}
+- [Microsoft : Design Universal Windows App](https://dev.windows.com/fr-fr/design)
+- [Saleforce Lightning Design System](https://www.lightningdesignsystem.com) : [:newspaper: Présentation](https://medium.com/salesforce-ux/salesforce-lightning-design-system-lightning-experience-everywhere-dd15400da69#.i860zxfmh)
 
 ##### Inspiration
-[ffffound](http://ffffound.com){:target="_blank"} : galerie d'image
-[Dribbble](https://dribbble.com){:target="_blank"} : réseau social / portfolio pour designers
-[Behance](https://www.behance.net){:target="_blank"} : réseau social / portfolio pour designers ( racheté par Adobe )
+[ffffound](http://ffffound.com) : galerie d'image
+[Dribbble](https://dribbble.com) : réseau social / portfolio pour designers
+[Behance](https://www.behance.net) : réseau social / portfolio pour designers ( racheté par Adobe )
 
 ### UI, Ergonomie, UX
 
