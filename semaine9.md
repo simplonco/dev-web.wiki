@@ -38,10 +38,10 @@ Questionnaire Semaine 8 : RWD, JS : Object & Events, Bootstrap
 [:newspaper: In defense of eye candy](http://alistapart.com/article/indefenseofeyecandy)
 
 ##### Trends
-- 2000 :
-- 2010 :
+- 1995 - 2010 : [évolution du Web Design](https://creativemarket.com/blog/2013/05/13/evolution-of-web-design)
+	 - [2010](http://www.smashingmagazine.com/2010/05/web-design-trends-2010/)
 - 2012 : ~~Skeuomorphism~~ » Flat, Responsive
-- [2015](2016 web design trends) : Video Background, SVG Anims
+- [2015]() : Video Background, SVG Anims
 - 2016 : [Prédiction1](http://www.creativebloq.com/web-design/trends-2016-111517914)
 
 ##### Design Guidelines
@@ -70,3 +70,13 @@ Questionnaire Semaine 8 : RWD, JS : Object & Events, Bootstrap
 ## Annexes
 
 [:dart: Des challenges, des tutos web :us: ](http://www.freecodecamp.com)
+
+#### Communautés Lyon
+
+[Lyon JS](http://lyonjs.org) / [Twitter](https://twitter.com/lyonjs)
+
+[La cuisine du web](http://www.lacuisineduweb.com)
+
+[IxDA](http://www.ixda-lyon.fr) / [Twitter](https://twitter.com/interactif_lyon)
+
+[Mix-IT - 21+22/04/2016](http://www.mix-it.fr/home) / [Twitter](https://twitter.com/mixit_lyon)
