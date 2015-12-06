@@ -1,0 +1,72 @@
+# Semaine 9
+
+#### Objectifs
++ JS orienté Objet
++ Intro au Webdesign et à Ergonomie
+
+## J1
+
+Questionnaire Semaine 8 : RWD, JS : Object & Events, Bootstrap
+
+### JS Orienté Objet
+
+
+
++ [:tv: Prog. orienté Objet en JS - Grafikart :fr:](http://www.grafikart.fr/tutoriels/javascript/poo-javascript-object-466) (:watch: 25mn)
++ [:memo: Les Objets en JS - OpenClassroom:fr:](https://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javascript/les-objets-5)
++ [:book: Prog. orientée Objet - EloquentJS :fr:](http://fr.eloquentjavascript.net/chapter8.html)
++ [:memo: POO , Prototype et JS :fr:](http://sebastien-dupire.info/faire-de-la-poo-avec-javascript.html)
++ [:memo: MDN - JS Orienté Objet :fr:](https://developer.mozilla.org/fr/docs/Web/JavaScript/Introduction_à_JavaScript_orienté_objet)
+
+
+### Principes de (Web)design
+
++ Histoire de l'Art
++ PAO / Print
++ Web
++ App
+
+[8 universal web design principles](http://conversionxl.com/8-universal-web-design-principles-you-should-to-know/)
+- [Visual Hierarchy](http://52weeksofux.com/post/443828775/visual-hierarchy)
+- proximity
+- similarity
+- [Hick's law](http://uxdesign.smashingmagazine.com/2012/02/23/redefining-hicks-law/)
+- proportion
+
+[:memo: Design principles](http://www.sylvantech.com/~talin/projects/ui_design.html)
+
+[:newspaper: In defense of eye candy](http://alistapart.com/article/indefenseofeyecandy)
+
+##### Trends
+- 2000 :
+- 2010 :
+- 2012 : ~~Skeuomorphism~~ » Flat, Responsive
+- [2015](2016 web design trends) : Video Background, SVG Anims
+- 2016 : [Prédiction1](http://www.creativebloq.com/web-design/trends-2016-111517914){:target="_blank"}
+
+##### Design Guidelines
+
+- [Apple Design guidelines](https://developer.apple.com/design/)
+	- [Apple iOS Human Interface Guidelines](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/)
+	- [Apple OSX Human Interface Guidelines](https://developer.apple.com/library/mac/documentation/UserExperience/Conceptual/OSXHIGuidelines/)
+	- [Apple watchOS Human Interface Guidelines](https://developer.apple.com/watch/human-interface-guidelines/)
+	- [Apple tvOS Human Interface Guidelines](https://developer.apple.com/tvos/human-interface-guidelines/)
+
+- [Google Material Design](https://www.google.com/design/spec/material-design/introduction.html){:target="_blank"}
+	- [Google Design](https://design.google.com){:target="_blank"}
+
+- [Microsoft : Design Universal Windows App](https://dev.windows.com/fr-fr/design){:target="_blank"}
+- [Saleforce Lightning Design System](https://www.lightningdesignsystem.com) : [:newspaper: Présentation](https://medium.com/salesforce-ux/salesforce-lightning-design-system-lightning-experience-everywhere-dd15400da69#.i860zxfmh){:target="_blank"}
+
+##### Inspiration
+[ffffound](http://ffffound.com){:target="_blank"} : galerie d'image
+[Dribbble](https://dribbble.com){:target="_blank"} : réseau social / portfolio pour designers
+[Behance](https://www.behance.net){:target="_blank"} : réseau social / portfolio pour designers ( racheté par Adobe )
+
+### UI, Ergonomie, UX
+
+[:book: 52 weeks of UX ](http://52weeksofux.com/tagged/week_1)
+
+## Annexes
+
+[:dart: Des challenges, des tutos web :us: ](http://www.freecodecamp.com)
