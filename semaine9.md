@@ -40,7 +40,9 @@ Questionnaire Semaine 8 : RWD, JS : Object & Events, Bootstrap
 ##### Trends
 - 1995 - 2010 : [évolution du Web Design](https://creativemarket.com/blog/2013/05/13/evolution-of-web-design)
 	 - [2010](http://www.smashingmagazine.com/2010/05/web-design-trends-2010/)
-- 2012 : ~~Skeuomorphism~~ » Flat, Responsive
+- [2004-2015](http://www.templatemonster.com/infographics/web-design-trends-years-2004-2014.php)
+- 2012 : Skeuomorphism
+- 2013 : ~~Skeuomorphism~~ » Flat
 - [2015]() : Video Background, SVG Anims
 - 2016 : [Prédiction1](http://www.creativebloq.com/web-design/trends-2016-111517914)
 
