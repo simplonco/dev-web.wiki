@@ -2,11 +2,11 @@
 
 #### Objectifs
 + JS orienté Objet
-+ Intro au Webdesign et à Ergonomie
++ Webdesign / Ergonomie
 
 ## J1
 
-Questionnaire Semaine 8 : RWD, JS : Object & Events, Bootstrap
+[Questionnaire Semaine 8](http://goo.gl/forms/l4QmCmSALZ) : RWD, JS : Object & Events, Bootstrap
 
 ### JS Orienté Objet
 
