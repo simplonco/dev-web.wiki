@@ -34,8 +34,8 @@ Créez une classe Produit :
 - prix
 
 Créez une classe Panier avec :
-- une méthode ajouter( produit )
-- une méthode retirer( produit )
+- une méthode ajoute( produit )
+- une méthode retire( produit )
 - une proprieté totalHT
 - une proprieté totalTTC
 
