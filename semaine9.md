@@ -39,6 +39,18 @@ Créez une classe Panier avec :
 - une proprieté totalHT
 - une proprieté totalTTC
 
+Utilisation :
+```javascript
+var baguette = new Produit( 1,'tomates', 0.95);
+var croissant = new Produit( 2, 'croissant', 0.90);
+
+var panier = new Panier();
+panier.ajoute(baguette);
+panier.ajoute(croissant);
+
+console.log(panier.totalHT);
+console.log(panier.totalTTC);
+```
 
 ### Principes de (Web)design
 
