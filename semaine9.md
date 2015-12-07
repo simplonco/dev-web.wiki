@@ -39,7 +39,8 @@ Créez une classe Panier avec :
 - une proprieté totalHT
 - une proprieté totalTTC
 
-Utilisation :
+**Utilisation** : ajouter ce qu'il faut à ce [code de base](http://jsbin.com/botala/2/edit?js,console) pour qu'il fonctionne.
+
 ```javascript
 var baguette = new Produit( 'Baguette', 0.95);
 var croissant = new Produit( 'Croissant', 0.90);
@@ -51,6 +52,8 @@ panier.ajoute(croissant);
 console.log(panier.totalHT);
 console.log(panier.totalTTC);
 ```
+
+
 
 ### Principes de (Web)design
 
