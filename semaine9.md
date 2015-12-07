@@ -8,6 +8,8 @@
 
 [Questionnaire Semaine 8](http://goo.gl/forms/l4QmCmSALZ) : RWD, JS : Object & Events, Bootstrap
 
+[Rendus maquette et liste d'utilisateurs](https://mensuel.framapad.org/p/simply-rwd0)
+
 ### JS Orienté Objet
 
 + [:tv: Prog. orienté Objet en JS - Grafikart :fr:](http://www.grafikart.fr/tutoriels/javascript/poo-javascript-object-466) (:watch: 25mn)
@@ -30,6 +32,7 @@
 - similarity
 - [Hick's law](http://uxdesign.smashingmagazine.com/2012/02/23/redefining-hicks-law/)
 - proportion
+- ...
 
 [:memo: Design principles](http://www.sylvantech.com/~talin/projects/ui_design.html)
 
