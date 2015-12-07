@@ -42,8 +42,8 @@ Créez une classe Panier avec :
 **Utilisation** : ajouter ce qu'il faut à ce [code de base](http://jsbin.com/botala/2/edit?js,console) pour qu'il fonctionne.
 
 ```javascript
-var baguette = new Produit( 'Baguette', 0.95);
-var croissant = new Produit( 'Croissant', 0.90);
+var baguette = new Produit( 'Baguette', 0.85); // prix HT
+var croissant = new Produit( 'Croissant', 0.80);
 
 var panier = new Panier();
 panier.ajoute(baguette);
