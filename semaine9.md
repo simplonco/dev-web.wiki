@@ -41,8 +41,8 @@ Créez une classe Panier avec :
 
 Utilisation :
 ```javascript
-var baguette = new Produit( 'tomates', 0.95);
-var croissant = new Produit( 'croissant', 0.90);
+var baguette = new Produit( 'Baguette', 0.95);
+var croissant = new Produit( 'Croissant', 0.90);
 
 var panier = new Panier();
 panier.ajoute(baguette);
