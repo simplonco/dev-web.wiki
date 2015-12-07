@@ -27,6 +27,18 @@ Créez une classe Chrono avec :
 + une méthode stop()
 + une propriété currentTime
 
+**Exemple 2** :
+
+Créez une classe Produit :
+- nom
+- prix
+
+Créez une classe Panier avec :
+- une méthode ajouter( produit )
+- une méthode retirer( produit )
+- une proprieté totalHT
+- une proprieté totalTTC
+
 
 ### Principes de (Web)design
 
