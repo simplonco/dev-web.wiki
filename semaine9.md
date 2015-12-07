@@ -10,8 +10,6 @@ Questionnaire Semaine 8 : RWD, JS : Object & Events, Bootstrap
 
 ### JS Orienté Objet
 
-
-
 + [:tv: Prog. orienté Objet en JS - Grafikart :fr:](http://www.grafikart.fr/tutoriels/javascript/poo-javascript-object-466) (:watch: 25mn)
 + [:memo: Les Objets en JS - OpenClassroom:fr:](https://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javascript/les-objets-5)
 + [:book: Prog. orientée Objet - EloquentJS :fr:](http://fr.eloquentjavascript.net/chapter8.html)
@@ -45,6 +43,8 @@ Questionnaire Semaine 8 : RWD, JS : Object & Events, Bootstrap
 - 2013 : ~~Skeuomorphism~~ » Flat
 - [2015]() : Video Background, SVG Anims
 - 2016 : [Prédiction1](http://www.creativebloq.com/web-design/trends-2016-111517914)
+
++ [20 ans de webdesign](http://blog.hubspot.com/marketing/look-back-20-years-website-design)
 
 ##### Design Guidelines
 
