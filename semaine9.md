@@ -63,11 +63,12 @@ console.log(panier.totalTTC);
 + App
 
 [8 universal web design principles](http://conversionxl.com/8-universal-web-design-principles-you-should-to-know/)
-- [Visual Hierarchy](http://52weeksofux.com/post/443828775/visual-hierarchy)
-- proximity
-- similarity
-- [Hick's law](http://uxdesign.smashingmagazine.com/2012/02/23/redefining-hicks-law/)
+- [Hiérarchie visuelle](http://52weeksofux.com/post/443828775/visual-hierarchy)
+- Proximité
+- Similarité
+- [loi de Hick](http://uxdesign.smashingmagazine.com/2012/02/23/redefining-hicks-law/)
 - proportion
+- loi de Fitt
 - ...
 
 [:memo: Design principles](http://www.sylvantech.com/~talin/projects/ui_design.html)
@@ -85,7 +86,7 @@ console.log(panier.totalTTC);
 
 + [20 ans de webdesign](http://blog.hubspot.com/marketing/look-back-20-years-website-design)
 
-##### Design Guidelines
+##### UI Design Guidelines
 
 - [Apple Design guidelines](https://developer.apple.com/design/)
   - [Apple iOS Human Interface Guidelines](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/)
