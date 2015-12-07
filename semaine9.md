@@ -122,3 +122,9 @@ console.log(panier.totalTTC);
 [IxDA](http://www.ixda-lyon.fr) / [Twitter](https://twitter.com/interactif_lyon)
 
 [Mix-IT - 21+22/04/2016](http://www.mix-it.fr/home) / [Twitter](https://twitter.com/mixit_lyon)
+
+#### Swift
+- [Apple ouvre les sources de Swift](http://rxlabz.github.io/swift/2015/12/05/apple-open-swift-sources.html)
+- [Tour d'horizon de Swift](https://developer.apple.com/library/prerelease/ios/documentation/Swift/Conceptual/Swift_Programming_Language/GuidedTour.html#//apple_ref/doc/uid/TP40014097-CH2-ID1)
+- [Essayez Swift en ligne](http://swiftlang.ng.bluemix.net/)
+- [Guide Swift](https://developer.apple.com/library/prerelease/ios/documentation/Swift/Conceptual/Swift_Programming_Language/TheBasics.html#//apple_ref/doc/uid/TP40014097-CH5-ID309)
