@@ -10,13 +10,22 @@
 
 [Rendus maquette et liste d'utilisateurs](https://mensuel.framapad.org/p/simply-rwd0)
 
-### JS Orienté Objet
+### JS Orienté Objet en classe inversée
 
 + [:tv: Prog. orienté Objet en JS - Grafikart :fr:](http://www.grafikart.fr/tutoriels/javascript/poo-javascript-object-466) (:watch: 25mn)
 + [:memo: Les Objets en JS - OpenClassroom:fr:](https://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javascript/les-objets-5)
 + [:book: Prog. orientée Objet - EloquentJS :fr:](http://fr.eloquentjavascript.net/chapter8.html)
 + [:memo: POO , Prototype et JS :fr:](http://sebastien-dupire.info/faire-de-la-poo-avec-javascript.html)
 + [:memo: MDN - JS Orienté Objet :fr:](https://developer.mozilla.org/fr/docs/Web/JavaScript/Introduction_à_JavaScript_orienté_objet)
+
+##### POO exemples
+
+**Exemple 1** :
+Créez une classe Chrono avec :
++ une méthode start()
++ une méthode pause()
++ une méthode stop()
++ une propriété currentTime
 
 
 ### Principes de (Web)design
