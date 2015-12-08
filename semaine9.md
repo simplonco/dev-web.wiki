@@ -57,6 +57,7 @@ console.log(panier.totalTTC);
 
 #### Correction Galerie RWD
 #### Correction liste utilisateurs
+[Correction Model/View](http://jsbin.com/yatete/edit?html,js,outputv)
 
 ### Principes de (Web)design
 
