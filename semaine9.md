@@ -10,7 +10,7 @@
 
 [Rendus maquette et liste d'utilisateurs](https://mensuel.framapad.org/p/simply-rwd0)
 
-### JS Orienté Objet en classe inversée
+### JS Orienté Objet (Classe inversée)
 
 + [:tv: Prog. orienté Objet en JS - Grafikart :fr:](http://www.grafikart.fr/tutoriels/javascript/poo-javascript-object-466) (:watch: 25mn)
 + [:memo: Les Objets en JS - OpenClassroom:fr:](https://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javascript/les-objets-5)
@@ -53,7 +53,10 @@ console.log(panier.totalHT);
 console.log(panier.totalTTC);
 ```
 
+## J2
 
+#### Correction Galerie RWD
+#### Correction liste utilisateurs
 
 ### Principes de (Web)design
 
