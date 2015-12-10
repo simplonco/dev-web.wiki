@@ -162,9 +162,12 @@ ES2015 rajoute un certain nombre de fonctionnalités et de sucres syntaxiques
 [Introduction au JS de demain :fr:](https://www.wanadev.fr/introduction-a-ecmascript-6-le-javascript-de-demain/)
 
 ## Typescript
-[:memo: Typescript Quick Start](http://www.typescriptlang.org/Tutorial){:target="_blank"}
-[:memo: Visual Studio Code](https://code.visualstudio.com) : meilleur éditeur (gratuit) pour Typescript
-[:memo: Introduction à typeScript :fr:](http://yahiko.developpez.com/tutoriels/introduction-typescript/)
+
+- [:memo: Typescript Quick Start target="_blank"](http://www.typescriptlang.org/Tutorial)
+
+- [:memo: Visual Studio Code](https://code.visualstudio.com) : meilleur éditeur (gratuit) pour Typescript
+
+- [:memo: Introduction à typeScript :fr:](http://yahiko.developpez.com/tutoriels/introduction-typescript/)
 
 # J5
 
@@ -176,13 +179,13 @@ ES2015 rajoute un certain nombre de fonctionnalités et de sucres syntaxiques
 
 #### Communautés Lyon
 
-[Lyon JS](http://lyonjs.org) / [Twitter](https://twitter.com/lyonjs)
++ [Lyon JS](http://lyonjs.org) / [Twitter](https://twitter.com/lyonjs)
 
-[La cuisine du web](http://www.lacuisineduweb.com)
++ [La cuisine du web](http://www.lacuisineduweb.com)
 
-[IxDA](http://www.ixda-lyon.fr) / [Twitter](https://twitter.com/interactif_lyon)
++ [IxDA](http://www.ixda-lyon.fr) / [Twitter](https://twitter.com/interactif_lyon)
 
-[Mix-IT - 21+22/04/2016](http://www.mix-it.fr/home) / [Twitter](https://twitter.com/mixit_lyon)
++ [Mix-IT - 21+22/04/2016](http://www.mix-it.fr/home) / [Twitter](https://twitter.com/mixit_lyon)
 
 #### Swift
 - [Apple ouvre les sources de Swift](http://rxlabz.github.io/swift/2015/12/05/apple-open-swift-sources.html)
