@@ -55,9 +55,98 @@ console.log(panier.totalTTC);
 
 ## J2
 
+**Visite de Alexandre Balmes [@pockystar](http://twitter.com/pockystar)**
+
 #### Correction Galerie RWD
+
+Correction avec Flex : Chloé : Maquette : https://github.com/simplon-chloeS/galerieresponsive
+une correction sans Flex : http://jsbin.com/kifosa/edit?html,css,output
+
 #### Correction liste utilisateurs
 [Correction Model/View](http://jsbin.com/yatete/edit?html,js,outputv)
+
+## J3
+
+#### Documentaires
+
+[Une contre histoire d'Internet](https://www.youtube.com/watch?v=tztUbIPb5oQ)
+
+[Les gardiens du nouveau monde](https://www.youtube.com/watch?v=t5tBsVX5g0g)
+
+[The story of Aaron Swartz](https://www.youtube.com/watch?v=gpvcc9C8SbM)
+
+[Plus](docu)
+
+## J4
+
+#### Programmation Orientée Objet
+
+Nous avons vu comment les Objects permettent de définir des "structures" de données,
+constituées d'un ensemble de *propriétés*, des variables appartenant à l'objet lui même'.
+
+```javascript
+var article = {
+	id:1249,
+	titre:"Insolite : il décrit un article de blog en javascript",
+	categorie:"Web",
+	tags:["Javascript","Orienté Objet"],
+	contenu:"Quentin Galamond s'est aperçu un jour que le contenu d'une page HTML, ses tags, pouvait être représenté sous forme d'objet javascript...",
+	dataPublication:"2015-12-05",
+	dataModification:"2015-12-09",
+	auteur:{
+		id:4,
+		nom:"Diaz",
+		prenom:"Joe",
+		mail:"jdiaz@me.com"
+	},
+	commentaires:[]
+};
+```
+Nous avons vu que ces propriétés pouvaient contenir toutes sortes de valeurs : chaines des caractères, des nombres, des tableaux, des objets,...
+et **même des fonctions**.
+
+En Javascript, les fonctions sont des objets comme les autres.
+
+```javascript
+
+var chrono = {
+	currentTime: 0,
+	start:function(){
+		console.log('start...');
+	},
+	pause:function(){
+		console.log('pause...');
+	},
+	stop:function(){
+		console.log('stop...');
+	}
+}
+chrono.start();
+```
+
+```javascript
+
+var Timer = function(){
+  this.currentTime = 0;
+	this.start = function(){
+		console.log('T.start...');
+	};
+};
+
+var t = new Timer();
+t.start();
+
+var t2 = new Timer();
+t2.currentTime++;
+console.log('t', t.currentTime, 't2', t2.currentTime);
+
+Timer.prototype.pause = function(){
+  console.log('pause');
+};
+
+t.pause();
+t2.pause();
+```
 
 ### Principes de (Web)design
 
@@ -105,9 +194,9 @@ console.log(panier.totalTTC);
 - [Saleforce Lightning Design System](https://www.lightningdesignsystem.com) : [:newspaper: Présentation](https://medium.com/salesforce-ux/salesforce-lightning-design-system-lightning-experience-everywhere-dd15400da69#.i860zxfmh)
 
 ##### Inspiration
-+ [ffffound](http://ffffound.com) : galerie d'image
 + [Dribbble](https://dribbble.com) : réseau social / portfolio pour designers
 + [Behance](https://www.behance.net) : réseau social / portfolio pour designers ( racheté par Adobe )
++ [ffffound](http://ffffound.com) : flux d'images diverses
 
 ### UI, Ergonomie, UX
 
