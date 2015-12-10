@@ -162,7 +162,7 @@ ES2015 rajoute un certain nombre de fonctionnalités et de sucres syntaxiques
 [Introduction au JS de demain :fr:](https://www.wanadev.fr/introduction-a-ecmascript-6-le-javascript-de-demain/)
 
 ## Typescript
-[:memo: Typescript Quick Start](http://www.typescriptlang.org/Tutorial)
+[:memo: Typescript Quick Start](http://www.typescriptlang.org/Tutorial){:target="_blank"}
 [:memo: Visual Studio Code](https://code.visualstudio.com) : meilleur éditeur (gratuit) pour Typescript
 [:memo: Introduction à typeScript :fr:](http://yahiko.developpez.com/tutoriels/introduction-typescript/)
 
