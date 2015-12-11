@@ -163,7 +163,9 @@ ES2015 rajoute un certain nombre de fonctionnalités et de sucres syntaxiques
 
 ## Typescript
 
-- [:memo: Typescript Quick Start target="_blank"](http://www.typescriptlang.org/Tutorial)
+TypeScript est une extension de JS et de ES6. La particularité de TS est de proposer un
+
+- :fire: [:memo: Typescript Quick Start](http://www.typescriptlang.org/Tutorial)
 
 - [:memo: Visual Studio Code](https://code.visualstudio.com) : meilleur éditeur (gratuit) pour Typescript
 
@@ -174,6 +176,8 @@ ES2015 rajoute un certain nombre de fonctionnalités et de sucres syntaxiques
 ![friiiiiiidayyyyyyy](http://i.imgur.com/QFVh2UJ.giffridaay)
 
 ## Annexes
+
+**[diverses librairies JS](librairiesJS)**
 
 [:dart: Des challenges, des tutos web :us: ](http://www.freecodecamp.com)
 
@@ -187,7 +191,7 @@ ES2015 rajoute un certain nombre de fonctionnalités et de sucres syntaxiques
 
 + [Mix-IT - 21+22/04/2016](http://www.mix-it.fr/home) / [Twitter](https://twitter.com/mixit_lyon)
 
-#### Swift
+#### :fire: Swift
 - [Apple ouvre les sources de Swift](http://rxlabz.github.io/swift/2015/12/05/apple-open-swift-sources.html)
 - [Tour d'horizon de Swift](https://developer.apple.com/library/prerelease/ios/documentation/Swift/Conceptual/Swift_Programming_Language/GuidedTour.html#//apple_ref/doc/uid/TP40014097-CH2-ID1)
 - [Essayez Swift en ligne](http://swiftlang.ng.bluemix.net/)
