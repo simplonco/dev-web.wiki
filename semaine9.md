@@ -164,9 +164,13 @@ ES2015 rajoute un certain nombre de fonctionnalités et de sucres syntaxiques
 ## Typescript
 
 TypeScript est une extension de JS et de ES6. La particularité de TS est d'offrir un système de typage.
-En Typescript, les variables ont des types définis : on doit définir le type ( string, number, Array, ...) de chaque variable type.
- Cela permet notamment une meilleure détection erreurs pendant le développement, mais aussi des
- IDE plus "pratiques" ( auto-complétion, refactoring automating ... ).
+
+En Typescript, les variables ont des types définis "une fois pour toutes".
+Quand on déclare une variable on indique ce qu'elle contiendra ( string, number, Array, ...) est toute incohérence
+sera en mesure d'être détectée.
+
+Cela permet notamment une meilleure détection erreurs pendant le développement, mais aussi des
+IDE plus "pratiques" ( auto-complétion, refactoring automating ... ).
 
 - :fire: [:memo: Typescript Quick Start](http://www.typescriptlang.org/Tutorial)
 
@@ -180,7 +184,7 @@ En Typescript, les variables ont des types définis : on doit définir le type (
 
 ## Annexes
 
-**[diverses librairies JS](librairiesJS)**
+**[Principales librairies spécialisées JS ( Jeu, Appli, ...)](librairiesJS)**
 
 [:dart: Des challenges, des tutos web :us: ](http://www.freecodecamp.com)
 
