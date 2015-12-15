@@ -28,7 +28,7 @@ sudo npm install live-server -g
 #### AJAX
 
 ```javascript
-function traiteResultat(event){
+function traiteResultat(){
 	console.log("resultat", this.responseText);
 	var data = JSON.parse(this.responseText);
 	console.log('Nom 0', data.participants[0].nom);
