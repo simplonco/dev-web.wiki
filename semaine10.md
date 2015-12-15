@@ -15,8 +15,15 @@
 
 ## J2
 
-#### Installation http-server
+#### Installation live-server
 
+installation node
+```bash
+sudo apt-get install npm
+sudo npm install node
+sudo apt-get install nodejs-legacy
+sudo npm install live-server -g
+```
 
 #### AJAX
 
