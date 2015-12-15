@@ -8,6 +8,78 @@
 
 [Questionnaire Formation](http://goo.gl/forms/Hv4wluHXX6)
 
+**Projet Exploration**
+
+** Début des entretiens individuels**
+
+
+## J2
+
+#### Installation http-server
+
+
+#### AJAX
+
+```javascript
+function traiteResultat(event){
+	console.log("resultat", this.responseText);
+	var data = JSON.parse(this.responseText);
+	console.log('Nom 0', data.participants[0].nom);
+}
+
+var requete = new XMLHttpRequest();
+requete.onload = traiteResultat;
+
+requete.open("get", "users.txt", true);
+requete.send();
+```
+
+```javascript
+{
+	"participants":[
+		{
+			"nom":"Durant",
+			"prenom":"Lea"
+		},
+		{
+			"nom":"Dupond",
+			"prenom":"Joe"
+		},
+		{
+			"nom":"Martin",
+			"prenom":"Jean"
+		}
+	]
+}
+```
+
+```javascript
+function onLoadingState(event){
+	console.log('data');
+	if (requete.readyState === requete.DONE && requete.status === 200) {
+		console.log('resultat', requete.responseText);
+		var data = JSON.parse(requete.responseText);
+		console.log('Nom 0', data.participants[0].nom);
+	}
+}
+
+var requete = new XMLHttpRequest();
+requete.addEventListener('readystatechange', onLoadingState );
+
+requete.open("get", "users.txt", true);
+requete.send();
+```
+
+#### Fetch
+
+
+
+[Ajax - OC ](https://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javascript/xmlhttprequest-1)
+
+
+#### Exercice Diaporama POO
+
+
 ## Principes de (Web)design
 
 + Histoire de l'Art
