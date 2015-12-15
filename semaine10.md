@@ -63,6 +63,9 @@ requete.send();
 }
 ```
 
+**Ancienne méthode IE9& -**
+[ cf Ajax - OpenClassRoom ](https://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javascript/xmlhttprequest-1)
+
 ```javascript
 function onLoadingState(event){
 	console.log('data');
@@ -84,7 +87,6 @@ requete.send();
 
 
 
-[Ajax - OC ](https://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javascript/xmlhttprequest-1)
 
 
 #### Exercice Diaporama POO
