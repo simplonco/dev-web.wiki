@@ -195,6 +195,8 @@ requete.send();
 
 ## J3
 
+![dvador](https://media4.giphy.com/media/tWsh1fnuxNBuw/200.gif)
+
 **Projet exploration**
 
 **Diaporama sans POO**
@@ -214,6 +216,8 @@ Pour ceux qui bossent, ont bossé ou veulent bosser des *jeux de mots*,
 voici un lien pour charger la liste des mots du dico francais
 
 http://www.rxlabz.com/labz/liste_francais.txt
+
+## J4
 
 ## Annexes
 
