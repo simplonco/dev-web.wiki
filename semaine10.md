@@ -66,7 +66,7 @@ requete.send();
 :warning: Une étrangeté est à noter dans ce 1er exemple très basique : la référence à `this.responseText``
  dans la fonction `traiteResultat()`.
 
-En fait, écrit de cette manière, traiteResultat s'éxecute dans le contexte ( aussi appelé **scope** ) de l'objet `requete` et non pas
+En fait, écrit de cette manière, traiteResultat s'éxecute dans le contexte ( aussi appelé **scope** )ππ de l'objet `requete` et non pas
  dans le contexte  "global" du script.
 
   En effet, si on essaye de logger `this` dans la fonction, on s'aperçoit que `this` renvoie en fait
@@ -84,13 +84,15 @@ C'est une des particularités du javascript 5 : le *scope* d'une fonction n'est 
 déclare la fonction.
 
 
-Ici le scope dans lequel s'éxecute la fonciton après réception des données, et celui de l'objet `requete`.
+Ici le scope dans lequel s'éxecute la fonction après réception des données, et celui de l'objet `requete`.
 
 Oui et alors ? me direz vous...
 Et bien le problème, est que, dans l'état, on ne pourra pas appeler les méthodes déclarées dans le contexte globale depuis la fonction `traiteResultat()`...
 
 La solution ?
+
 1. Il existe une "obscure" fonction **bind()** en javascript, qui permet de choisir le contexte dans lequel s'éxecutera une fonction.
+
 2. on récuperera la valeur de responseText à partir de l'event, ou plutôt le target de l'event.
 
 
@@ -108,8 +110,9 @@ function traiteResultat(event){
 
 var requete = new XMLHttpRequest();
 
-/* l'ajout de bind(this) permet de définir que l'on veut que la fonction traiteResultat soit
- executée de dans le contexte courant*/
+/* l'ajout de bind(this) permet de définir que l'on veut que
+la fonction traiteResultat soit
+ executée dans le contexte courant*/
 requete.onload = traiteResultat.bind(this);
 
 requete.open("get", "users.txt", true);
