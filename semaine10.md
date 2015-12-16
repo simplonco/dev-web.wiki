@@ -204,8 +204,10 @@ et utilisez le pour faire défiler automatiquement les photos dans une img.
 
 **Diaporama en POO**
 
-Dans un fichier texte (JSON), décrivez une liste de photos ( titre et url), puis chargez le,
-et utilisez le pour faire défiler automatiquement les photos dans une img.
+même chose mais en créant des objets Diaporama
+```javascript
+var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
+```
 
 **Pendu, scrabble, boggle...**
 Pour ceux qui bossent, ont bossé ou veulent bosser des *jeux de mots*,
