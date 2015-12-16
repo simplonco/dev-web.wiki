@@ -63,7 +63,61 @@ requete.send();
 }
 ```
 
+:warning: Une étrangeté est a noter dans ce 1er exemple très basique : la référence à `this.responseText``
+ dans la fonction `traiteResultat()`.
+
+En fait, écrit de cette manière, traiteResultat s'éxecute dans le contexte de l'objet `requete` et non pas
+ dans le contexte ( aussi appelé **scope** ) "global" du script.
+
+  En effet, si on essaye de logger `this` dans la fonction, on s'aperçoit que `this` renvoie en fait
+  à l'objet XMLHttpRequest. :sad:
+
+
+```javascript
+function traiteResultat(){
+	console.log("scope", this);
+	// ...
+}
+```
+
+C'est une des particularités du javascript 5 : le *scope* d'une fonction n'est pas forcèment celui dans lequel on
+déclare la fonction.
+
+
+Ici le scope dans lequel s'éxecute la fonciton après réception des données, et celui de l'objet `requete`.
+
+Oui et alors ? me direz vous...
+Et bien le problème, est que, dans l'état, on ne pourra pas appeler les méthodes déclarées dans le contexte globale depuis la fonction `traiteResultat()`...
+
+La solution ?
+1. Il existe une "obscure" fonction **bind()** en javascript, qui permet de choisir le contexte dans lequel s'éxecutera une fonction.
+2. on récuperera la valeur de responseText à partir de l'event, ou plutôt le target de l'event.
+
+
+```javascript
+/* la déclaration du paramètre event est facultative, mais son utilisation nous permet de récupérer
+la référence de l'objet XMLHttpRequest, dans la mesure où c'est lui qui émet l'event,
+et que par conséquent, c'est lui le target.
+*/
+
+function traiteResultat(event){
+	console.log("resultat", event.target.responseText);
+	var data = JSON.parse(event.target.responseText);
+	console.log('Nom 0', data.participants[0].nom);
+}
+
+var requete = new XMLHttpRequest();
+
+/* l'ajout de bind(this) permet de définir que l'on veut que la fonction traiteResultat soit
+ executée de dans le contexte courant*/
+requete.onload = traiteResultat.bind(this);
+
+requete.open("get", "users.txt", true);
+requete.send();
+```
+
 **Ancienne méthode IE9& -**
+
 [ cf Ajax - OpenClassRoom ](https://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javascript/xmlhttprequest-1)
 
 ```javascript
@@ -82,12 +136,6 @@ requete.addEventListener('readystatechange', onLoadingState );
 requete.open("get", "users.txt", true);
 requete.send();
 ```
-
-#### Fetch
-
-
-
-
 
 #### Exercice Diaporama POO
 
