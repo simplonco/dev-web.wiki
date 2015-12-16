@@ -63,11 +63,11 @@ requete.send();
 }
 ```
 
-:warning: Une étrangeté est a noter dans ce 1er exemple très basique : la référence à `this.responseText``
+:warning: Une étrangeté est à noter dans ce 1er exemple très basique : la référence à `this.responseText``
  dans la fonction `traiteResultat()`.
 
-En fait, écrit de cette manière, traiteResultat s'éxecute dans le contexte de l'objet `requete` et non pas
- dans le contexte ( aussi appelé **scope** ) "global" du script.
+En fait, écrit de cette manière, traiteResultat s'éxecute dans le contexte ( aussi appelé **scope** ) de l'objet `requete` et non pas
+ dans le contexte  "global" du script.
 
   En effet, si on essaye de logger `this` dans la fonction, on s'aperçoit que `this` renvoie en fait
   à l'objet XMLHttpRequest. :sad:
