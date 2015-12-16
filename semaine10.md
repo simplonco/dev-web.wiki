@@ -199,9 +199,17 @@ requete.send();
 
 **Diaporama sans POO**
 
+Dans un fichier texte (JSON), décrivez une liste de photos ( titre et url), puis chargez le,
+et utilisez le pour faire défiler automatiquement les photos dans une img.
+
 **Diaporama en POO**
 
-Pour ceux qui bosse ou ont bossé sur le pendu, voici le lien pour charger la liste des mots du dico francais
+Dans un fichier texte (JSON), décrivez une liste de photos ( titre et url), puis chargez le,
+et utilisez le pour faire défiler automatiquement les photos dans une img.
+
+**Pendu, scrabble, boggle...**
+Pour ceux qui bossent, ont bossé ou veulent bosser des *jeux de mots*,
+voici un lien pour charger la liste des mots du dico francais
 
 http://www.rxlabz.com/labz/liste_francais.txt
 
