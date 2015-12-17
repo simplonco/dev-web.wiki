@@ -224,6 +224,8 @@ http://www.rxlabz.com/labz/liste_francais.txt
 
 **Finalisation projet exploration**
 
+[Compte Dev Microsoft](https://www.visualstudio.com/en-us/products/visual-studio-dev-essentials-vs.aspx) » donne accès à 6 mois gratuit sur [Pluralsight](https://www.pluralsight.com)
+
 ## Annexes
 
 [Accessibilité checklist 1](https://checklists.opquast.com/fr/accessibility-first-step/)
