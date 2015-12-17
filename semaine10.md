@@ -2,6 +2,7 @@
 
 ## Objectif :
 - fin du projet exploration
+- JS orienté objet
 - Webdesign / UIDesign / Ergonomie
 
 ## J1
@@ -218,6 +219,10 @@ voici un lien pour charger la liste des mots du dico francais
 http://www.rxlabz.com/labz/liste_francais.txt
 
 ## J4
+
+![sprint](https://media3.giphy.com/media/3gcSvSHUpfprW/200.gif)
+
+**Finalisation projet exploration**
 
 ## Annexes
 
