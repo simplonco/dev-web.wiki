@@ -10,6 +10,8 @@
 
 [Semaine 10](semaine10)
 
+[Explorations](#explorations)
+
 [Plan](#Plan)
 
 [Memo Git](Git)
