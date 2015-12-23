@@ -1,3 +1,5 @@
+[Plan](Home)
+
 [Semaine 1](semaine-1)
 [Semaine 2](semaine-2)
 [Semaine 3](semaine3)
@@ -8,12 +10,9 @@
 [Semaine 8](semaine8)
 [Semaine 9](semaine9)
 [Semaine 10](semaine10)
-
 [Semaine 11](semaine11)
 
-[Explorations](explorations)
-
-[Plan](Plan)
+[Explorations SVG, Canvas, Animations, Flex](explorations)
 
 [Memo Git](Git)
 
