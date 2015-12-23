@@ -13,7 +13,7 @@
 
 [Explorations](explorations)
 
-[Plan](Plan)
+[Plan](#Plan)
 
 [Memo Git](Git)
 
