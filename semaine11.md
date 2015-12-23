@@ -14,5 +14,5 @@ ____
 [![canvas_site](assets/canvas.png)](http://rxlabz.com/simplon/canvas)
 
 ## [Anims](http://rxlabz.com/simplon/anims)
-[![canvas_site](assets/anim.png)](http://rxlabz.com/simplon/anims)
+[![canvas_site](assets/Animation_Transition.png)](http://rxlabz.com/simplon/anims)
 
