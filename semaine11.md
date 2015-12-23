@@ -1,6 +1,6 @@
 # Semaine 11
 
-![nojeuxyoel!](http://cdn1.tnwcdn.com/wp-content/blogs.dir/1/files/2015/12/BostonDynamics.gif)
+![nojeuxyoel!](assets/BostonDynamics.gif)
 
 ____
 
