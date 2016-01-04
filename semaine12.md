@@ -18,12 +18,31 @@
   + http://phpepl.herokuapp.com
 
 + [LAMP : Linux Apache Mysql PHP](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-14-04)
-  + Linux
-  + Apache
 
-+ installation (L)AMP
+**Installation**
+  + Apache2
+  + Mysql
+  + PHP5
 
-### exercice
+### PHP
+
+```php
+$nom = "Dupond";
+$prenom = 'Jack';
+$age = 27;
+
+function salut( $prenom ){
+	echo
+}
+
+```
+
+### Exercices
+
+**Accueil / Articles**
+Sur une page d'accueil affichez les liens vers trois articles via une url type ``
+
+**Identification Ajax**
 créez une page login.html contenant :
 - un champ login
 - un champ password
@@ -34,7 +53,60 @@ Au clic sur le bouton login, via ajax, la page envoie les variables login et pas
 Pour passer les 2 variables login et password au fichier PHP, en mode 'get' :
 `login.php?login=toto&password=toto`
 
-
 + si le login/password est correct : login.php renvoie 'ok' » le formulaire est masqué et la page login.html affiche "Bienvenue"
 
 + sinon login.php renvoie 'error' »  la page login.html affiche "Erreur" au dessus du formulaire
+
+## J2
+
+#### Mysql
+
+Base de données relationnelle
+
+![exemple table](http://i.stack.imgur.com/ruxKF.png)
+
+```bash
+sudo apt-get install mysql-server php5-mysql
+sudo mysql_install_db
+sudo mysql_secure_installation
+mysql -u root -p
+```
+
+## gestion Bases de données et tables
+
+```mysql
+SHOW DATABASES;
+CREATE DATABASE test;
+SHOW DATABASES;
+DROP DATABASE test;
+SHOW DATABASES;
+
+CREATE DATABASE blog;
+
+USE blog;
+
+CREATE TABLE users;
+
+```
+
+### PHPMyAdmin
+
+```bash
+sudo apt-get install phpmyadmin
+```
+
+Après installation : <a href="http://localhost/phpmyadmin" target="_blank">ouvrir phpmyadmin</a>
+
+Si dossier non trouvé et qu'aucun *lien* vers phpmyadmin n'existe ds /var/www/html/':
+
+```bash
+sudo ln -s /usr/share/phpmyadmin /var/www/html/phpmyadmin
+
+sudo service apache2 restart
+```
+
+[Guide d'installation](https://doc.ubuntu-fr.org/phpmyadmin)
+
+#### Annexes
+
+[Gestion des permissions de fichiers](https://doc.ubuntu-fr.org/permissions)
