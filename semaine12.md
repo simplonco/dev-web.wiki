@@ -30,7 +30,10 @@ créez une page login.html contenant :
 - un bouton "login"
 
 Au clic sur le bouton login, via ajax, la page envoie les variables login et password à un fichier login.php
-login.php?login=toto&password=toto
+
+Pour passer les 2 variables login et password au fichier PHP :
+`login.php?login=toto&password=toto`
+
 
 + si le login/password est correct : login.php renvoie 'ok' » le formulaire est masqué et la page login.html affiche "Bienvenue"
 
