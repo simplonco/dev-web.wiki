@@ -85,7 +85,7 @@ CREATE DATABASE blog;
 
 USE blog;
 
-CREATE TABLE users;
+CREATE TABLE usersπππ;
 
 ```
 
