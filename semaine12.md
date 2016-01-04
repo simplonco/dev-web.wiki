@@ -31,7 +31,7 @@ créez une page login.html contenant :
 
 Au clic sur le bouton login, via ajax, la page envoie les variables login et password à un fichier login.php
 
-Pour passer les 2 variables login et password au fichier PHP :
+Pour passer les 2 variables login et password au fichier PHP, en mode 'get' :
 `login.php?login=toto&password=toto`
 
 
