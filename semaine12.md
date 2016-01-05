@@ -5,8 +5,6 @@
 
 ## J1
 
-+ Rappels
-
 ### Développement Back-end
 
 + Rappel : Fonctionnement Internet : Client / Serveur
@@ -27,13 +25,29 @@
 ### PHP
 
 ```php
+
+// variables
 $nom = "Dupond";
 $prenom = 'Jack';
 $age = 27;
 
-function salut( $prenom ){
-	echo
+// fonction
+function salut( $nom ){
+	echo "Hola ".$nom;
 }
+
+salut("Internet");
+
+// tableau
+$jours = ["lundi", "mardi", "mercredi", "jeudi","vendredi"];
+
+// tableau associatif ( +-= JS Object )
+$notes = [
+	"Francais"=> 13,
+	"SVT"=> 11,
+	"EPS"=>12
+];
+echo $notes["SVT"];
 
 ```
 
@@ -75,6 +89,7 @@ mysql -u root -p
 ## gestion Bases de données et tables
 
 ```mysql
+
 SHOW DATABASES;
 CREATE DATABASE test;
 SHOW DATABASES;
@@ -83,10 +98,16 @@ SHOW DATABASES;
 
 CREATE DATABASE blog;
 
-USE blog;
+USE blog
 
-CREATE TABLE usersπππ;
+SHOW TABLES;
+CREATE TABLE users( id INT NOT NULL PRIMARY KEY AUTO_INCREMENT,
+nom VARCHAR(30),
+mail VARCHAR(40),
+password VARCHAR(100)
+);
 
+DESCRIBE users
 ```
 
 ### PHPMyAdmin
