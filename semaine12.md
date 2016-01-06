@@ -229,7 +229,7 @@ if( $connexion = mysqli_connect('localhost', 'root', 'root', 'blog') ){
 <?php
 	try
 	{
-		$connexion = new PDO('mysql:host=localhost; dbnale=mabase;charset=utf8', 'root', 'root');
+		$connexion = new PDO('mysql:host=localhost; dbname=blog;charset=utf8', 'root', 'root');
 	} catch ( Exception $e ){
 		die('Erreur : '.$e->getMessage() );
 	}
