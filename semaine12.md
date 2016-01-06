@@ -65,13 +65,19 @@ créez une page login.html contenant :
 Au clic sur le bouton login, via ajax, la page envoie les variables login et password à un fichier login.php
 
 Pour passer les 2 variables login et password au fichier PHP, en mode 'get' :
-`login.php?login=toto&password=toto`
+`login.php?login=toto@gmail.com&password=azerty`
 
 + si le login/password est correct : login.php renvoie 'ok' » le formulaire est masqué et la page login.html affiche "Bienvenue"
 
 + sinon login.php renvoie 'error' »  la page login.html affiche "Erreur" au dessus du formulaire
 
 ## J2
+
+#### PHP
+
+Correction liste articles / page article
+
+![php_patchwork](assets/php_patchwork.png)
 
 #### Mysql
 
@@ -86,10 +92,9 @@ sudo mysql_secure_installation
 mysql -u root -p
 ```
 
-## gestion Bases de données et tables
+#### Création / destruction de bases de données et de tables
 
-```mysql
-
+```sql
 SHOW DATABASES;
 CREATE DATABASE test;
 SHOW DATABASES;
@@ -101,14 +106,40 @@ CREATE DATABASE blog;
 USE blog
 
 SHOW TABLES;
-CREATE TABLE users( id INT NOT NULL PRIMARY KEY AUTO_INCREMENT,
+CREATE TABLE auteurs( id INT NOT NULL PRIMARY KEY AUTO_INCREMENT,
+prenom VARCHAR(30),
 nom VARCHAR(30),
-mail VARCHAR(40),
-password VARCHAR(100)
+mail VARCHAR(40)
 );
 
-DESCRIBE users
+DESCRIBE auteurs
 ```
+
+[:memo:Types de colonnes MYSQL court](http://buzut.fr/2012/05/08/les-differents-types-de-colonnes-mysql/)
+[:book:Types de colonnes MYSQL détaillé - OC](https://openclassrooms.com/courses/choisir-les-bons-types-de-colonne-sql)
+
+#### Insertion
+```sql
+INSERT INTO auteurs (`id`, `prenom`, `nom`, `password`) VALUES (NULL, 'Carl', 'Marques', 'carl.m@gmail.com' );
+INSERT INTO auteurs (`id`, `prenom`, `nom`, `password`) VALUES (NULL, 'Lea', 'Léger', 'leam@gmail.com' );
+```
+
+#### Sélection
+```sql
+SELECT `id`,`prenom`, `nom`, `password`  FROM auteurs ;
+SELECT `id`,`prenom`, `nom`, `password  FROM auteurs WHERE `prenom`="lea";
+```
+#### modification
+```sql
+UPDATE auteurs SET `prenom`="Karl" WHERE `id`=1;
+```
+
+#### suppression
+```sql
+DELETE FROM `auteurs` WHERE id=1;
+```
+
+#### Exploration : Créez une/des bases de données, des tables... pays, villes, journal, resultats sportifs
 
 ### PHPMyAdmin
 
@@ -128,6 +159,46 @@ sudo service apache2 restart
 
 [Guide d'installation](https://doc.ubuntu-fr.org/phpmyadmin)
 
+
+#### AJAX / PHP
+
+
+## J3
+
+**Exercice login ajax - part 2**
+En cas d'identification réussie, login.php renvoie des informations au format JSON :
+ - le resultat de la requete : 1
+ - le nom de l'utilisateur : Pierre Dupont
+ - nombre de nouveaux messages : 5
+En cas d'erreur seulement
+ - resultat de la requete : 0
+
+#### Bases de PHP
+[:memo:Introduction détaillée au PHP :fr:](http://aulas.pierre.free.fr/cou_php_base.html)
+[:memo:Introduction détaillée à MYSQL :fr:](http://aulas.pierre.free.fr/cou_sql_syntaxe.html)
+
+#### PHP / MYSQL
+
+### Exercices
++ Imaginez une application de gestion de tâche aka todolist *sauvegardée* en base de données.
+  + Quelles informations doivent être enregistrées ? quelle structure de table ?
+  + développez l'application
+
++ Choisissez un blog et essayez d'imaginer sa **structure de données**.
+
+### Défi 1 pour 18/01 : blogr
++ seul ou à 2 : développer un blog avec back-office.
++ publication sur gandi avec Filezilla & sur github
+
+### Défi 2 pour 18/01 : archives
++ site perso avec vos exercices / expérimentations
++ publication sur gandi avec Filezilla & sur github
+
 #### Annexes
 
-[Gestion des permissions de fichiers](https://doc.ubuntu-fr.org/permissions)
++ [Stats Technos Web](http://w3techs.com)
++ [Stats  PHP ](http://w3techs.com/technologies/details/pl-php/5/all)
+
++ [Gestion des permissions de fichiers](https://doc.ubuntu-fr.org/permissions)
+
++ [ PHP POO - Grafikart](https://www.youtube.com/watch?v=r_NiFqLvfsc&list=PLjwdMgw5TTLVDKy8ikf5Df5fnMqY-ec16)
