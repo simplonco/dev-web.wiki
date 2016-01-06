@@ -212,8 +212,6 @@ même chose mais en créant des objets Diaporama
 var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
 ```
 
-[correction](http://jsbin.com/petadi/1/edit?html,js,output)
-
 **Pendu, scrabble, boggle...**
 Pour ceux qui bossent, ont bossé ou veulent bosser des *jeux de mots*,
 voici un lien pour charger la liste des mots du dico francais
