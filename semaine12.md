@@ -170,6 +170,7 @@ En cas d'identification réussie, login.php renvoie des informations au format J
  - le resultat de la requete : 1
  - le nom de l'utilisateur : Pierre Dupont
  - nombre de nouveaux messages : 5
+
 En cas d'erreur seulement
  - resultat de la requete : 0
 
