@@ -199,7 +199,7 @@ if( $connexion = mysqli_connect('localhost', 'root', 'root', 'blog') ){
 	$reponses  = mysqli_query($connexion, $requete);
 
 	while( $auteur = mysqli_fetch_assoc($reponses) ){
-		echo "<div>".$reponse["nom"]."-".$reponse["mail"]."</div>";
+		echo "<div>".$auteur["nom"]."-".$auteur["mail"]."</div>";
 	}
 	mysqli_free_result($reponses);
 } else {
