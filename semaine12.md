@@ -229,7 +229,7 @@ if( $connexion = mysqli_connect('localhost', 'root', 'root', 'blog') ){
 <?php
 	try
 	{
-		$connexion = new PDO('mysql:host=localhost; dbname=blog;charset=utf8', 'root', 'root');
+		$connexion = new PDO('mysql:host=localhost; dbname=blogπ;charset=utf8', 'root', 'root');
 	} catch ( Exception $e ){
 		die('Erreur : '.$e->getMessage() );
 	}
@@ -239,7 +239,7 @@ if( $connexion = mysqli_connect('localhost', 'root', 'root', 'blog') ){
 	while( $auteur = $resultats->fetch() ){
 		echo "<div>".$auteur["nom"]."-".$auteur["mail"]."</div>";
 	}
-	$resultatsππ->closeCursor();
+	$resultats->closeCursor();
 ?>
 ```
 
