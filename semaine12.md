@@ -120,14 +120,14 @@ DESCRIBE auteurs
 
 #### Insertion
 ```sql
-INSERT INTO auteurs (`id`, `prenom`, `nom`, `password`) VALUES (NULL, 'Carl', 'Marques', 'carl.m@gmail.com' );
-INSERT INTO auteurs (`id`, `prenom`, `nom`, `password`) VALUES (NULL, 'Lea', 'Léger', 'leam@gmail.com' );
+INSERT INTO auteurs (`id`, `prenom`, `nom`, `mail`) VALUES (NULL, 'Carl', 'Marques', 'carl.m@gmail.com' );
+INSERT INTO auteurs (`id`, `prenom`, `nom`, `mail`) VALUES (NULL, 'Lea', 'Léger', 'leam@gmail.com' );
 ```
 
 #### Sélection
 ```sql
-SELECT `id`,`prenom`, `nom`, `password`  FROM auteurs ;
-SELECT `id`,`prenom`, `nom`, `password  FROM auteurs WHERE `prenom`="lea";
+SELECT `id`,`prenom`, `nom`, `mail`  FROM auteurs ;
+SELECT `id`,`prenom`, `nom`, `mail  FROM auteurs WHERE `prenom`="lea";
 ```
 #### modification
 ```sql
