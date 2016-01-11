@@ -239,7 +239,7 @@ if( $connexion = mysqli_connect('localhost', 'root', 'root', 'blog') ){
 	while( $auteur = $resultats->fetch() ){
 		echo "<div>".$auteur["nom"]."-".$auteur["mail"]."</div>";
 	}
-	$resultats->closeCursor();
+	$resultatsπ->closeCursor();
 ?>
 ```
 
