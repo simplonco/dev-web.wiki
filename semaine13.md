@@ -20,7 +20,7 @@
 <form action="ajout.php" method="get">
 	<input type="text" name="prenom">
 	<input type="text" name="nom">
-	<input type="button" >
+	<button>Ajouter</button>
 </form>
 
 ```
@@ -33,7 +33,7 @@ c'est sur cette page que le traitement des données saisies dans le formulaire
 Jusqu'à présent on a utilisé la méthode 'get' pour l'envoi de données : les paramètres sont passées dans l'url.
 C'est la méthode la plus simple pour comprendre l'envoi de données, mais elle a plusieurs limite :
 - ce n'est pas très secure
-- il y a un nombre de caractère limité ( par défaut en php 512 caractères)
+- il y a un nombre limité de caractères  ( 512 caractères par défaut en PHP )
 
 L'autre méthode 'post', n'affiche pas les données dans l'url et n'a pas les mêmes limites de taille.
 
@@ -44,7 +44,7 @@ L'autre méthode 'post', n'affiche pas les données dans l'url et n'a pas les m�
 Lorsque vous créez une table, il est conseillé de définir des index, afin d'optimiser les recherches dans la tables.
 En gros, tous les champs qui pourront servir de critère "WHERE", devraient en principe être déclarés comme index de la table.
 
-[:memo]
+[:memo Créer des index MYSQL - OC](https://openclassrooms.com/courses/administrez-vos-bases-de-donnees-avec-mysql/index-1)
 
 
 #### ISAM / InnoDB
