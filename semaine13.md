@@ -8,6 +8,44 @@
   + Upgrade : Google Analytics
 
 
-# J1
+## J1
 
-[Questionnaire semaine 12](http://goo.gl/forms/CdwbXiIjHd)
+[Questionnaire semaine 12](http://goo.gl/forms/CdwbXiIjHd) » [Résultats](https://docs.google.com/forms/d/1FkL8u16r3sIs8EyaCWbaHMUwdtxyd4Nl1Hi4NcKyr7M/viewanalytics?usp=form_confirm)
+
+## Formulaire PHP
+
+
+```html
+
+<form action="ajout.php" method="get">
+	<input type="text" name="prenom">
+	<input type="text" name="nom">
+	<input type="button" >
+</form>
+
+```
+
+Par défaut, les boutons d'un formulaire déclenchent l'ouverture de la page 'action' du formulaire,
+c'est sur cette page que le traitement des données saisies dans le formulaire
+
+#### Méthodes : GET ou POST
+
+Jusqu'à présent on a utilisé la méthode 'get' pour l'envoi de données : les paramètres sont passées dans l'url.
+C'est la méthode la plus simple pour comprendre l'envoi de données, mais elle a plusieurs limite :
+- ce n'est pas très secure
+- il y a un nombre de caractère limité ( par défaut en php 512 caractères)
+
+L'autre méthode 'post', n'affiche pas les données dans l'url et n'a pas les mêmes limites de taille.
+
+
+
+## MYSQL
+#### index
+Lorsque vous créez une table, il est conseillé de définir des index, afin d'optimiser les recherches dans la tables.
+En gros, tous les champs qui pourront servir de critère "WHERE", devraient en principe être déclarés comme index de la table.
+
+[:memo]
+
+
+#### ISAM / InnoDB
+
