@@ -4,16 +4,13 @@
 
 + PHP / MySQL
 + Ajax
-+ Exploration :
-  + Upgrade : Google Analytics
-
++ Exploration
 
 ## J1
 
 [Questionnaire semaine 12](http://goo.gl/forms/CdwbXiIjHd) » [Résultats](https://docs.google.com/forms/d/1FkL8u16r3sIs8EyaCWbaHMUwdtxyd4Nl1Hi4NcKyr7M/viewanalytics?usp=form_confirm)
 
 ## Formulaire PHP
-
 
 ```html
 <form action="ajout.php" method="get">
@@ -22,7 +19,6 @@
 	<input type="text" name="mail">
 	<button>Ajouter</button>
 </form>
-
 ```
 
 Côté PHP, le traitement peut se faire une fois les variables récupérer via $_GET
@@ -77,7 +73,7 @@ if( isset($_POST['nom']) && isset($_POST['prenom'])){
 ![comp](assets/ae_prev.png)
 
 **timeline** : définition des variations, ds le temps, de transformation et d'effets
-![comp](assets/ae_ae_timeline.png)
+![comp](assets/ae_timeline.png)
 
 
 ## J2
