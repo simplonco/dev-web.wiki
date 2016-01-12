@@ -59,22 +59,6 @@ L'autre méthode 'post', n'affiche pas les données dans l'url et n'a pas les m�
 + Correction Login basique
 + Correction Login Ajax
 
-### Conception MYSQL
-
-#### ISAM / InnoDB
-Il est possibles de lier des champs de certaines tables
-
-#### index
-Lorsque vous créez une table, il est conseillé, afin d'optimiser les recherches dans la table, de définir des index.
-En gros, tous les champs qui pourront servir de critère "WHERE", devraient en principe être déclarés comme index de la table.
-
-[:memo Créer des index MYSQL - OC](https://openclassrooms.com/courses/administrez-vos-bases-de-donnees-avec-mysql/index-1)
-
-#### Tables liées
-+ Un à un / un à plusieurs
-
-#### Jointures
-Effectuer des requêtes de sélection dans plusieurs tables en même temps.
 
 ## Annexes
 
