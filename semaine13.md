@@ -87,17 +87,32 @@ if( isset($_POST['nom']) && isset($_POST['prenom'])){
 
 #### MYSQL
 
-****
-
 **requêtes préparées**
 
 ```php
 
+<?php
+$db = new PDO('mysql:host=localhost; dbname=blog;charset=utf8', 'root', 'secret');
+
+// preparation de la requete
+$insertion = "INSERT INTO auteurs(`id`,`nom`,`mail`) ";
+$insertion .= "VALUES (NULL, :nom, :mail)";
+$requete->prepare($insertion);
+
+// remplissage
+$requete->bindValue(':nom', $nom, PDO::PARAM_STR);
+$requete->bindValue(':mail', $mail, PDO::PARAM_STR);
+$result = $requete->execute(); // renvoie TRUE || FALSE
+
+// la requête pourrait être rappelée plusieurs fois avec de nouvelles valeurs
+
+?>
+
 ```
 
-#### Google Analytics
+#### Finitions sites web d'explorations
 
-#### Finitions exeplorations
+## J3
 
 ## Annexes
 

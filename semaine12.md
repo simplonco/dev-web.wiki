@@ -212,7 +212,7 @@ if( $connexion = mysqli_connect('localhost', 'root', 'root', 'blog') ){
 ```php
 <?php
 if( $connexion = mysqli_connect('localhost', 'root', 'root', 'blog') ){
-	$requete = "INSERT INTO auteurs(`id`,`prenom`,`nom`,`mail`) VALUES (NULL, 'Li', 'Wang','liwang@gmail.com)";
+	$requete = "INSERT INTO auteurs(`id`,`prenom`,`nom`,`mail`) VALUES (NULL, 'Li', 'Wang','liwang@gmail.com')";
 
 	$resultat  = mysqli_query($connexion, $requete);
 
@@ -229,7 +229,7 @@ if( $connexion = mysqli_connect('localhost', 'root', 'root', 'blog') ){
 <?php
 	try
 	{
-		$connexion = new PDO('mysql:host=localhost; dbname=blogπ;charset=utf8', 'root', 'root');
+		$connexion = new PDO('mysql:host=localhost; dbname=blog;charset=utf8', 'root', 'root');
 	} catch ( Exception $e ){
 		die('Erreur : '.$e->getMessage() );
 	}
@@ -239,7 +239,7 @@ if( $connexion = mysqli_connect('localhost', 'root', 'root', 'blog') ){
 	while( $auteur = $resultats->fetch() ){
 		echo "<div>".$auteur["nom"]."-".$auteur["mail"]."</div>";
 	}
-	$resultatsπ->closeCursor();
+	$resultats->closeCursor();
 ?>
 ```
 
