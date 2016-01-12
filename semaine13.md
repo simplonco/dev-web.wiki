@@ -16,12 +16,10 @@
 
 
 ```html
-
 <form action="ajout.php" method="get">
 	<input type="text" name="prenom">
 	<input type="text" name="nom">
-	<input type="text" name="nom">
-	<input type="text" name="nom">
+	<input type="text" name="mail">
 	<button>Ajouter</button>
 </form>
 
@@ -52,6 +50,22 @@ C'est la méthode la plus simple pour comprendre l'envoi de données, mais elle 
 
 L'autre méthode 'post', n'affiche pas les données dans l'url et n'a pas les mêmes limites de taille.
 
+```html
+<form action="ajout.php" method="get">
+	<!-- ... -->
+</form>
+```
+
+Et côté PHP :
+
+```PHP
+if( isset($_POST['nom']) && isset($_POST['prenom'])){
+	// ...
+} else {
+	echo 'Données invalides';
+}
+```
+
 [:book: W3C - POST ou GET ?](http://www.w3.org/2001/tag/doc/whenToUseGet.html#checklist)
 
 ## J2
@@ -62,7 +76,7 @@ L'autre méthode 'post', n'affiche pas les données dans l'url et n'a pas les m�
 
 ## Annexes
 
-#### [Raccourci Vim](assets/vim.jpg)
+#### [Raccourcis Vim](assets/vim.jpg)
 **Navigation**
 + U annuler
 + 0 début de ligne / $ fin de ligne
