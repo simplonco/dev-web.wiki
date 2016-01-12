@@ -52,8 +52,17 @@ C'est la méthode la plus simple pour comprendre l'envoi de données, mais elle 
 
 L'autre méthode 'post', n'affiche pas les données dans l'url et n'a pas les mêmes limites de taille.
 
+[:book: W3C - POST ou GET ?](http://www.w3.org/2001/tag/doc/whenToUseGet.html#checklist)
 
-## Plus loin avec MYSQL
+## J2
+
++ Correction Login basique
++ Correction Login Ajax
+
+### Conception MYSQL
+
+#### ISAM / InnoDB
+Il est possibles de lier des champs de certaines tables
 
 #### index
 Lorsque vous créez une table, il est conseillé, afin d'optimiser les recherches dans la table, de définir des index.
@@ -61,10 +70,42 @@ En gros, tous les champs qui pourront servir de critère "WHERE", devraient en p
 
 [:memo Créer des index MYSQL - OC](https://openclassrooms.com/courses/administrez-vos-bases-de-donnees-avec-mysql/index-1)
 
-
-#### ISAM / InnoDB
-
+#### Tables liées
++ Un à un / un à plusieurs
 
 #### Jointures
+Effectuer des requêtes de sélection dans plusieurs tables en même temps.
 
-Une fois que nos informations sont stockées dans plusi
+## Annexes
+
+#### [Raccourci Vim](assets/vim.jpg)
+**Navigation**
++ U annuler
++ 0 début de ligne / $ fin de ligne
++ b début du mot / e fin du mot
++ w mot suivant
++ 1G début de fichier / G fin de fichier
+
++ H haut de l'écran / M milieu de l'écran / L bas de l'écran
+
++ :d supprime la ligne
++ C supprimer la ligne et passer en mode Insertion
+
+**Chercher**
++ /chaine recherche la chaine *en avant*
++ ?chaine recherche la chaine *en avant*
++ n prochaine occurence
++ N recherche : occurence précedente
+
++ * prochaine occurence du mot curseur
+
+**Rechercher remplacer**
++ :%s/recherche/remplacement/flag » recherche remplacer ds toutes les lignes
++ :s/recherche/remplacement/flag » recherche remplacer ds ligne en cours
++ flags : g remplacer tout / c demande de confirmation pour chaq remplacement
+
+**Divers**
++ :x enregistrer et quitter
++ :q! quitter sans enregistrer
+
++ :r chemin/fichier injecte le contenu d'un autre fichier
