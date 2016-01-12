@@ -68,10 +68,36 @@ if( isset($_POST['nom']) && isset($_POST['prenom'])){
 
 [:book: W3C - POST ou GET ?](http://www.w3.org/2001/tag/doc/whenToUseGet.html#checklist)
 
+#### TechLunch : AfterEffects
+
+**Projet** liste des assets / fichiers / compositions du projet
+![projet](assets/AE_projet.png)
+
+**Composition** : apercu
+![comp](assets/ae_prev.png)
+
+**timeline** : définition des variations, ds le temps, de transformation et d'effets
+![comp](assets/ae_ae_timeline.png)
+
+
 ## J2
 
 + [Correction Login basique](https://github.com/Simplon-lyon/dev-web/tree/master/php/login_basic)
 + [Correction Login Ajax](https://github.com/Simplon-lyon/dev-web/tree/master/php/login_ajax)
+
+#### MYSQL
+
+****
+
+**requêtes préparées**
+
+```php
+
+```
+
+#### Google Analytics
+
+#### Finitions exeplorations
 
 ## Annexes
 
