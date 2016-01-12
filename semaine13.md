@@ -70,9 +70,8 @@ if( isset($_POST['nom']) && isset($_POST['prenom'])){
 
 ## J2
 
-+ Correction Login basique
-+ Correction Login Ajax
-
++ [Correction Login basique](https://github.com/Simplon-lyon/dev-web/tree/master/php/login_basic)
++ [Correction Login Ajax](https://github.com/Simplon-lyon/dev-web/tree/master/php/login_ajax)
 
 ## Annexes
 
