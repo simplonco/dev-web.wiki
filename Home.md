@@ -18,10 +18,12 @@ Support Simplon-Lyon Promo 1
 
 [Semaine 9](semaine9) : Intro au Webdesign, Ergonomie, JS OO, Ajax
 
-[Semaine 10](semaine11) : Projets Exploration : SVG, Canvas, Animations/Transitions, DisplayFlex
+[Semaine 10](semaine10) : Projets Exploration : SVG, Canvas, Animations/Transitions, DisplayFlex
 
-Semaine 11 : Back-end :  Introduction PHP/MYSQL
+[Semaine 11](semaine11) : Ateliers d'explorations
 
-Semaine 12 : PHP/MYSQL/HTML
+[Semaine 12](semaine12) : Back-end :  Introduction PHP/MYSQL
 
-Semaine 13 : PHP/MYSQL/HTML - Wordpress
+[Semaine 13](semaine13) : PHP/MYSQL/Ajax
+
+Semaine 14 : Challenge inter-promo
