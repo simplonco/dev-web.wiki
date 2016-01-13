@@ -174,14 +174,14 @@ echo '$maDatetime -> '.$maDatetime->format('d-M-Y H:i:s').B;
 #### Rédaction d'un "cahier des charges" pour Simpllo || Portfolio
 
 ## Annexes
++ [Interview Nicoptère : Creative Technologist de ouf](http://devmag.fr/nicolas-barradeau-le-dinosaure-des-creative-dev-parisiens/)
 
-
-
-#### Conception de base de données
+[Sources](https://github.com/nicoptere/atelier) des [demos](https://cdn.rawgit.com/nicoptere/atelier/master/index.html) de l'atelier Dataviz donné par Nicoptère à Simplon Montreuil
 
 + [Validation de formulaire HTML5 - MDN](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Forms/Data_form_validation)
 + [Formulaire HTML5 en détail :us:](http://diveintohtml5.info/forms.html?utm_source=twitterfeed&utm_medium=twitter)
 
+#### Conception de base de données
 + [cf. exemples de normalisation](https://fr.wikipedia.org/wiki/Forme_normale_(bases_de_données_relationnelles)#Exemple_de_normalisation)
 
 #### [Raccourcis Vim](assets/vim.jpg)
