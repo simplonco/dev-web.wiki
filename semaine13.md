@@ -115,7 +115,9 @@ $result = $requete->execute(); // renvoie TRUE || FALSE
 
 **PHP**
 + Datetime
-[Format de date](http://php.net/manual/fr/datetime.formats.date.php)
+
+[Memo Format date](docs/PHPDateFormat.pdf)
+
 ```php
 define( "B", "<br/>" );
 
