@@ -114,18 +114,23 @@ $result = $requete->execute(); // renvoie TRUE || FALSE
 #### PHP/MySQL : Gestion de date
 
 **PHP**
-+ Datetime
+
+On peut utiliser la fonction date() ou un objet DateTime()
+
++ [date()](http://us1.php.net/manual/fr/function.date.php)
+
++ [DateTime](http://php.net/manual/fr/class.datetime.php)
 
 [Memo Format date](docs/PHPDateFormat.pdf)
 
 ```php
 define( "B", "<br/>" );
 
-$date = new DateTime();
-echo $date->format('D d-M-Y').B;
+$maintenant = new DateTime();
+echo $maintenant->format('D d-M-Y').B;
 
-$date = new DateTime('2012/12/31');
-echo $date->format('d-M-Y H:i:s').B;
+$uneDate = new DateTime('2012/12/31');
+echo $uneDate->format('d-M-Y H:i:s').B;
 
 // attention au format US mois/jour/annee
 $date = new DateTime('01/12/2012 00:01:03');
@@ -133,11 +138,6 @@ echo $date->format('d-m-Y H:i:s').B;
 ```
 
 + Timestamp : entier représentant le nb de sec écoulées depuis 1/1/1970
-MYSQL sait traiter les timestamps
-```php
-
-```
-
 
 **MYSQL**
 + YEAR
@@ -158,8 +158,14 @@ UPDATE articles SET last_update = NOW();
 **PHP/MYSQL**
 + Stockage en DATETIME
 ```php
-$mysqldate = date( 'Y-m-d H:i:s', $phpdate );
-$phpdate = strtotime( $mysqldate );
+$mysqldate = date( 'Y-m-d H:i:s', $strdate ); // à partir d'une date sous forme de string
+// ou
+$mysqldate = $datetime1->format('Y-M-d H:i:s'); // à partir d'un objet DateTime
+
+$phpdate = strtotime( $mysqldate ); // renvoie un timestamp
+// ou
+$maDatetime = new DateTime(strtotime( $mysqldate )); // datetime à partir d'une date mysql
+echo '$maDatetime -> '.$maDatetime->format('d-M-Y H:i:s').B;
 ```
 
 
