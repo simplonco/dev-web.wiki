@@ -122,11 +122,12 @@ $result = $requete->execute(); // renvoie TRUE || FALSE
 define( "B", "<br/>" );
 
 $date = new DateTime();
-echo $date->format('D-M-Y').B;
+echo $date->format('D d-M-Y').B;
 
 $date = new DateTime('2012/12/31');
 echo $date->format('d-M-Y H:i:s').B;
 
+// attention au format US mois/jour/annee
 $date = new DateTime('01/12/2012 00:01:03');
 echo $date->format('d-m-Y H:i:s').B;
 ```
