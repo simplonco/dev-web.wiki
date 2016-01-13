@@ -182,10 +182,10 @@ echo '$maDatetime -> '.$maDatetime->format('d-M-Y H:i:s').B;
 
 #### Conception de base de données
 
-[Validation de formulaire HTML5 - MDN](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Forms/Data_form_validation)
-[Formulaire HTML5 en détail :us:](http://diveintohtml5.info/forms.html?utm_source=twitterfeed&utm_medium=twitter)
++ [Validation de formulaire HTML5 - MDN](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Forms/Data_form_validation)
++ [Formulaire HTML5 en détail :us:](http://diveintohtml5.info/forms.html?utm_source=twitterfeed&utm_medium=twitter)
 
-[cf. exemples de normalisation](https://fr.wikipedia.org/wiki/Forme_normale_(bases_de_données_relationnelles)#Exemple_de_normalisation)
++ [cf. exemples de normalisation](https://fr.wikipedia.org/wiki/Forme_normale_(bases_de_données_relationnelles)#Exemple_de_normalisation)
 
 #### [Raccourcis Vim](assets/vim.jpg)
 **Navigation**
