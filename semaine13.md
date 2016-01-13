@@ -81,6 +81,8 @@ if( isset($_POST['nom']) && isset($_POST['prenom'])){
 + [Correction Login basique](https://github.com/Simplon-lyon/dev-web/tree/master/php/login_basic)
 + [Correction Login Ajax](https://github.com/Simplon-lyon/dev-web/tree/master/php/login_ajax)
 
++ Suite : connectez le login à une base de données
+
 #### MYSQL
 
 **requêtes préparées**
@@ -103,14 +105,75 @@ $result = $requete->execute(); // renvoie TRUE || FALSE
 // la requête pourrait être rappelée plusieurs fois avec de nouvelles valeurs
 
 ?>
-
 ```
 
 #### Finitions sites web d'explorations
 
 ## J3
 
+#### PHP/MySQL : Gestion de date
+
+**PHP**
++ Datetime
+[Format de date](http://php.net/manual/fr/datetime.formats.date.php)
+```php
+define( "B", "<br/>" );
+
+$date = new DateTime();
+echo $date->format('D-M-Y').B;
+
+$date = new DateTime('2012/12/31');
+echo $date->format('d-M-Y H:i:s').B;
+
+$date = new DateTime('01/12/2012 00:01:03');
+echo $date->format('d-m-Y H:i:s').B;
+```
+
++ Timestamp : entier représentant le nb de sec écoulées depuis 1/1/1970
+MYSQL sait traiter les timestamps
+```php
+
+```
+
+
+**MYSQL**
++ YEAR
++ DATE
++ TIME
++ DATETIME
++ TIMESTAMP
+
+```sql
+SELECT id, titre FROM articles WHERE publication_date = "2016-04-01";
+SELECT id, titre FROM articles WHERE last_update >= "2016-04-01 11:28:32";
+
+UPDATE articles SET last_update = NOW();
+```
+
+[:memo Dates en SQL - OC ](https://openclassrooms.com/courses/concevez-votre-site-web-avec-php-et-mysql/les-dates-en-sql)
+
+**PHP/MYSQL**
++ Stockage en DATETIME
+```php
+$mysqldate = date( 'Y-m-d H:i:s', $phpdate );
+$phpdate = strtotime( $mysqldate );
+```
+
+
+#### TechLunch [Meteor](https://www.meteor.com)
+[support](http://www.rxlabz.com/labz/IntroMeteor.key.pdf)
+
+#### [:memo: PHP : Upload de fichiers](https://openclassrooms.com/courses/upload-de-fichiers-par-formulaire)
+
+#### Rédaction d'un "cahier des charges" pour Simpllo || Portfolio
+
 ## Annexes
+
+
+
+#### Conception de base de données
+[cf. exemples de normalisation](https://fr.wikipedia.org/wiki/Forme_normale_(bases_de_données_relationnelles)#Exemple_de_normalisation)
+[11 règles :us:](http://www.codeproject.com/Articles/359654/important-database-designing-rules-which-I-fo)
 
 #### [Raccourcis Vim](assets/vim.jpg)
 **Navigation**
