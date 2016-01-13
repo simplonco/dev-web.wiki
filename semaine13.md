@@ -140,11 +140,7 @@ echo $date->format('d-m-Y H:i:s').B;
 + Timestamp : entier représentant le nb de sec écoulées depuis 1/1/1970
 
 **MYSQL**
-+ YEAR
-+ DATE
-+ TIME
-+ DATETIME
-+ TIMESTAMP
+Types de colonnes : YEAR, DATE, TIME, DATETIME, TIMESTAMP
 
 ```sql
 SELECT id, titre FROM articles WHERE publication_date = "2016-04-01";
@@ -153,7 +149,8 @@ SELECT id, titre FROM articles WHERE last_update >= "2016-04-01 11:28:32";
 UPDATE articles SET last_update = NOW();
 ```
 
-[:memo Dates en SQL - OC ](https://openclassrooms.com/courses/concevez-votre-site-web-avec-php-et-mysql/les-dates-en-sql)
++ [:memo Dates en SQL - OC ](https://openclassrooms.com/courses/concevez-votre-site-web-avec-php-et-mysql/les-dates-en-sql)
++ [:memo: Liste des fonctions date / heure en MYSQL](http://www.tutorialspoint.com/mysql/mysql-date-time-functions.htm)
 
 **PHP/MYSQL**
 + Stockage en DATETIME
