@@ -177,6 +177,8 @@ echo '$maDatetime -> '.$maDatetime->format('d-M-Y H:i:s').B;
 
 ![yeah](https://media2.giphy.com/media/Vm6YGB3Ng8lnW/200.gif)
 
+#### :warning: Envoi du "cahier des charges" pour Simpllo || Portfolio
+
 ## Annexes
 + [Interview Nicoptère : Creative Technologist de ouf](http://devmag.fr/nicolas-barradeau-le-dinosaure-des-creative-dev-parisiens/)
 
