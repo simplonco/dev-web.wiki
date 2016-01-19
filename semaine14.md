@@ -15,7 +15,8 @@
 
 #### Défi Crypto
 
-Sachant que Dede vaut Nono
+Sachant que Dede vaut Nono,
+
 Que vaut **Sx Myno Go Dbecd** ?
 
 Écrivez le programme de chiffrement et déchiffrement.
@@ -65,6 +66,10 @@ Ces données sont temporaires, et les sessions et leur données sont détruites 
 <a href="<?php $_SERVER['PHP_SELF'] ?>">Effacer</a>
 ```
 
+[Exemple 1](https://github.com/Simplon-lyon/dev-web/blob/master/php/sessions/sessions.php)
+
+[Exemple 2](https://github.com/Simplon-lyon/dev-web/blob/master/php/sessions/sessions_v2.php)
+
 Typiquement, les sessions sont utilisées pour garder des informations d'identification.
  Une fois l'identification effectuée, le serveur associe des informations, des variables de sessions,
  à l'utilisateur. Ces variables de sessions $_SESSION seront accessibles par tous les scripts PHP,
@@ -74,13 +79,21 @@ Typiquement, les sessions sont utilisées pour garder des informations d'identif
 ```php
 <?php
 	if( !$_SESSION['identifiant']   ){
-
+		// identification
 	} else if (!$_SESSION['role'] < 3){
 		echo "Vous n'avez pas les droits permettant d'accèder à cette page";
 	}
 // ...
 ```
 
++ Destruction de session
+
+```php
+session_unset(); // efface les var de session
+session_destroy(); // détruit la session
+```
+
+[Les sessions sur OC](https://openclassrooms.com/courses/concevez-votre-site-web-avec-php-et-mysql/variables-superglobales-sessions-et-cookies)
 [Les sessions sur PHP facile](http://www.lephpfacile.com/cours/18-les-sessions)
 
 
