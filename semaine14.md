@@ -98,7 +98,37 @@ session_destroy(); // détruit la session
 [Les sessions sur PHP facile](http://www.lephpfacile.com/cours/18-les-sessions)
 
 
-## Monter
+## Startups : différentes approches
+
+**:fire: Lean Startup**
+
++ Tester au plus vite, son idée d'abord, puis au plus vite un vrai proto, auprès de "vrais gens".
+
++ Minimum Viable product
+
++ Itérations : Learn / Build / Measure
+![lean loop](https://media-mediatemple.netdna-ssl.com/wp-content/uploads/2012/08/fig-6.png)
+
+:tv: [Lean Startup intro - Eric Ries](https://www.youtube.com/watch?v=fEvKo90qBns)
+
+:mortar_board: [How to build a startup - Steve Blank - :tv: MOOC gratuit :us:](https://www.udacity.com/course/how-to-build-a-startup--ep245)
+
+
+**Bootstrap : 37 Signals/ BaseCamp**
+
++ financement d'un projet grâce à activités annexes
+
+:tv: [Unlearn your MBA - David Heinemeier-Hansson](https://www.youtube.com/watch?v=MlhAkNWC1qo)
+
+:tv: [A secrete for making money online - David Heinemeier-Hansson](https://www.youtube.com/watch?v=0CDXJ6bMkMY&index=1&list=PLGUdxvommyXEs3sXclqdaxPmTHWla0LeH)
+
+:tv: [Basecamp, Bootstraping , startups... 1 - Jason Fried](https://www.youtube.com/watch?v=UZGS_IOPZpk)
+
+:tv: [Basecamp, Bootstraping , startups... 2 - Jason Fried](https://www.youtube.com/watch?v=AmvvGDfPE1U)
+
+:book: [Getting Real](https://gettingreal.37signals.com)
+
+:book: [Re-work](https://37signals.com/rework/)
 
 ## Annexes
 
