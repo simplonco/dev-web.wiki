@@ -63,7 +63,7 @@ Ces données sont temporaires, et les sessions et leur données sont détruites 
 		$_SESSION['compteur'] += 1;
 	echo "Nombre de vues : ".$_SESSION['compteur'];
 ?>
-<a href="<?php $_SERVER['PHP_SELF'] ?>">Effacer</a>
+<a href="destroy_sessions.php">Effacer</a>
 ```
 
 [Exemple 1](https://github.com/Simplon-lyon/dev-web/blob/master/php/sessions/sessions.php)
@@ -79,7 +79,8 @@ Typiquement, les sessions sont utilisées pour garder des informations d'identif
 ```php
 <?php
 	if( !$_SESSION['identifiant']   ){
-		// identification
+		// l'utilisateur n'est pas identifié » affichage du formulaire de login
+		include('login.php');
 	} else if (!$_SESSION['role'] < 3){
 		echo "Vous n'avez pas les droits permettant d'accèder à cette page";
 	}
@@ -93,14 +94,16 @@ session_unset(); // efface les var de session
 session_destroy(); // détruit la session
 ```
 
-[Les sessions sur OC](https://openclassrooms.com/courses/concevez-votre-site-web-avec-php-et-mysql/variables-superglobales-sessions-et-cookies)
+[Les sessions ( et les cookies ) sur OC](https://openclassrooms.com/courses/concevez-votre-site-web-avec-php-et-mysql/variables-superglobales-sessions-et-cookies)
 [Les sessions sur PHP facile](http://www.lephpfacile.com/cours/18-les-sessions)
 
+
+## Monter
 
 ## Annexes
 
 + [Le PHP Facile](http://www.lephpfacile.com/cours/)
 
-+ [:movie:Intro à la cryptographie](https://www.youtube.com/watch?v=g8RmT-CwTMo)
++ [:movie: Intro à la cryptographie](https://www.youtube.com/watch?v=g8RmT-CwTMo)
 
 + [Plus loin avec la sauvegarde sécurisée de mot de passe](https://alias.io/2010/01/store-passwords-safely-with-php-and-mysql/)
