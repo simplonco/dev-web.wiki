@@ -14,7 +14,7 @@
 [Semaine 12](semaine12)
 [Semaine 13](semaine13)
 
-[Semaine 14](semaine14)
+[Semaine 14](semaine14π)
 
 [Explorations SVG, Canvas, Animations, Flex](explorations)
 

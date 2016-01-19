@@ -15,7 +15,7 @@
 
 #### Défi Crypto
 
-Sachant que Dede vaut Nono,
+Sachant que Dede vaut Nono, et inversement.
 
 Que vaut **Sx Myno Go Dbecd** ?
 
@@ -116,7 +116,7 @@ session_destroy(); // détruit la session
 
 **Bootstrap : 37 Signals/ BaseCamp**
 
-+ financement d'un projet grâce à activités annexes
++ auto-financement d'un projet grâce à activités annexes
 
 :tv: [Unlearn your MBA - David Heinemeier-Hansson](https://www.youtube.com/watch?v=MlhAkNWC1qo)
 
