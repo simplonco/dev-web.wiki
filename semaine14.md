@@ -147,7 +147,7 @@ permet de stocker des informations textuelles annexes dans les tags html
 
 [:memo: How to use HTML data-* attributes](http://www.sitepoint.com/use-html5-data-attributes/)
 
-[:memo data attributes from js & css](https://hacks.mozilla.org/2012/10/using-data-attributes-in-javascript-and-css/)
+[:memo: data attributes from js & css](https://hacks.mozilla.org/2012/10/using-data-attributes-in-javascript-and-css/)
 
 ## Annexes
 
