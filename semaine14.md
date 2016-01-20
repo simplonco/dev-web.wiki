@@ -130,10 +130,28 @@ session_destroy(); // détruit la session
 
 :book: [Re-work](https://37signals.com/rework/)
 
+## J3
+
+#### HTML / JS : Data-* attributes
+permet de stocker des informations textuelles annexes dans les tags html
+
+```html
+<div id="photo1" data-author-id="142" data-city="Lyon" data-tags="urbain, architecture, France" >
+	<!-- ... -->
+<div/>
+```
+[Exemple]()
+
+
+[:memo: data-* - Alsacréations](http://www.alsacreations.com/article/lire/1397-html5-attribut-data-dataset.html)
+[:memo: How to use HTML data-* attributes](http://www.sitepoint.com/use-html5-data-attributes/)
+[:memo data attributes from js & css](https://hacks.mozilla.org/2012/10/using-data-attributes-in-javascript-and-css/)
 ## Annexes
 
-+ [Le PHP Facile](http://www.lephpfacile.com/cours/)
++ [:tv: Intro à la cryptographie](https://www.youtube.com/watch?v=g8RmT-CwTMo)
 
-+ [:movie: Intro à la cryptographie](https://www.youtube.com/watch?v=g8RmT-CwTMo)
++
 
 + [Plus loin avec la sauvegarde sécurisée de mot de passe](https://alias.io/2010/01/store-passwords-safely-with-php-and-mysql/)
+
++ [Le PHP Facile](http://www.lephpfacile.com/cours/)
