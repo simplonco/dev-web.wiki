@@ -158,9 +158,22 @@ ou
 
 [:memo: data attributes from js & css](https://hacks.mozilla.org/2012/10/using-data-attributes-in-javascript-and-css/)
 
+## J4
+
+#### Startup week
+
+#### :warning: Rendu Simpllo | portfolio repoussé au 27 (mercredi)
+Correction sous forme de code review : 5 mn par projet
+
 ## Annexes
 
-+ [JS : évenements personnalisés](http://www.sitepoint.com/javascript-custom-events/) / [Exemple]()
++ [UX - Little Big Details](http://littlebigdetails.com)
+
++ [JS : évenements personnalisés](http://www.sitepoint.com/javascript-custom-events/)
+	[Exemple monolithe](https://github.com/Simplon-lyon/dev-web/blob/master/front/html/alpha_custom_events.html)
+	[Exemple séparé](https://github.com/Simplon-lyon/dev-web/blob/master/front/html/custom_events.html)
+
++ [Librairie JS de gestion de dates](http://momentjs.com)
 
 + [:tv: Intro à la cryptographie](https://www.youtube.com/watch?v=g8RmT-CwTMo)
 
