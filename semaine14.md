@@ -140,12 +140,15 @@ permet de stocker des informations textuelles annexes dans les tags html
 	<!-- ... -->
 <div/>
 ```
-[Exemple]()
+[Exemple](https://github.com/Simplon-lyon/dev-web/blob/master/front/html/data_attributes.html)
 
 
 [:memo: data-* - Alsacréations](http://www.alsacreations.com/article/lire/1397-html5-attribut-data-dataset.html)
+
 [:memo: How to use HTML data-* attributes](http://www.sitepoint.com/use-html5-data-attributes/)
+
 [:memo data attributes from js & css](https://hacks.mozilla.org/2012/10/using-data-attributes-in-javascript-and-css/)
+
 ## Annexes
 
 + [:tv: Intro à la cryptographie](https://www.youtube.com/watch?v=g8RmT-CwTMo)
