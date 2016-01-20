@@ -136,12 +136,21 @@ session_destroy(); // détruit la session
 permet de stocker des informations textuelles annexes dans les tags html
 
 ```html
-<div id="photo1" data-author-id="142" data-city="Lyon" data-tags="urbain, architecture, France" >
+<div id="photo1"
+	data-author-id="142"
+	data-city="Lyon"
+	data-tags="urbain, architecture, France" >
 	<!-- ... -->
 <div/>
 ```
-[Exemple](https://github.com/Simplon-lyon/dev-web/blob/master/front/html/data_attributes.html)
+**Utilisation en JS**
+Pour accéder à ces attributs en JS :
+- `element.setAttribute('data-author-id', 142);`
+- `element.getAttribute('data-author-id');`
+ou
+- `element.dataset.taskId = 117;` : attention au camelCase
 
+[Exemple](https://github.com/Simplon-lyon/dev-web/blob/master/front/html/data_attributes.html)
 
 [:memo: data-* - Alsacréations](http://www.alsacreations.com/article/lire/1397-html5-attribut-data-dataset.html)
 
@@ -151,9 +160,9 @@ permet de stocker des informations textuelles annexes dans les tags html
 
 ## Annexes
 
-+ [:tv: Intro à la cryptographie](https://www.youtube.com/watch?v=g8RmT-CwTMo)
++ [JS : évenements personnalisés](http://www.sitepoint.com/javascript-custom-events/) / [Exemple]()
 
-+
++ [:tv: Intro à la cryptographie](https://www.youtube.com/watch?v=g8RmT-CwTMo)
 
 + [Plus loin avec la sauvegarde sécurisée de mot de passe](https://alias.io/2010/01/store-passwords-safely-with-php-and-mysql/)
 

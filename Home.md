@@ -26,8 +26,8 @@ Support Simplon-Lyon Promo 1
 
 [Semaine 13](semaine13) : PHP/MYSQL/Ajax
 
-Semaine 14 : Challenge inter-promo
+[Semaine 14](semaine14) : Challenge inter-promo / PHP/MYSQL
 
-semaine 15 : PHP / Wordpress
+semaine 15 : MYSQL / Wordpress
 
-semaine 15 : PHP / Wordpress
+semaine 16 : Accessibilité /
