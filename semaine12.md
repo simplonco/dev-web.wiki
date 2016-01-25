@@ -54,7 +54,7 @@ echo $notes["SVT"];
 ### Exercices
 
 **Accueil / Articles**
-Sur une page d'accueil affichez les liens vers trois articles via une url type ``
+Sur une page d'accueil affichez les liens vers trois articles
 
 **Identification Ajax**
 créez une page login.html contenant :
@@ -173,6 +173,10 @@ En cas d'identification réussie, login.php renvoie des informations au format J
 
 En cas d'erreur seulement
  - resultat de la requete : 0
+
++ [Correction Login basique](https://github.com/Simplon-lyon/dev-web/tree/master/php/login_basic)
++ [Correction Login Ajax](https://github.com/Simplon-lyon/dev-web/tree/master/php/login_ajax)
+
 
 #### Bases de PHP
 [:memo:Introduction détaillée au PHP :fr:](http://aulas.pierre.free.fr/cou_php_base.html)

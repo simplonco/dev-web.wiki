@@ -54,7 +54,7 @@ Est ce que tout le monde peut voir / editer la tâche ? A qui appartient elle ?
 
 #### Jointures
 
-![jointures](https://openclassrooms.com/courses/administrez-vos-bases-de-donnees-avec-mysql/cles-primaires-et-etrangeres)
+![jointures](assets/jointure-sql.jpg)
 
 [Jointures](https://openclassrooms.com/courses/administrez-vos-bases-de-donnees-avec-mysql/jointures-1)
 
