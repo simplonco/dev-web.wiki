@@ -215,7 +215,7 @@ class Task{
     var $completed;
 }
 
-$tache1 = new Task;
+$tache1 = new Task();
 $tache1->title = 'test';
 $tache1->date_creation = new DateTime();
 $tache1->completed = true;
