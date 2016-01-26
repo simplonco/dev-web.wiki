@@ -159,7 +159,7 @@ WHERE id_task = 1
 ```
 ou
 ```sql
-SELECT mail FROM users, tasks
+SELECT mail FROM users
 JOIN users_tasks ON users.id_user = users_tasks.id_user
 WHERE id_task = 1
 ```
