@@ -6,20 +6,13 @@
 
 ## J1
 
-
 :fire: **Tuto SQL**
 + [SQL tutorial - Part 1 : basics :us:](http://net.tutsplus.com/tutorials/other/sql-for-beginners/)
 + [SQL tutorial - Part 2 : index, requêtes avancées, datatypes :us:](http://code.tutsplus.com/tutorials/sql-for-beginners-part-2--net-8274)
 
-
 ### Conception de Bases de données relationnelles
 
-**Clés primaires**
-
-Il est primordiale de définir une colonne d'identification unique.
-[Clés primaire et étrangères - OC](https://openclassrooms.com/courses/administrez-vos-bases-de-donnees-avec-mysql/cles-primaires-et-etrangeres)
-
-#### Normalisation
+#### [Principes de base de la normalisation des bases de données](http://www.tux-planet.fr/mysql-les-principales-differences-entre-myisam-et-innodb/)
 - 1ère forme normale
   + éliminer les répétitions
   + créer une table pour chaque entité distincte
@@ -34,6 +27,7 @@ Il est primordiale de définir une colonne d'identification unique.
 - one to many : 1 utilisateur est propriétaire de plusieurs tâches
 - many to many : plusieurs utilisateurs peuvent être proprio d'une tâche
 
++ [Clés primaire et étrangères - OC :fr:](https://openclassrooms.com/courses/administrez-vos-bases-de-donnees-avec-mysql/cles-primaires-et-etrangeres)
 + [SQL tutorial - Part 3 : Database relationships :us:](http://code.tutsplus.com/tutorials/sql-for-beginners-part-2--net-8274)
 
 **Exemple Todo app**
@@ -51,23 +45,19 @@ Est ce que tout le monde peut voir / editer la tâche ? A qui appartient elle ?
 
 + projets / catégories / tags / fichiers liés...
 
-» tables de liaisons
-
-[Principes de base de la normalisation des bases de données](https://support.microsoft.com/fr-fr/kb/283878)
 
 ## J2
 
 ### Relations entre les tables
 
-+ Clés étrangères
-+ innoDB / MyISAM
++ Clés étrangères » InnoDB / MyISAM
 
-[différences MyISAM / InnoDB](http://www.tux-planet.fr/mysql-les-principales-differences-entre-myisam-et-innodb/)
+[différences MyISAM / InnoDB]()
 
 ```sql
 CREATE TABLE `users_tasks` (
-  `id_user` int(11) DEFAULT NULL,
-  `id_task` int(11) DEFAULT NULL,
+  `id_user` int(11) NOT NULL,
+  `id_task` int(11) NOT NULL,
   FOREIGN KEY (`id_user`) REFERENCES `users` (`id_user`),
   FOREIGN KEY (`id_task`) REFERENCES `tasks` (`id_task`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
@@ -77,8 +67,8 @@ Il est tout à fait recommandé [d'indexer](http://sql.sh/cours/index) les colon
 
 ```sql
 CREATE TABLE `users_tasks` (
-  `id_user` int(11) DEFAULT NULL,
-  `id_task` int(11) DEFAULT NULL,
+  `id_user` int(11) NOT NULL,
+  `id_task` int(11) NOT NULL,
   KEY (`id_task`),
   INDEX  (`id_user`),
   FOREIGN KEY (`id_user`) REFERENCES `users` (`id_user`),
@@ -96,8 +86,8 @@ les liaisons de la table users_tasks
 
 ```sql
 CREATE TABLE `users_tasks` (
-  `id_user` int(11) DEFAULT NULL,
-  `id_task` int(11) DEFAULT NULL,
+  `id_user` int(11) NOT NULL,
+  `id_task` int(11) NOT NULL,
   KEY `ud_task_fk` (`id_task`),
   KEY `users_fk` (`id_user`),
   CONSTRAINT `users_fk` FOREIGN KEY (`id_user`) REFERENCES `users` (`id_user`) ON DELETE CASCADE,
