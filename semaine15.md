@@ -6,6 +6,12 @@
 
 ## J1
 
+
+:fire: **Tuto SQL**
++ [SQL tutorial - Part 1 : basics :us:](http://net.tutsplus.com/tutorials/other/sql-for-beginners/)
++ [SQL tutorial - Part 2 : index, requêtes avancées, datatypes :us:](http://code.tutsplus.com/tutorials/sql-for-beginners-part-2--net-8274)
+
+
 ### Conception de Bases de données relationnelles
 
 **Clés primaires**
@@ -55,7 +61,8 @@ Est ce que tout le monde peut voir / editer la tâche ? A qui appartient elle ?
 
 + Clés étrangères
 + innoDB / MyISAM
-[MyISAM / InnoDB](http://www.tux-planet.fr/mysql-les-principales-differences-entre-myisam-et-innodb/)
+
+[différences MyISAM / InnoDB](http://www.tux-planet.fr/mysql-les-principales-differences-entre-myisam-et-innodb/)
 
 ```sql
 CREATE TABLE `users_tasks` (
@@ -66,7 +73,7 @@ CREATE TABLE `users_tasks` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
 ```
 
-Il est tout à fait recommandé d'indexer les colonnes liées aux clés étrangères
+Il est tout à fait recommandé [d'indexer](http://sql.sh/cours/index) les colonnes liées aux clés étrangères ( KEY est synonyme de INDEX )
 
 ```sql
 CREATE TABLE `users_tasks` (
@@ -180,10 +187,6 @@ WHERE id_task = 1
 + MIN(), MAX(), AVG(), SUM()
 + ...
 
-:fire: **Tuto SQL :us:**
-+ [SQL tutorial - Part 1 : basics :us:](http://net.tutsplus.com/tutorials/other/sql-for-beginners/)
-+ [SQL tutorial - Part 2 : index, requêtes avancées, datatypes :us:](http://code.tutsplus.com/tutorials/sql-for-beginners-part-2--net-8274)
-
 
 #### PHP POO
 
@@ -257,13 +260,18 @@ echo $uneTache;
 ?>
 ```
 
-+ Suivi finalisation Exploration / mise en ligne ?
+## J3
++ correction défi Simpllo / Portfolio
++ finalisation Exploration + mise en ligne pour lundi 01/02
 + Google analytics
 
 ## Annexes
 
-+ créez un fichier *.htaccess* à la racine du dossier du site ( à côté de index)
-  et collez `Header add Cache-Control "max-age=1"` dedans
++ **Hébergement Gandi Simple Hosting et cache**
+Par défaut Gandi Simple Hosting utilise un cache (cf.Varnish) » les changements apportés mettent
+qlq minutes à être pris en compte.
+Pour "annuler" ce cache : Créez un fichier *.htaccess* à la racine du dossier du site ( à côté de index)
+et collez `Header add Cache-Control "max-age=1"` dedans.
 
 [cf. Cache automatique sur Simple Hosting](https://wiki.gandi.net/fr/simple/cache)
 
