@@ -72,8 +72,8 @@ Il est tout à fait recommandé d'indexer les colonnes liées aux clés étrang�
 CREATE TABLE `users_tasks` (
   `id_user` int(11) DEFAULT NULL,
   `id_task` int(11) DEFAULT NULL,
-  KEY `ud_task_fk` (`id_task`),
-  KEY `users_fk` (`id_user`),
+  KEY (`id_task`),
+  INDEX  (`id_user`),
   FOREIGN KEY (`id_user`) REFERENCES `users` (`id_user`),
   FOREIGN KEY (`id_task`) REFERENCES `tasks` (`id_task`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
@@ -112,6 +112,7 @@ Pour cela, il est possible de récupérer facilement le dernier id inséré +
 <?php
 
 $titre = 'Acheter piles';
+
 try
 {
     $db = new PDO('mysql:host=localhost; dbname=labz;charset=utf8', 'root', 'root');
