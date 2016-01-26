@@ -28,6 +28,12 @@ Support Simplon-Lyon Promo 1
 
 [Semaine 14](semaine14) : Challenge inter-promo / PHP/MYSQL
 
-semaine 15 : MYSQL / Wordpress
+[semaine 15](semaine15) : MYSQL / PHP POO
 
-semaine 16 : Accessibilité /
+semaine 16 : Wordpress / Accessibilité / React
+
+/ Méthodo
+/ Test unitaire
+Micro framework PHP / Theme wordpress
+/ Angular2
+/ Symfony2/3
