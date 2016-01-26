@@ -12,7 +12,7 @@
 
 ### Conception de Bases de données relationnelles
 
-#### [Principes de base de la normalisation des bases de données](http://www.tux-planet.fr/mysql-les-principales-differences-entre-myisam-et-innodb/)
+#### [Principes de base de la normalisation des bases de données](https://support.microsoft.com/fr-fr/kb/283878)
 - 1ère forme normale
   + éliminer les répétitions
   + créer une table pour chaque entité distincte
@@ -52,7 +52,7 @@ Est ce que tout le monde peut voir / editer la tâche ? A qui appartient elle ?
 
 + Clés étrangères » InnoDB / MyISAM
 
-[différences MyISAM / InnoDB]()
+[différences MyISAM / InnoDB](http://www.tux-planet.fr/mysql-les-principales-differences-entre-myisam-et-innodb/)
 
 ```sql
 CREATE TABLE `users_tasks` (
@@ -260,7 +260,7 @@ echo $uneTache;
 ## Annexes
 
 + **Hébergement Gandi Simple Hosting et cache**
-Par défaut Gandi Simple Hosting utilise un cache (cf.Varnish) » les changements apportés mettent
+Par défaut Gandi Simple Hosting utilise un cache (cf.[Varnish](https://fr.wikipedia.org/wiki/Varnish)) » les changements apportés mettent
 qlq minutes à être pris en compte.
 Pour "annuler" ce cache : Créez un fichier *.htaccess* à la racine du dossier du site ( à côté de index)
 et collez `Header add Cache-Control "max-age=1"` dedans.
