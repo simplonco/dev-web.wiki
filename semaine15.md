@@ -262,6 +262,11 @@ echo $uneTache;
 
 ## Annexes
 
++ créez un fichier *.htaccess* à la racine du dossier du site ( à côté de index)
+  et collez `Header add Cache-Control "max-age=1"` dedans
+
+[cf. Cache automatique sur Simple Hosting](https://wiki.gandi.net/fr/simple/cache)
+
 + Web documentaires
 
 [Webdocumentaires, webreportages et webfictions d’Arte](http://www.arte.tv/sites/webdocs/)
