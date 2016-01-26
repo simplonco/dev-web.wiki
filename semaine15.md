@@ -25,7 +25,7 @@
 ### Relations entre objets
 - one to one : 1 utilisateur a un mail/password
 - one to many : 1 utilisateur est propriétaire de plusieurs tâches
-- many to many : plusieurs utilisateurs peuvent être proprio d'une tâche
+- many to many : plusieurs utilisateurs peuvent être proprio de plusieurs tâches
 
 + [Clés primaire et étrangères - OC :fr:](https://openclassrooms.com/courses/administrez-vos-bases-de-donnees-avec-mysql/cles-primaires-et-etrangeres)
 + [SQL tutorial - Part 3 : Database relationships :us:](http://code.tutsplus.com/tutorials/sql-for-beginners-part-2--net-8274)
@@ -184,17 +184,18 @@ Les bases de données permettent de stocker des jeux de données, représentant 
 Ne serait-il pas pratique de pouvoir utiliser le même genre d'objet en PHP ?
 
 Malheureusement, PHP ne connait ni nos *tasks* ni nos *users*... :sad:
-Pour pallier à cette ignorance, nous avons la possibilité de déclarer nos propres objets.
+Pour pallier à cette ignorance, nous avons la possibilité de déclarer nos propres types d'objets.
 
-Pour ce faire nous allons créer des *classes*, des définitions de types d'objets
-que notre application manipule.
+Pour ce faire nous allons créer/"déclarer" des *classes* : des définitions de types d'objets
+que notre application manipule/utilise.
 
 Plutôt que de manipuler des objets "indéfinis", des tableaux aux propriétés infinies,
 
-type `array("id"->1, "titre"->"acheter du pain")`
+type `array("id"->1, "titre"->"acheter du pain")`,
 
-Nous pourrions manipuler des entités aux caractéristiques "strictement connues" :
-des taches avec un id, titre, une date, un état, RIEN DE PLUS NI DE MOINS ,
+nous pourrions manipuler des entités aux caractéristiques "strictement connues",
+choisies par nos soins pour répondre à nos besoins :
+des tâches définies par : un id, un titre, une date, un état. NI PLUS NI MOINS!
 
 exemple : `$task->titre`
 
@@ -217,7 +218,7 @@ print_r( $tache1);
 ?>
 ```
 
-Cette classe nous permet de déclarer l'existance, au sein des scripts PHP,
+Cette classe nous permet de déclarer l'existence, au sein des scripts PHP,
 d'un type d'objet Task, défini par un id, un titre, une date de création et un état ( completé ou pas).
 
 ```php
@@ -251,6 +252,7 @@ echo $uneTache;
 ```
 
 ## J3
+
 + correction défi Simpllo / Portfolio
 + finalisation Exploration + mise en ligne pour lundi 01/02
 + Google analytics
