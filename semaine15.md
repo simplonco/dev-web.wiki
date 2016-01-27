@@ -254,8 +254,25 @@ echo $uneTache;
 ## J3
 
 + correction défi Simpllo / Portfolio
-+ finalisation Exploration + mise en ligne pour lundi 01/02
-+ Google analytics
+
+## J4
+
+![cooode](https://media0.giphy.com/media/hJ2BmdBT1IF7q/200.gif)
+
+[:tv: PHP POO - Grafikart](https://www.grafikart.fr/formations/programmation-objet-php)
+
+[:book: PHP POO - OC](https://openclassrooms.com/courses/programmez-en-oriente-objet-en-php)
+
+:question: (Guide Gandi - Simple Hosting)[https://wiki.gandi.net/fr/simple]
+
+[:tv: PHPStorm tutos](https://www.youtube.com/playlist?list=PLQ176FUIyIUbfeFz-2EbDzwExRlD0Bc-w)
+
+[:tv: PHP Storm - Deployment & Remote Host](https://www.youtube.com/watch?v=AHK20LWEWXQ)
+
+[Ma veille sur Twitter](https://twitter.com/rxlabz/following)
+
+![break](https://media0.giphy.com/media/3Q2hJ4FLN1UvS/200.gif)
+
 
 ## Annexes
 
