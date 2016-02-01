@@ -226,10 +226,10 @@ d'un type d'objet Task, défini par un id, un titre, une date de création et un
 <?php
 class Task{
 
-	var $id;
-	var $title;
-	var $date_creation;
-	var $completed;
+	public $id;
+	public $title;
+	public $date_creation;
+	public $completed;
 
 	function __construct($id, $title, $date, $completed) {
 		$this->id = $id;
@@ -260,7 +260,7 @@ echo $uneTache;
 ![cooode](https://media0.giphy.com/media/hJ2BmdBT1IF7q/200.gif)
 
 [:tv: PHP POO - Grafikart](https://www.grafikart.fr/formations/programmation-objet-php)
-
+π
 [:book: PHP POO - OC](https://openclassrooms.com/courses/programmez-en-oriente-objet-en-php)
 
 :question: (Guide Gandi - Simple Hosting)[https://wiki.gandi.net/fr/simple]

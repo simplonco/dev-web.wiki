@@ -23,7 +23,7 @@
 
 Côté PHP, le traitement peut se faire une fois les variables récupérer via $_GET
 
-```PHP
+```php
 if( isset($_GET['nom']) && isset($_GET['prenom'])){
 	$connexion = mysqli_connect('localhost', 'root','secret') or die('Erreur de connexion BDD');
 	$requete = "INSERT INTO auteurs(`id`,`nom`,`prenom`,`mail`) ";
@@ -95,11 +95,11 @@ $db = new PDO('mysql:host=localhost; dbname=blog;charset=utf8', 'root', 'secret'
 // preparation de la requete
 $insertion = "INSERT INTO auteurs(`id`,`nom`,`mail`) ";
 $insertion .= "VALUES (NULL, :nom, :mail)";
-$requete->prepare($insertion);
+$requete = $db->prepare($insertion);
 
 // remplissage
-$requete->bindValue(':nom', $nom, PDO::PARAM_STR);
-$requete->bindValue(':mail', $mail, PDO::PARAM_STR);
+$requete->bindParam(':nom', $nom, PDO::PARAM_STR);
+$requete->bindParam(':mail', $mail, PDO::PARAM_STR);
 $result = $requete->execute(); // renvoie TRUE || FALSE
 
 // la requête pourrait être rappelée plusieurs fois avec de nouvelles valeurs
