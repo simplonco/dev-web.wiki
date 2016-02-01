@@ -11,7 +11,10 @@ Objectifs :
 
 [Questionnaire semaine 14/15](http://goo.gl/forms/7SnkJ7MK0R)
 
-#### Wordpress
+#### [Wordpress](http://fr.wordpress.org)
+
+
+
 
 #### PHP POO
 
@@ -28,7 +31,6 @@ Objectifs :
  - méthodes
 
 ```php
-?>
 <?php
 class DBController{
 	// propriétés
