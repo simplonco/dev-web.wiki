@@ -11,19 +11,28 @@ Objectifs :
 
 [Questionnaire semaine 14/15](http://goo.gl/forms/7SnkJ7MK0R)
 
+#### Wordpress
+
 #### PHP POO
 
-[:book: Référence php.net](http://php.net/manual/fr/language.oop5.php)
+[:memo: PHP POO - OC](https://openclassrooms.com/courses/programmez-en-oriente-objet-en-php)
+
 [:tv: PHP POO - Grafikart](https://www.grafikart.fr/formations/programmation-objet-php)
 
+[:book: Référence php.net](http://php.net/manual/fr/language.oop5.php)
+
 - class
+ - propriétés / attributs
+ - constantes
+ - constructeur
+ - méthodes
 
 ```php
 ?>
 <?php
 class DBController{
+	// propriétés
 	// constantes
-	// variables
 	// constructeur
 	// méthodes
 }
@@ -31,3 +40,4 @@ class DBController{
 ```
 
 - héritage
+  - parent
