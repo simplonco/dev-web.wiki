@@ -120,6 +120,9 @@ class Client{
 
 + [:book: Référence php.net](http://php.net/manual/fr/language.oop5.php)
 
+
+#### [Trello Profils](https://trello.com/b/ZBVjY6rs/profilssimplonlyon)
+
 ## Annexes
 
 + [PHP : plus loin avec variables OC](https://openclassrooms.com/courses/allez-plus-loin-avec-les-variables)
