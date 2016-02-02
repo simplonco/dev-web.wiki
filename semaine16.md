@@ -12,34 +12,115 @@ Objectifs :
 [Questionnaire semaine 14/15](http://goo.gl/forms/7SnkJ7MK0R)
 
 #### [Wordpress](http://fr.wordpress.org)
+- installation
+- prise en main du backo
+- thèmes
+- personnalisation
 
+#### Correction App Todo - [PHP simple]()
 
+## J2
 
+#### Logs PHP
 
-#### PHP POO
+```php
+error_log( "test de log : ".mktime() );
+```
 
-[:memo: PHP POO - OC](https://openclassrooms.com/courses/programmez-en-oriente-objet-en-php)
+Fichier de log apache : `/var/log/apache2/error.log`
 
-[:tv: PHP POO - Grafikart](https://www.grafikart.fr/formations/programmation-objet-php)
+```bash
+$ tail /var/log/apache2/error.log
+```
 
-[:book: Référence php.net](http://php.net/manual/fr/language.oop5.php)
+### PHP : Typage
 
-- class
+- [typage]()
+
+Lorsqu'une fonction est appellée avec des arguments,
+elle s'attend à recevoir un certain type de données.
+
+Le javascript est un langage *non typé*, il ne permet pas ce genre de précision ( d'où [Typescript](http://www.typescriptlang.org) ...).
+PHP5 permet un peu de typer, et PHP7 encore un peu plus.
+
+Certaines fonctions PHP attendent des paramètres d'un certain type :
+
+```php
+echo array_sum([4,7]);
+echo array_sum(8); // warning : array attendu
+```
+
+Pour nos fonctions aussi nous allons pouvoir préciser les types des paramètres attendus.
+
+```php
+<?php
+function min( array $valeurs ){
+	//
+}
+?>
+```
+:warning: en PHP5 on ne peut pas typer les paramètres avec des valeurs *scalaires* int, float, boolean, string.
+
+Par contre on va pouvoir utiliser nos propres types d'objets, nos classes
+
+### PHP : Définition
+
+- classes
  - propriétés / attributs
  - constantes
  - constructeur
  - méthodes
+   + [arguments et méthodes](http://php.net/manual/fr/functions.arguments.php)
 
 ```php
 <?php
-class DBController{
-	// propriétés
+class Panier{
 	// constantes
+	const FRAIS_PORT = 7.2;
+
+	private $client;
+
+	// propriétés
+	public $produits;
+
+	public function getTotal(){
+		//
+	}
+
 	// constructeur
+	function __construct(Client $client) {
+		error_log('nouveau panier : ' );
+	}
+
 	// méthodes
+	function ajouteProduit(Produit $produit){
+		$this->produits[] = $produit; // ajoute un element à un tableau == array_push($tableau, $item);
+	}
 }
+
+class Produit{
+// ...
+}
+
+class Client{
+// ...
+}
+
 ?>
 ```
 
+- [instanceof](http://php.net/manual/fr/language.operators.type.php)
+
 - héritage
-  - parent
+- Interfaces
+
++ [:memo: PHP POO - OC](https://openclassrooms.com/courses/programmez-en-oriente-objet-en-php)
+
++ [:tv: PHP POO - Grafikart](https://www.grafikart.fr/formations/programmation-objet-php)
+
++ [:book: Référence php.net](http://php.net/manual/fr/language.oop5.php)
+
+## Annexes
+
++ [PHP : plus loin avec variables OC](https://openclassrooms.com/courses/allez-plus-loin-avec-les-variables)
+
