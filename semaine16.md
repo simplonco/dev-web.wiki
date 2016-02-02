@@ -17,7 +17,7 @@ Objectifs :
 - thèmes
 - personnalisation
 
-#### Correction App Todo - [PHP simple]()
+#### Correction Donatello - [PHP simple](https://github.com/Simplon-lyon/donatello-basic)
 
 ## J2
 
@@ -71,6 +71,11 @@ Par contre on va pouvoir utiliser nos propres types d'objets, nos classes
  - constructeur
  - méthodes
    + [arguments et méthodes](http://php.net/manual/fr/functions.arguments.php)
+- [instanceof](http://php.net/manual/fr/language.operators.type.php)
+- héritage
+- Interfaces
+
++ [Support intro POO PHP PDF](docs/intro_poo_php.pdf)
 
 ```php
 <?php
@@ -89,7 +94,7 @@ class Panier{
 
 	// constructeur
 	function __construct(Client $client) {
-		error_log('nouveau panier : ' );
+		error_log('nouveau panier...' );
 	}
 
 	// méthodes
@@ -108,12 +113,10 @@ class Client{
 
 ?>
 ```
-- [instanceof](http://php.net/manual/fr/language.operators.type.php)
-- héritage
-- Interfaces
-
 + [**Exemple classes Formes**](https://github.com/Simplon-lyon/dev-web/tree/master/php/intro_poo/formes)
 + [**Exemple classes Panier**](https://github.com/Simplon-lyon/dev-web/tree/master/php/intro_poo/panier)
+
++ Documentation du code `/** ... */`
 
 + [:memo: PHP POO - OC](https://openclassrooms.com/courses/programmez-en-oriente-objet-en-php)
 
@@ -127,6 +130,16 @@ class Client{
 _______________________
 
 #### [Trello Profils](https://trello.com/b/ZBVjY6rs/profilssimplonlyon)
+
+
+## J3
+
++ Correction Donatello
+
++ Bonnes pratiques : Opquast
+
++ découpage tâches Projet profils
+
 
 ## Annexes
 
