@@ -108,18 +108,23 @@ class Client{
 
 ?>
 ```
-
 - [instanceof](http://php.net/manual/fr/language.operators.type.php)
-
 - héritage
 - Interfaces
+
++ [**Exemple classes Formes**](https://github.com/Simplon-lyon/dev-web/tree/master/php/intro_poo/formes)
++ [**Exemple classes Panier**](https://github.com/Simplon-lyon/dev-web/tree/master/php/intro_poo/panier)
 
 + [:memo: PHP POO - OC](https://openclassrooms.com/courses/programmez-en-oriente-objet-en-php)
 
 + [:tv: PHP POO - Grafikart](https://www.grafikart.fr/formations/programmation-objet-php)
 
++ [:book: Design patterns tête la première](https://www.google.fr/search?q=design+pattern+t%C3%AAte+la+premi%C3%A8re+-+Recherche+Google&oq=design+pattern+t%C3%AAte+la+premi%C3%A8re+-+Recherche+Google&aqs=chrome..69i57.206j0j7&sourceid=chrome&es_sm=91&ie=UTF-8#q=design+pattern+t%C3%AAte+la+premi%C3%A8re)
++ :fire: [:book: Design patterns tête la première](https://www.google.fr/search?q=design+pattern+t%C3%AAte+la+premi%C3%A8re+-+Recherche+Google&oq=design+pattern+t%C3%AAte+la+premi%C3%A8re+-+Recherche+Google&aqs=chrome..69i57.206j0j7&sourceid=chrome&es_sm=91&ie=UTF-8#q=design+pattern+t%C3%AAte+la+premi%C3%A8re)
+
 + [:book: Référence php.net](http://php.net/manual/fr/language.oop5.php)
 
+_______________________
 
 #### [Trello Profils](https://trello.com/b/ZBVjY6rs/profilssimplonlyon)
 
