@@ -30,7 +30,7 @@ error_log( "test de log : ".mktime() );
 Fichier de log apache : `/var/log/apache2/error.log`
 
 ```bash
-$ tail /var/log/apache2/error.log
+$ tail -F /var/log/apache2/error.log
 ```
 
 ### PHP : Typage
