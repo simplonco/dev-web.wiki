@@ -22,7 +22,7 @@ Support Simplon-Lyon Promo 1
 
 [Semaine 11](semaine11) : Ateliers d'explorations
 
-[Semaine 12](semaine12) : Back-end :  Introduction PHP/MYSQL
+[Semaine 12](semaine12) : Back-end :  Introduction PHP/MYSQL | Trello like / portfolio
 
 [Semaine 13](semaine13) : PHP/MYSQL/Ajax
 
@@ -30,5 +30,27 @@ Support Simplon-Lyon Promo 1
 
 [semaine 15](semaine15) : MYSQL / PHP POO
 
-[semaine 16](semaine16) : PHP POO / Wordpress / Accessibilité
+[semaine 16](semaine16) : PHP POO / Wordpress / Accessibilité | Site profil
 
+semaine 17
+
+semaine 18, semaine 19, semaine 20, semaine 21, semaine 22, semaine 23, semaine 24, semaine 25
+
+HTML :
+ - accessibilité
+ - bonne pratique
+ - CSS : Sass-compass
+
+JS :
+ - ES6 / Babel
+ - React
+ - Typescript
+ - Angular2
+
+PHP :
+ - test unitaires
+ - micro framework : Silex / Lumen
+ - Composer
+ - Symfony2
+
++ ? licence OS /

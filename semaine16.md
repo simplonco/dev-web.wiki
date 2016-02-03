@@ -35,7 +35,7 @@ $ tail -F /var/log/apache2/error.log
 
 ### PHP : Typage
 
-- [typage]()
+- [typage](http://php.net/manual/fr/language.oop5.typehinting.php) / [Les types PHP](http://php.net/manual/fr/language.types.php)
 
 Lorsqu'une fonction est appellée avec des arguments,
 elle s'attend à recevoir un certain type de données.
@@ -131,14 +131,23 @@ _______________________
 
 #### [Trello Profils](https://trello.com/b/ZBVjY6rs/profilssimplonlyon)
 
+- [inscription groupe trello](https://trello.com/invite/b/ZBVjY6rs/6c9ef89f1e22243b5b58ad58a9abf21b/profilssimplonlyon)
 
 ## J3
 
++ **Exercice : decryptage en version **
+
 + Correction Donatello
+
++ **Techlunch PHPStorm** Projet, fichiers, live templates, git, db, live reload, terminal
 
 + Bonnes pratiques : Opquast
 
 + découpage tâches Projet profils
+  + livrables
+  + définitions des références inter-équipes
+  + référent par équipe
+
 
 
 ## Annexes
