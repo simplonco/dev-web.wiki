@@ -133,22 +133,23 @@ _______________________
 
 - [inscription groupe trello](https://trello.com/invite/b/ZBVjY6rs/6c9ef89f1e22243b5b58ad58a9abf21b/profilssimplonlyon)
 
+_______________________
+
 ## J3
 
-+ **Exercice : decryptage en version **
++  Projet profils : découpage sous-équipes / objectifs
+	- finalisation maquettage
+	- définition des données DB & JS
 
-+ Correction Donatello
+_______________________
 
-+ **Techlunch PHPStorm** Projet, fichiers, live templates, git, db, live reload, terminal
+## J4
 
-+ Bonnes pratiques : Opquast
+![scrum](https://media0.giphy.com/media/PiL8nejwL3T6o/200.gif)
 
-+ découpage tâches Projet profils
-  + livrables
-  + définitions des références inter-équipes
-  + référent par équipe
++ Sprint : Profils
 
-
+## J5
 
 ## Annexes
 
