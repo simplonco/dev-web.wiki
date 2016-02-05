@@ -151,6 +151,8 @@ _______________________
 
 ## J5
 
+![gong](http://giphy.com/gifs/saved-by-the-bell-reunion-mark-paul-gosselaar-UatRnEUNX8iCQ)
+
 ## Annexes
 
 + [PHP : plus loin avec variables OC](https://openclassrooms.com/courses/allez-plus-loin-avec-les-variables)
