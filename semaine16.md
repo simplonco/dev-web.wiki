@@ -151,7 +151,7 @@ _______________________
 
 ## J5
 
-![gong](http://giphy.com/gifs/saved-by-the-bell-reunion-mark-paul-gosselaar-UatRnEUNX8iCQ)
+![gong](https://media.giphy.com/media/UatRnEUNX8iCQ/giphy.gif)
 
 ## Annexes
 
