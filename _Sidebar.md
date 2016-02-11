@@ -15,8 +15,9 @@
 [Semaine 13](semaine13)
 [Semaine 14](semaine14)
 [Semaine 15](semaine15)
-
 [Semaine 16](semaine16)
+
+[Semaine 17](semaine17)
 
 [Explorations SVG, Canvas, Animations, Flex](explorations)
 
