@@ -77,7 +77,7 @@ composer install
 
 + [packagist](https://packagist.org)
 
-**Silex**
+**[Silex](http://silex.sensiolabs.org)**
 
 - installation
 - routes
