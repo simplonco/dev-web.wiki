@@ -19,6 +19,10 @@ Sprint Profils
 
 # J5
 
+[PHP - Espaces de nom](https://openclassrooms.com/courses/les-espaces-de-noms-en-php)
+
+**Visite de Fabien Bizot, Responsable R&D Speedernet**
+
 
 ## Annexes
 

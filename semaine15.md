@@ -13,6 +13,8 @@
 ### Conception de Bases de données relationnelles
 
 #### [Principes de base de la normalisation des bases de données](https://support.microsoft.com/fr-fr/kb/283878)
+[Intro normalisation 2](http://www.phpro.org/tutorials/Introduction-To-Database-Normalization.html#5)
+
 - 1ère forme normale
   + éliminer les répétitions
   + créer une table pour chaque entité distincte

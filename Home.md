@@ -32,9 +32,11 @@ Support Simplon-Lyon Promo 1
 
 [semaine 16](semaine16) : PHP POO / Wordpress / Accessibilité | Site profil
 
-semaine 17
+[semaine 17](semaine17) : Page Profils
 
-semaine 18, semaine 19, semaine 20, semaine 21, semaine 22, semaine 23, semaine 24, semaine 25
+[semaine 18](semaine18) : Micro framework PHP : Silex, Opquast
+
+semaine 19, semaine 20, semaine 21, semaine 22, semaine 23, semaine 24, semaine 25
 
 HTML :
  - accessibilité
