@@ -44,7 +44,7 @@ Composer est un gestionnaire de packages/librairies pour PHP.
 
 ```bash
 php -r "readfile('https://getcomposer.org/installer');" > composer-setup.php
-sudo php composer-setup.php --install-dir=/usr/bin/
+sudo php composer-setup.php --install-dir=/usr/local/bin/composer
 ```
 
 #### [Utilisation](https://getcomposer.org/doc/01-basic-usage.md)
