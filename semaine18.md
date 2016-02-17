@@ -90,7 +90,7 @@ composer install
 
 Pour autoriser la ré-écriture depuis le .htaccess
 ```bash
-sudo a2enmode rewrite
+sudo a2enmod rewrite
 ```
 
 ```bash
