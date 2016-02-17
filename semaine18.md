@@ -22,7 +22,7 @@
     + [var, let et const](http://putaindecode.io/fr/articles/js/es2015/const-let-var/)
     + [les fonctions fléchées](http://putaindecode.io/fr/articles/js/es2015/arrow-functions/)
     + [string templates](http://putaindecode.io/fr/articles/js/es2015/template-strings/)
-
+π
   + [React](https://facebook.github.io/react/)
 
 # J2
@@ -82,11 +82,16 @@ composer install
 **Création d'un vhost**
 + création d'un dossier pour nouveau projet » ln -s ~/sites/ /var/www/dev.silix.com
   + /etc/hosts
-  + /etc/apache2/sites-availables » silix.conf
+  + /etc/apache2/sites-available » silix.conf
   + sudo a2ensite silix.conf
   + sudo service apache2 reload
   + sudo service apache2 restart
 + .htaccess
+
+Pour autoriser la ré-écriture depuis le .htaccess
+```bash
+sudo a2enmode rewrite
+```
 
 ```bash
 sudo a2enmode rewrite
