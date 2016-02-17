@@ -77,9 +77,33 @@ composer install
 
 + [packagist](https://packagist.org)
 
+## J3
+
+**Création d'un vhost**
++ création d'un dossier pour nouveau projet » ln -s ~/sites/ /var/www/dev.silix.com
+  + /etc/hosts
+  + /etc/apache2/sites-availables » silix.conf
+  + sudo a2ensite silix.conf
+  + sudo service apache2 reload
+  + sudo service apache2 restart
++ .htaccess
+
+```bash
+sudo a2enmode rewrite
+```
+» var/apache2/sites-availables » AllowOverride All
+
++ web/index.php
+
 **[Silex](http://silex.sensiolabs.org)**
 
 - installation
+
+```bash
+composer require silex/silex
+```
+
+
 - routes
   + get('/',...)
 - views / twig templates
@@ -89,3 +113,12 @@ composer install
   + post('/',...)
 
 - [Sessions](http://silex.sensiolabs.org/doc/providers/session.html)
+
+# Annexes
+**Apache**
++ [:tv: Installer serveur LAMP](https://www.grafikart.fr/formations/serveur-linux)
++ [Intro Apache](https://doc.ubuntu-fr.org/projets/ecole/apache)
++ [Apache 2 Ubuntu](https://doc.ubuntu-fr.org/apache2)
++ [VirtualHost avec apache2 / ubuntu](https://doc.ubuntu-fr.org/tutoriel/virtualhosts_avec_apache2)
+
++ **[Doctrine](http://docs.doctrine-project.org/en/latest/)**
