@@ -93,9 +93,6 @@ Pour autoriser la ré-écriture depuis le .htaccess
 sudo a2enmod rewrite
 ```
 
-```bash
-sudo a2enmode rewrite
-```
 » var/apache2/sites-availables » AllowOverride All
 
 + web/index.php
