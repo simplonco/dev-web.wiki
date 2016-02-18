@@ -79,11 +79,33 @@ composer install
 
 ## J3
 
-**Création d'un vhost**
-+ création d'un dossier pour nouveau projet » ln -s ~/sites/ /var/www/dev.silix.com
-  + /etc/hosts
+#### Création d'un virtual host
+
++ création d'un dossier pour nouveau projet et ajout d'un lien symbolique `ln -s` dans /var/www/
+```bash
+cd ~/sites
+mkdir mon-projet
+ln -s ~/sites/mon-projet /var/www/mon-projet
+```
+
++ Définition d'une redirection locale du domaine mon-projet.com dans /etc/hosts
+```bash
+sudo vim /etc/hosts
+```
+  + Ajouter 1 ligne : `127.0.0.1 mon-projet.com`
+
++ créer un fichier de configuration pour le vhost
+```bash
+cd /etc/apache2/sites-available
+sudo touch monprojet.conf
+sudo vim monprojet.conf
+```
++ ajouter le fichier de conf vhost à apache
+```bash
+sudo a2ensite silix.conf
+```
+
   + /etc/apache2/sites-available » silix.conf
-  + sudo a2ensite silix.conf
   + sudo service apache2 reload
   + sudo service apache2 restart
 + .htaccess
@@ -122,5 +144,15 @@ composer require silex/silex
 + [Intro Apache](https://doc.ubuntu-fr.org/projets/ecole/apache)
 + [Apache 2 Ubuntu](https://doc.ubuntu-fr.org/apache2)
 + [VirtualHost avec apache2 / ubuntu](https://doc.ubuntu-fr.org/tutoriel/virtualhosts_avec_apache2)
++ [Gestion de permissions](http://cyberzoide.developpez.com/unix/droits.php3)
+
++ [Boilerplate Silex/Bootstrap](https://github.com/aptoma/silex-bootstrap)
 
 + **[Doctrine](http://docs.doctrine-project.org/en/latest/)**
+
++ [Blog Simplon Boulogne](http://boulogne.simplon.co/blog/)
++ [Stratégie web et communication digitale / Simplon boulogne](http://boulogne.simplon.co/wp-content/uploads/2016/01/Stratégie-web-et-communication-digitale.pdf)
+
++ [Conférences Blendmix Lyon 2015](https://www.youtube.com/channel/UCVA4ZOoyUyLB_LS6flBjhRg/videos)
+  + [Deepdive es6/es2015 :fr:](https://www.youtube.com/watch?v=uL9uAAzkFmI)
+  + [demo es6](https://www.youtube.com/watch?v=YQreLTgIJ7o)

@@ -1,5 +1,7 @@
 # Introduction au Javascript
 
+[Javascript pour débutants](https://www.youtube.com/watch?v=cQZOfeKrWDs)
+
 [ Repl.it : Bac à sable JS](http://repl.it)
 
 + nombres
@@ -277,6 +279,10 @@ function addition(a,b){
 
 [Exemple](http://jsbin.com/cefofojova/edit?js)
 
+**[Les fonctions :fr:](http://fr.eloquentjavascript.net/chapter3.html)**
+
+**[Les objets et petits chats :us:](http://jsforcats.com/#objects)**
+
 ## Object
 
 Les Object permettent de créer des *entités* possédant des propriétés nommées.
@@ -391,9 +397,523 @@ var user = {
 ```
 
 
+#### JS : Les objets
+
+Les *Object* permettent de créer et de décrire des *entités* auxquelles on peut définir soi même des propriétés.
+Chaque propriété peut contenir n'importe quelle sorte de données ( chaines de caractères, nombres, tableaux,... object ...).
+
+```javascript
+var uneForme = {};
+uneForme.type = 'rect';
+uneForme.couleur = 'yellow';
+uneForme.largeur = 200;
+uneForme.hauteur = 50;
+```
 
 
+```javascript
+var utilisateur = { nom:"Dupont", prenom:"Luc" };
+console.log( utilisateur.nom );
+console.log( utilisateur.prenom );
 
+utilisateur.nom = "Martin";
+console.log( utilisateur.nom );
+```
+
+Pour accéder à une propriété d'objet
+
+```javascript
+utilisateur.nom
+// ou
+utilisateur["nom"]
+```
+
+Pour parcourir toutes les propriétés d'un Object on peut utiliser une variante de la boucle **for** :
+```javascript
+
+for( var propriete in utilisateur){
+	console.log( propriete + ' : ' + utilisateur[proprieté]);
+}
+
+```
+
+Les objets permettent de décrire, de *modéliser des données* + ou - complexes.
+Exemples :
+- [des informations de divs](http://jsbin.com/rezoqu/10/edit?html,js,output) » créez en HTML les divs décrites en JS
+
+- des formes
+```javascript
+var rectangle = {
+	couleur:'red',
+	largeur:100,
+	hauteur:60
+}
+
+var rond = {
+	couleur:'red',
+	rayon:100
+}
+```
+- une classe
+```javascript
+var classe5emeB = {
+	niveau:5,
+	id:'B',
+	referent:{ nom:'Dupont', prenom:'Luc', matiere:'Fraçais' },
+	eleves: [
+		{
+			nom:'Wong',
+			prenom:'Li',
+			notes : [
+				{ matiere:'Francais', notes:11 },
+				{ matiere:'EPS', notes:14 },
+				{
+					matiere:'SVT',
+					notes:{
+						trimestre1:12,
+						trimestre2:15,
+						trimestre3:14
+					}
+				}
+			]
+		},
+		{ nom:'Dupont', prenom:'Luc', matiere:'Fraçais' },
+		// ...
+	]
+}
+
+// accès aux notes du 1er eleve
+console.log('notes', classe5emeB.eleves[0].notes) ; // affiche les notes
+
+```
+- ...
+
+
+#### [JQuery](https://jquery.com)
+Librairie javascript qui peut faire gagner du temps pour pas mal de choses :
+- accès aux élements de la dom
+- petites transitions
+- composants
+
+
+```html
+<!doctype html>
+<head>
+	<meta charset="UTF-8">
+	<script src="//code.jquery.com/jquery-1.11.3.min.js"></script>
+</head>
+<body>
+
+<img id="image" src="http://i.ebayimg.com/00/$T2eC16hHJHgE9n0yHGLBBRY0mkvCKw~~_35.JPG" alt="image">
+
+<button onclick="$('#image').fadeOut()">Disparition</button>
+<button onclick="$('#image').fadeIn()">Apparition</button>
+
+</body>
+</html>
+```
+
+
+[:memo:Intro à JQuery - OC :fr:](https://openclassrooms.com/courses/simplifiez-vos-developpements-javascript-avec-jquery)
+
+:warning: on n'a pas toujours besoin de JQuery, et il est important d'au moins comprendre comment on pourrait faire les mêmes choses en JS [http://youmightnotneedjquery.com](http://youmightnotneedjquery.com)
+
+![touchthis](https://media.giphy.com/media/GPuVXyAmkMco0/giphy.gif)
+
+Vous reprendrez bien un peu de JQuery avant le week-end ? :yum:
+
+[Exemple jQuery : apparition fadeIn() / disparition fondu ](http://jsbin.com/pohorug/edit?html,output)
++ cf. [fadeIn()](http://api.jquery.com/fadein/)
++ cf. [fadeOut()](http://api.jquery.com/fadeout/)
+
+[Correction jQuery : animation, manipulation DOM](http://jsbin.com/fequko/edit?html,output)
++ cf. [append()](http://api.jquery.com/append/) remplace document.getElementById().appendChild( .. );
+
+[:memo:Intro à JQuery - OC :fr:](https://openclassrooms.com/courses/simplifiez-vos-developpements-javascript-avec-jquery)
+
+[:memo:Sites dynamiques avec JQuery - OC :fr:](https://openclassrooms.com/courses/un-site-web-dynamique-avec-jquery?status=published)
+
+[Learn JQuery](https://learn.jquery.com/) » tutos, articles, FAQ :us:
+
+
+#### JS : Les évenements
+
+Un événement est un signal indiquant que quelque chose s'est passé dans la page HTML, par exemple que l'utilisateur a interagi avec un élément.
+
+Exemples :
++ lorsqu'on click sur un bouton : le bouton émet un event 'click'
++ lorsqu'on survole une image : l'image émet un event 'mouseover'
+
+On peut définir des écouteurs d'évenements pour *capter* ces évenements, et déclencher une/des action(s) en conséquence.
+La déclaration d'écouteurs d'évenements peut se faire en html :
+```html
+<button id="monBouton" onclick="faitUnTruc()">Un bouton</button>
+```
+ ou en JS ( pur )
+ ```javascript
+document.getElementById('monBouton').addEventListener('click', function(ev){
+ 	console.log('le bouton a été cliqué');
+});
+ ```
+
+ ou via JQuery
+  ```javascript
+ $('#monBouton').on('click', function(event){
+  	console.log('le bouton a été cliqué');
+ });
+  ```
+
+L'ajout d'écouteurs d'évenements en JS est surtout utile lorsqu'on créé des éléments HTML *dynamiquement*.
+
+En JS, on peut également supprimer un écouteur.
+:warning: Si on veut pouvoir enlever un écouteur, il faut utiliser une fonction nommée
+
++ en JS ( pur )
+ ```javascript
+ function reagitAuClick(ev){
+  	console.log('le bouton a été cliqué');
+ }
+
+document.getElementById('monBouton').addEventListener('click', reagitAuClick);
+
+// ...
+document.getElementById('monBouton').removeEventListener('click', reagitAuClick);
+```
+
++ via JQuery
+```javascript
+ $('#monBouton').off('click', reagitAuClick);
+```
+
+**L'Objet Event**
+
+Lorsque on utilise un écouteur d'évenement, on peut récupérer l'objet *Event*, et utiliser les informations qu'il contient :
+ + `event.target` : référence d el'objet qui a émis l'évenement
++ position de la souris :
++ touche ctrl ou shift enfoncée
+
+```javascript
+document.getElementById('monBouton').addEventListener('click', function(event){
+ 	console.log('target', event.target);
+ 	console.log('ctrl', event.ctrlKey);
+ 	console.log('pageX', event.pageX);
+ 	console.log('pageY', event.pageY);
+});
+```
+
+**Bubbling**
+
+Le DOM peut être vu comme un arbre, et certains évenements ( MouseEvent par exemple ) ont la possiblité de *remonter* l'arbre, ce qui permet d'écouter
+l'évenement sur le conteneur direct ou un de ses parents, plutôt que sur tous les élements enfants.
+
+[Exemple de bubbling](http://jsbin.com/vihice/edit?html,console,output) : dans cet exemple,
+l'écouteur est ajouté au conteneur des boutons, et pas sur les boutons eux même.
+
+[:memo: Bubbling & capturing :us:](http://javascript.info/tutorial/bubbling-and-capturing)
+
+[:memo: Evenement JS - OC :fr:](https://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javascript/les-evenements-24)
+
+**Evénements personnalisés**
+
++ [Créer et émettre des évenements](https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Creating_and_triggering_events)
++ [Cross-browser custom events](tjrus.com/blog/custom-javascript-events)
+
+[**LocalStorage**](http://www.alsacreations.com/article/lire/1402-web-storage-localstorage-sessionstorage.html)
+Permet de sauvegarder "sur le disque" des données saisies / éditées dans une page web » exemple sauvegarder les pomodoros,
+ou le meilleur temps au memo,...
+
+
+#### Challenges JS
+
+**Pomodoro app**
+une appli pour gérer des sessions [Pomodoro :us:](http://pomodorotechnique.com) [Wikipedia :fr:](https://fr.wikipedia.org/wiki/Technique_Pomodoro)
++ décider de la tâche à effectuer ;
++ démarrer le minuteur (25 minutes) ;
++ travailler sur la tâche jusqu'à ce que le minuteur sonne et la noter comme faite ;
++ prendre une courte pause (5 minutes) ;
++ tous les quatre pomodori prendre une pause un peu plus longue (15-20 minutes).
+
+![pmodoro-exo](https://www.evernote.com/l/AAE4epHHb4VO66QJuh-ekhNCdqUr-peEJoMB/image.png)
+
+ou
+
+**Morpion**
+
+**Pendu**
+
+**Puissance4**
+
+
+### JS Orienté Objet (Classe inversée)
+
++ [:tv: Prog. orienté Objet en JS - Grafikart :fr:](http://www.grafikart.fr/tutoriels/javascript/poo-javascript-object-466) (:watch: 25mn)
++ [:memo: Les Objets en JS - OpenClassroom:fr:](https://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javascript/les-objets-5)
++ [:book: Prog. orientée Objet - EloquentJS :fr:](http://fr.eloquentjavascript.net/chapter8.html)
++ [:memo: POO , Prototype et JS :fr:](http://sebastien-dupire.info/faire-de-la-poo-avec-javascript.html)
++ [:memo: MDN - JS Orienté Objet :fr:](https://developer.mozilla.org/fr/docs/Web/JavaScript/Introduction_à_JavaScript_orienté_objet)
+
+##### POO exemples
+
+**Exemple 1** :
+Créez une classe Chrono avec :
++ une méthode start()
++ une méthode pause()
++ une méthode stop()
++ une propriété currentTime
+
+**Exemple 2** :
+
+Créez une classe Produit :
+- nom
+- prix
+
+Créez une classe Panier avec :
+- une méthode ajoute( produit )
+- une méthode retire( produit )
+- une proprieté totalHT
+- une proprieté totalTTC
+
+**Utilisation** : ajouter ce qu'il faut à ce [code de base](http://jsbin.com/botala/2/edit?js,console) pour qu'il fonctionne.
+
+```javascript
+var baguette = new Produit( 'Baguette', 0.85); // prix HT
+var croissant = new Produit( 'Croissant', 0.80);
+
+var panier = new Panier();
+panier.ajoute(baguette);
+panier.ajoute(croissant);
+
+console.log(panier.totalHT);
+console.log(panier.totalTTC);
+```
+
+
+#### Programmation Orientée Objet
+
+Nous avons vu comment les Objects permettent de définir des "structures" de données,
+constituées d'un ensemble de *propriétés*, des variables appartenant à l'objet lui même'.
+
+```javascript
+var article = {
+	id:1249,
+	titre:"Insolite : il décrit un article de blog en javascript",
+	categorie:"Web",
+	tags:["Javascript","Orienté Objet"],
+	contenu:"Quentin Galamond s'est aperçu un jour que le contenu d'une page HTML, ses tags, pouvait être représenté sous forme d'objet javascript...",
+	dataPublication:"2015-12-05",
+	dataModification:"2015-12-09",
+	auteur:{
+		id:4,
+		nom:"Diaz",
+		prenom:"Joe",
+		mail:"jdiaz@me.com"
+	},
+	commentaires:[]
+};
+```
+Nous avons vu que ces propriétés pouvaient contenir toutes sortes de valeurs : chaines des caractères, des nombres, des tableaux, des objets,...
+et **même des fonctions**.
+
+En Javascript, les fonctions sont des objets comme les autres.
+
+```javascript
+
+var chrono = {
+	currentTime: 0,
+	start:function(){
+		console.log('start...');
+	},
+	pause:function(){
+		console.log('pause...');
+	},
+	stop:function(){
+		console.log('stop...');
+	}
+}
+chrono.start();
+```
+
+```javascript
+
+var Timer = function(){
+  this.currentTime = 0;
+	this.start = function(){
+		console.log('T.start...');
+	};
+};
+
+var t = new Timer();
+t.start();
+
+var t2 = new Timer();
+t2.currentTime++;
+console.log('t', t.currentTime, 't2', t2.currentTime);
+
+// Timer.prototype permet de rajouter
+Timer.prototype.pause = function(){
+  console.log('pause');
+};
+
+t.pause();
+t2.pause();
+```
+
+Pour le JS orienté objet mieux vaut se diriger vers l'EcmaScript 2015 (aka ES2015 aka ES6), voire [Typescript](http://www.typescriptlang.org)
+
+## [Ecmascript 2015](http://es6-features.org)
+
+ES2015 rajoute un certain nombre de fonctionnalités et de sucres syntaxiques
+
+[BabelJS](http://www.babeljs.io) » *transpiler* / traducteur ES2015 vers "vieux javascript'"
+
+[Principales nouveautés de ES2015 :fr:](http://ronanlevesque.fr/articles/les-principales-nouveautes-de-es6/)
+
+[Introduction au JS de demain :fr:](https://www.wanadev.fr/introduction-a-ecmascript-6-le-javascript-de-demain/)
+
+## Typescript
+
+TypeScript est une extension de JS et de ES6. La particularité de TS est d'offrir un système de typage.
+
+En Typescript, les variables ont des types définis "une fois pour toutes".
+Quand on déclare une variable on indique ce qu'elle contiendra ( string, number, Array, ...) est toute incohérence
+sera en mesure d'être détectée.
+
+Cela permet notamment une meilleure détection erreurs pendant le développement, mais aussi des
+IDE plus "pratiques" ( auto-complétion, refactoring automating ... ).
+
+- :fire: [:memo: Typescript Quick Start](http://www.typescriptlang.org/Tutorial)
+
+- [:memo: Visual Studio Code](https://code.visualstudio.com) : meilleur éditeur (gratuit) pour Typescript
+
+- [:memo: Introduction à typeScript :fr:](http://yahiko.developpez.com/tutoriels/introduction-typescript/)
+
+
+#### Installation live-server
+
+installation node
+```bash
+sudo apt-get install npm
+sudo npm install node
+sudo apt-get install nodejs-legacy
+sudo npm install live-server -g
+```
+
+#### AJAX
+
+```javascript
+function traiteResultat(){
+	console.log("resultat", this.responseText);
+	var data = JSON.parse(this.responseText);
+	console.log('Nom 0', data.participants[0].nom);
+}
+
+var requete = new XMLHttpRequest();
+requete.onload = traiteResultat;
+
+requete.open("get", "users.txt", true);
+requete.send();
+```
+
+```javascript
+{
+	"participants":[
+		{
+			"id":1,
+			"nom":"Durant",
+			"prenom":"Lea"
+		},
+		{
+			"id":2,
+			"nom":"Dupond",
+			"prenom":"Joe"
+		},
+		{
+			"id":3,
+			"nom":"Martin",
+			"prenom":"Jean"
+		}
+	]
+}
+```
+
+:warning: Une étrangeté est à noter dans ce 1er exemple très basique : la référence à `this.responseText``
+ dans la fonction `traiteResultat()`.
+
+En fait, écrit de cette manière, traiteResultat s'éxecute dans le contexte ( aussi appelé **scope** )ππ de l'objet `requete` et non pas
+ dans le contexte  "global" du script.
+
+  En effet, si on essaye de logger `this` dans la fonction, on s'aperçoit que `this` renvoie en fait
+  à l'objet XMLHttpRequest. :sad:
+
+
+```javascript
+function traiteResultat(){
+	console.log("scope", this);
+	// ...
+}
+```
+
+C'est une des particularités du javascript 5 : le *scope* d'une fonction n'est pas forcèment celui dans lequel on
+déclare la fonction.
+
+
+Ici le scope dans lequel s'éxecute la fonction après réception des données, et celui de l'objet `requete`.
+
+Oui et alors ? me direz vous...
+Et bien le problème, est que, dans l'état, on ne pourra pas appeler les méthodes déclarées dans le contexte globale depuis la fonction `traiteResultat()`...
+
+La solution ?
+
+1. Il existe une "obscure" fonction **bind()** en javascript, qui permet de choisir le contexte dans lequel s'éxecutera une fonction.
+
+2. on récuperera la valeur de responseText à partir de l'event, ou plutôt le target de l'event.
+
+
+```javascript
+/* la déclaration du paramètre event est facultative, mais son utilisation nous permet de récupérer
+la référence de l'objet XMLHttpRequest, dans la mesure où c'est lui qui émet l'event,
+et que par conséquent, c'est lui le target.
+*/
+
+function traiteResultat(event){
+	console.log("resultat", event.target.responseText);
+	var data = JSON.parse(event.target.responseText);
+	console.log('Nom 0', data.participants[0].nom);
+}
+
+var requete = new XMLHttpRequest();
+
+/* l'ajout de bind(this) permet de définir que l'on veut que
+la fonction traiteResultat soit
+ executée dans le contexte courant*/
+requete.onload = traiteResultat.bind(this);
+
+requete.open("get", "users.txt", true);
+requete.send();
+```
+
+**Ancienne méthode IE9& -**
+
+[ cf Ajax - OpenClassRoom ](https://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javascript/xmlhttprequest-1)
+
+```javascript
+function onLoadingState(event){
+	console.log('data');
+	if (requete.readyState === requete.DONE && requete.status === 200) {
+		console.log('resultat', requete.responseText);
+		var data = JSON.parse(requete.responseText);
+		console.log('Nom 0', data.participants[0].nom);
+	}
+}
+
+var requete = new XMLHttpRequest();
+requete.addEventListener('readystatechange', onLoadingState );
+
+requete.open("get", "users.txt", true);
+requete.send();
+```
+
+#### Exercice Diaporama POO
 
 # :tv: Conférences
 

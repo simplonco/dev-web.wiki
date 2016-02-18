@@ -1,5 +1,7 @@
 # Git
 
+[:tv: Introduction à Git & Github](https://www.youtube.com/watch?v=V6Zo68uQPqE)
+
 Git est un gestionnaire de version principalement utilisé en ligne de commande (CLI - Command Line Interface).
 + [:book: Git :fr:](https://git-scm.com/book/fr/v1)
 

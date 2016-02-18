@@ -30,13 +30,17 @@ Support Simplon-Lyon Promo 1
 
 [semaine 15](semaine15) : MYSQL / PHP POO
 
-[semaine 16](semaine16) : PHP POO / Wordpress / Accessibilité | Site profil
+[semaine 16](semaine16) : PHP POO / Wordpress | Site profil
 
 [semaine 17](semaine17) : Page Profils
 
-[semaine 18](semaine18) : Micro framework PHP : Silex, Opquast
+[semaine 18](semaine18) : Micro framework PHP : Silex
 
-semaine 19, semaine 20, semaine 21, semaine 22, semaine 23, semaine 24, semaine 25
+[semaine 19](semaine19) : JS moderne : ES6, Babel, React / Opquast - Accessibilité
+
+semaine 20 : JS moderne : Typescript, Angular / Opquast - Accessibilité
+
+semaine 20, semaine 21, semaine 22, semaine 23, semaine 24, semaine 25
 
 HTML :
  - accessibilité
@@ -51,8 +55,6 @@ JS :
 
 PHP :
  - test unitaires
- - micro framework : Silex / Lumen
- - Composer
  - Symfony2
 
 + ? licence OS / ?
