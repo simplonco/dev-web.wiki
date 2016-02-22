@@ -8,8 +8,6 @@
 
 ## J1
 
-Questionnaire semaine 16/17/18
-
 [Rappel JS](https://developer.mozilla.org/fr/docs/Web/JavaScript/Une_réintroduction_à_JavaScript)
 
 ### JS moderne
@@ -37,8 +35,6 @@ ES6
   + [modules](http://www.2ality.com/2014/09/es6-modules-final.html)
   + [tableaux](http://www.2ality.com/2014/05/es6-array-methods.html)
 
-## Défis
-+ Application web : éditeur / lecteur de slides
 
 ## Annexes
 
