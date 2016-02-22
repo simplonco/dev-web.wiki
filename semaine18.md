@@ -77,6 +77,21 @@ composer install
 
 + [packagist](https://packagist.org)
 
++ composer autoload
+
+exemple : autoload des classes trouvées ds `src/`
+```json
+{
+"require":{},
+"autoload": { "psr-4": { "App\\": "src/"} }
+}
+```
+» nécessite de regénérer les classes d'autoload
+
+```bash
+composer dump-autoload
+```
+
 ## J3
 
 #### Création d'un virtual host
@@ -102,13 +117,43 @@ sudo vim monprojet.conf
 ```
 + ajouter le fichier de conf vhost à apache
 ```bash
-sudo a2ensite silix.conf
+sudo a2ensite monprojet.conf
 ```
 
-  + /etc/apache2/sites-available » silix.conf
-  + sudo service apache2 reload
-  + sudo service apache2 restart
+
+```
+# monprojet.conf
+<Virtualhost :*>
+ServerAdmin serveradmin@bbgi.com
+    DocumentRoot /home/drupal_1
+    ServerName mysite.com
+    ServerAlias www.mysite.com
+	<Directory /var/www/monprojet>
+
+		Options Indexes FollowSymLinks
+		AllowOverride All
+		Require all granted
+	</Directory>
+</Virtualhost>
+```
+
++ Redémarrer apache
+```bash
+sudo service apache2 reload
+sudo service apache2 restart
+```
+
 + .htaccess
+```
+<IfModule mod_rewrite.c>
+    Options -MultiViews
+
+    RewriteEngine On
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.php [QSA,L]
+</IfModule>
+```
+
 
 Pour autoriser la ré-écriture depuis le .htaccess
 ```bash
@@ -128,8 +173,13 @@ composer require silex/silex
 ```
 
 
-- routes
-  + get('/',...)
+#### Routes & actions
+
+  $app->get('/',function(){
+  	// retourne la réponse
+  });
+
+
 - views / twig templates
   + [Twig](http://twig.sensiolabs.org/)
   + views
@@ -141,12 +191,19 @@ composer require silex/silex
 # Annexes
 **Apache**
 + [:tv: Installer serveur LAMP](https://www.grafikart.fr/formations/serveur-linux)
++ [https://serversforhackers.com/series](https://serversforhackers.com/series)
 + [Intro Apache](https://doc.ubuntu-fr.org/projets/ecole/apache)
 + [Apache 2 Ubuntu](https://doc.ubuntu-fr.org/apache2)
 + [VirtualHost avec apache2 / ubuntu](https://doc.ubuntu-fr.org/tutoriel/virtualhosts_avec_apache2)
 + [Gestion de permissions](http://cyberzoide.developpez.com/unix/droits.php3)
 
++ [Ubuntu CentOS Debian](http://inthebox.webmin.com/choosing-a-linux-distribution-for-web-server)
+
 + [Boilerplate Silex/Bootstrap](https://github.com/aptoma/silex-bootstrap)
+
+
++ [Composer presentation](http://fr.slideshare.net/jasongr/composer-23263197)
++ [.htaccess](http://wiki.apache.org/httpd/Htaccess)
 
 + **[Doctrine](http://docs.doctrine-project.org/en/latest/)**
 
