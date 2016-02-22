@@ -21,6 +21,17 @@
 
 + [ES6 Essentials](http://www.2ality.com/2015/08/getting-started-es6.html)
 
+```javascript
+sudo npm install babel-cli --save-dev
+sudo npm install babel-preset-es2015 --save-dev
+touch .babelrc
+echo '{ "presets": ["es2015"] }' > .babelrc
+
+# compilation d'un fichier
+./node_modules/.bin/babel panier.es6 --out-file panier.js
+
+```
+
 ES6
 - classes
 - fonctions fléchées
