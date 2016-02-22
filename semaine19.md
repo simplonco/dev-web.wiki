@@ -27,10 +27,11 @@ sudo npm install babel-preset-es2015 --save-dev
 touch .babelrc
 echo '{ "presets": ["es2015"] }' > .babelrc
 
-# compilation d'un fichier
 ./node_modules/.bin/babel panier.es6 --out-file panier.js
 
 ```
++ .babelrc : fichier de config de babel
+
 
 ES6
 - classes
