@@ -21,20 +21,26 @@
 
 + [ES6 Essentials](http://www.2ality.com/2015/08/getting-started-es6.html)
 
-```javascript
-sudo npm install babel-cli --save-dev
-sudo npm install babel-preset-es2015 --save-dev
+**Installation Babel-cli**
+```bash
+# installation de babel et de la config de transpilation par défaut
+npm init -y
+sudo npm install babel-cli babel-preset-es2015 --save-dev
 touch .babelrc
 echo '{ "presets": ["es2015"] }' > .babelrc
 
-./node_modules/.bin/babel panier.es6 --out-file panier.js
-
+./node_modules/.bin/babel script.es6 --watch --out-file script.js
 ```
-+ .babelrc : fichier de config de babel
++ création du fichier de config de babel .babel
++ ajout du preset es2015 ds .babelrc
++ lancement de la surveillance du fichier script.es6
 
-
-ES6
+**Principales nouveautés**
+[Exemples]()
 - classes
+  - constructor
+  - héritage via extends
+  - méthodes et get / set
 - fonctions fléchées
 - templates
 - modules
@@ -42,6 +48,7 @@ ES6
 
 » todos app
 
+#### La bible de l'ES6
 + [Exploring ES6](http://exploringjs.com/es6/)
   + [classes](http://www.2ality.com/2015/02/es6-classes-final.html)
   + [modules](http://www.2ality.com/2014/09/es6-modules-final.html)
@@ -60,7 +67,8 @@ ES6
 + [ :tv: Deepdive es6/es2015 :fr:](https://www.youtube.com/watch?v=uL9uAAzkFmI)
 
 [:memo: Les promesses en JS](http://www.sitepoint.com/overview-javascript-promises/)
-[:memo: Les promesses / Babel](http://babeljs.io/docs/learn-es2015/#promises)
+[:memo: ES6 Les promesses / Babel](http://babeljs.io/docs/learn-es2015/#promises)
+[:book: ES6 Les promesses ref](http://exploringjs.com/es6/ch_promises.html)
 
 + [bases de NPM](http://maxlab.fr/2015/03/comprendre-et-maitriser-npm-introduction/)
 
