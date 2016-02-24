@@ -67,6 +67,91 @@ echo '{ "presets": ["es2015"] }' > .babelrc
   + [tableaux](http://www.2ality.com/2014/05/es6-array-methods.html)
 
 
+## J2
+
+#### NPM
+- gestionnaire de librairie JS / node + execution de scripts shell
+- package.json
+  - dependencies : liste des lib utilisées dans le projet
+  - devDependencies : liste des libs/outils utilisés pour le dev
+  - scripts : scripts shell
+
+`npm init -y` créé un fichier de config ( -y » force les valeurs par défaut)
+`npm install` installe les dépendances décrites dans le fichier de config
+`npm run nomScript` execute un script déclaré dans le fichier package.json
+
+#### Exemples ES6
+
++ rappels : map, filter, reduce » en plus pratique en es2015
+
+## J3
+
+#### Les promesses en JS
+
++ [:memo: Les promesses en JS :fr:](https://zestedesavoir.com/tutoriels/446/les-promesses-en-javascript/)
++ [:memo: JS promise :us:](http://www.sitepoint.com/overview-javascript-promises/)
++ [:memo: ES6 Les promesses / Babel](http://babeljs.io/docs/learn-es2015/#promises)
++ [:book: ES6 Les promesses ref](http://exploringjs.com/es6/ch_promises.html)
+
+#### [React](https://facebook.github.io/react/)
+
+Librairie de création de composants pour le web ( cf. React Native pour mobile )
+
+- React.createClass » crée un composant React
+  - composant.render() » renvoie le html (jsx) de représentation du compo
+
+  - composant.props : informations injectées depuis l'extérieur
+  - composant.state : information que le composant manipule, gère, modifie....
+
+  - évenements et appel de méthodes "internes" du composant
+
+  - cycle de vie :
+    - componentDidMount : appelé qd le compo a été affiché
+    - componentWillUnmount : appelé qd le compo va être supprimé
+    - ...
+
+
++ [cf. Exemple1](https://github.com/Simplon-lyon/intro-react-jsx) ( sans config :cold_sweat: )
+
+
+## J4 : un petit rab de config ?
+
+![yeah](https://media3.giphy.com/media/fKBh0mt02CypW/200.gif)
+
+Vous pourriez essayer de configurer npm pour ne plus avoir besoin d'être exécuté en sudo...
+
++ [Régler les permissions npm (utilsation sans sudo) ](https://docs.npmjs.com/getting-started/fixing-npm-permissions)
++ ou [NPM without npm](https://github.com/sindresorhus/guides/blob/master/npm-global-without-sudo.md)
+
+A propos de config, un petit tour du côté des scripts shell pourrait être bénéfique.
+
+Un script de ce genre, dans un fichier *newpj.sh* , permet d'exécuter toutes les lignes de commandes nécessaires pour une initialisation
+très basique d'un projet react/babel (nécessite que npm marche sans sudo).
+
+```bash
+#!/bin/sh
+git init
+npm init -y
+echo 'node_modules\n*.iml\n*.js' > .gitignore
+npm install -D babel-cli babel-preset-es2015
+npm install -S react react-dom
+touch README.md
+git add .
+git commit -m "1er commit"
+```
+
+pour l'executer : `sh newpj.sh`
+
++ [intro Bash :fr:](http://www.trustonme.net/didactels/148.html)
++ [intro script shell - OC :fr:](https://openclassrooms.com/courses/reprenez-le-controle-a-l-aide-de-linux/introduction-aux-scripts-shell)
++ [cours complet :fr:](http://aral.iut-rodez.fr/fr/sanchis/enseignement/bash/)
+
+#### React
+
++ [Exemple live coding]()
++ [Tutoriel](https://facebook.github.io/react/docs/tutorial.html)
++ [Animation](https://facebook.github.io/react/docs/animation.html)
+
 ## Annexes
 
 + [:tv: Workshops Le Wagon](https://www.youtube.com/playlist?list=PLkbmdtbypn7RqYSvBqewZNtf9uFEYs0KN)
@@ -74,13 +159,11 @@ echo '{ "presets": ["es2015"] }' > .babelrc
   + [:tv: Intro dataviz avec D3](https://www.youtube.com/watch?v=ZEtyr9C01cg)
   + [:tv: Bonnes pratiques de l'emailing marketing :fr:](https://www.youtube.com/watch?v=jEBDJQP8qyU)
 
-+ [:memo: Les promesses en JS](http://www.sitepoint.com/overview-javascript-promises/)
-+ [:memo: ES6 Les promesses / Babel](http://babeljs.io/docs/learn-es2015/#promises)
-+ [:book: ES6 Les promesses ref](http://exploringjs.com/es6/ch_promises.html)
-
++ [:book: NPM documentation](https://docs.npmjs.com)
 + [bases de NPM](http://maxlab.fr/2015/03/comprendre-et-maitriser-npm-introduction/)
 
-+ [Express](http://expressjs.com)
-+ [Firebase](https://www.firebase.com/docs/web/guide/understanding-data.html)
++ [:book: UI Design & Dev](http://www.anotheruiguy.com/ux-design-dev/_book/) » bouquin en ligne sur les nombreux trucs à creuser pour le dev front-end
 
-+ [:book: UI Design & Dev](http://www.anotheruiguy.com/ux-design-dev/_book/) » bouquin en ligne
++ [Firebase](https://www.firebase.com/docs/web/guide/understanding-data.html)
++ [Express](http://expressjs.com)
+
