@@ -57,3 +57,16 @@ http://blog.octo.com/devops-corner-episode-1-chef-pour-les-nuls/
 
 [Docker Vs Vagrant](https://www.upguard.com/articles/docker-vs-vagrant)
 [Docker ou VM](http://stackoverflow.com/questions/16047306/how-is-docker-different-from-a-normal-virtual-machine?rq=1)
+
+**Install ubuntu**
++ which curl
+
+## utilisation ##
+
+docker pull image/nom
+
+ou a d'un dossier avec DockerFile
+
+docker run
+docker start / stop / pause / restart img_name
+docker exec -it pensive_liskov bash
