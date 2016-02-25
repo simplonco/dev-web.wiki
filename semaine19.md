@@ -111,13 +111,13 @@ Librairie de création de composants pour le web ( cf. React Native pour mobile 
     - ...
 
 
++ [Exemple livecode React 1](https://github.com/Simplon-lyon/intro-react-jsx) ( sans config :cold_sweat: )
 
 
 ## J4 : un petit rab de config ?
 
 ![yeah](https://media3.giphy.com/media/fKBh0mt02CypW/200.gif)
 
-+ [cf. Exemple React 1](https://github.com/Simplon-lyon/intro-react-jsx) ( sans config :cold_sweat: )
 
 Vous pourriez essayer de configurer npm pour ne plus avoir besoin d'être exécuté en sudo...
 
@@ -167,7 +167,7 @@ pour l'executer : `sh newpj.sh`
 
 #### React
 
-+ [Exemple live coding]()
++ [Exemple livecode React 1](https://github.com/Simplon-lyon/intro-react-jsx) ( sans config :cold_sweat: )
 + [Tutoriel](https://facebook.github.io/react/docs/tutorial.html)
 + [Animation](https://facebook.github.io/react/docs/animation.html)
 
