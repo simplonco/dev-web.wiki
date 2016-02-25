@@ -181,9 +181,12 @@ pour l'executer : `sh newpj.sh`
 + [:book: NPM documentation](https://docs.npmjs.com)
 + [bases de NPM](http://maxlab.fr/2015/03/comprendre-et-maitriser-npm-introduction/)
 
++ [The art of ui animation](http://markgeyer.com/pres/the-art-of-ui-animations/#/)
 + [:book: UI Design & Dev](http://www.anotheruiguy.com/ux-design-dev/_book/) » bouquin en ligne sur les nombreux trucs à creuser pour le dev front-end
 
 + [Plus loin avec React - exemples](https://github.com/facebook/react/wiki/Examples)
++ [Config projet React : état de l'art 0.14.7]
+
 + [Firebase](https://www.firebase.com/docs/web/guide/understanding-data.html)
 + [Express](http://expressjs.com)
 
