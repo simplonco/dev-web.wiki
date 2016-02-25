@@ -130,14 +130,31 @@ très basique d'un projet react/babel (nécessite que npm marche sans sudo).
 
 ```bash
 #!/bin/sh
+# la première ligne permet de définir par quelle application le script doit être interpretée
+
+echo 'initialisation d'un projet react/babel...'
 git init
 npm init -y
-echo 'node_modules\n*.iml\n*.js' > .gitignore
-npm install -D babel-cli babel-preset-es2015
+
+echo 'creation du .gitignore'
+echo 'node_modules\n*.iml\n*.js' > .gitignore # ecrit une liste de fichiers à ignorer dans git
+
+echo 'installation outils dev...'
+npm install -D babel-cli babel-preset-es2015 # -D est le raccourci de de --save-dev
+
+echo 'installation outils dev'
 npm install -S react react-dom
+
+echo 'creation du README'
 touch README.md
+
+echo 'git » 1er commit'
 git add .
 git commit -m "1er commit"
+
+echo 'initialisation terminée : '
+
+ls -a
 ```
 
 pour l'executer : `sh newpj.sh`
