@@ -125,14 +125,15 @@ Vous pourriez essayer de configurer npm pour ne plus avoir besoin d'être exécu
 
 A propos de config, un petit tour du côté des scripts shell pourrait être bénéfique.
 
-Un script de ce genre, dans un fichier *newpj.sh* , permet d'exécuter toutes les lignes de commandes nécessaires pour une initialisation
-très basique d'un projet react/babel (nécessite que npm marche sans sudo).
+Un script de ce genre, enregistré dans un fichier *newpj.sh* , permet par exemple
+d'exécuter toutes les lignes de commandes nécessaires pour une initialisation
+très basique d'un projet react/babel ( :warning: nécessite que npm marche sans sudo).
 
 ```bash
 #!/bin/sh
 # la première ligne permet de définir par quelle application le script doit être interpretée
 
-echo 'initialisation d'un projet react/babel...'
+echo "initialisation d\'un projet react/babel..."
 git init
 npm init -y
 
