@@ -54,11 +54,11 @@ echo '{ "presets": ["es2015"] }' > .babelrc
 [ :tv: intro es6/es2015 :fr:](https://www.youtube.com/watch?v=uL9uAAzkFmI)
 
 #### Putain de code » articles :fr: sur es6
-[:memo: Fonctions fléchées :fr:](http://putaindecode.io/fr/articles/js/es2015/arrow-functions/)
-[:memo: objet literals :fr:](http://putaindecode.io/fr/articles/js/es2015/object-literals/)
-[:memo: nouvelles méthodes d'array :fr:](http://putaindecode.io/fr/articles/js/es2015/array-methods-addition/)
-[:memo: Maps et LeakMaps :fr:](http://putaindecode.io/fr/articles/js/es2015/maps-weakmaps/)
-[:memo: paramètres rest et opérateur spread :fr:](http://putaindecode.io/fr/articles/js/es2015/rest-spread/)
++ [:memo: Fonctions fléchées :fr:](http://putaindecode.io/fr/articles/js/es2015/arrow-functions/)
++ [:memo: objet literals :fr:](http://putaindecode.io/fr/articles/js/es2015/object-literals/)
++ [:memo: nouvelles méthodes d'array :fr:](http://putaindecode.io/fr/articles/js/es2015/array-methods-addition/)
++ [:memo: Maps et LeakMaps :fr:](http://putaindecode.io/fr/articles/js/es2015/maps-weakmaps/)
++ [:memo: paramètres rest et opérateur spread :fr:](http://putaindecode.io/fr/articles/js/es2015/rest-spread/)
 
 #### La bible de l'ES6
 + [Exploring ES6](http://exploringjs.com/es6/)
