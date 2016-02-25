@@ -111,12 +111,13 @@ Librairie de création de composants pour le web ( cf. React Native pour mobile 
     - ...
 
 
-+ [cf. Exemple1](https://github.com/Simplon-lyon/intro-react-jsx) ( sans config :cold_sweat: )
 
 
 ## J4 : un petit rab de config ?
 
 ![yeah](https://media3.giphy.com/media/fKBh0mt02CypW/200.gif)
+
++ [cf. Exemple React 1](https://github.com/Simplon-lyon/intro-react-jsx) ( sans config :cold_sweat: )
 
 Vous pourriez essayer de configurer npm pour ne plus avoir besoin d'être exécuté en sudo...
 
@@ -182,6 +183,7 @@ pour l'executer : `sh newpj.sh`
 
 + [:book: UI Design & Dev](http://www.anotheruiguy.com/ux-design-dev/_book/) » bouquin en ligne sur les nombreux trucs à creuser pour le dev front-end
 
++ [Plus loin avec React - exemples](https://github.com/facebook/react/wiki/Examples)
 + [Firebase](https://www.firebase.com/docs/web/guide/understanding-data.html)
 + [Express](http://expressjs.com)
 
