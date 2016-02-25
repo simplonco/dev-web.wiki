@@ -173,7 +173,7 @@ pour l'executer : `sh newpj.sh`
 
 + [:tv: Workshops Le Wagon](https://www.youtube.com/playlist?list=PLkbmdtbypn7RqYSvBqewZNtf9uFEYs0KN)
   + [:tv: Web component design](https://www.youtube.com/watch?v=ewxMpl09OwE)
-  + [:tv: Intro dataviz avec D3](https://www.youtube.com/watch?v=ZEtyr9C01cg)
+  + [:tv: Intro dataviz avec D3](https://www.youtube.com/watch?v=ZEtyr9C01cg)  [-> PDF pour suivre](https://github.com/martindaniel4/d3Wagon/blob/master/d3Wagon.pdf)
   + [:tv: Bonnes pratiques de l'emailing marketing :fr:](https://www.youtube.com/watch?v=jEBDJQP8qyU)
 
 + [:book: NPM documentation](https://docs.npmjs.com)
