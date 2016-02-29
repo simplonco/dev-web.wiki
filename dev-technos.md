@@ -1,8 +1,8 @@
 
 - Front-end
 - Web
-  - HTML5
-  - CSS3
+  - **HTML5**
+  - **CSS3**
     - libs
       - *bootstrap* : lib CSS ... foundation
     - outils
@@ -13,7 +13,7 @@
       - *jquery*
       - **React / Angular** ( ...Ember, Backbone, VueJS ) / Meteor
     - outils / tools
-      - NPM Node Package Manager (Node) (± équivalent de apt-get ) / package.json
+      - **NPM Node Package Manager** (± équivalent de apt-get ) / package.json
         - gérer les librairies et outils utilisés par un projet
         - créer des raccourcis pour exécuter des scripts
       - **Babel** » convertir du es6/jsx en js "classique"(es5) / .babelrc
@@ -34,6 +34,6 @@
         - **silex / doctrine / Symfony**
 
     - outillage :
-      - composer : gestion de librairies PHP ... (PEAR) 
-      - Vagrant / puphpet(puppet) » utilisa virtualbox pour créer des environnements serveurs rapidement
-      - docker ± comme vagrant mais avec des images moins lourdes
+      - **composer** : gestion de librairies PHP ... (PEAR)
+      - **Vagrant** / **puphpet**(puppet) » utilisation virtualbox pour créer des environnements serveurs
+      - **docker** ± comme vagrant mais avec des images moins lourdes
