@@ -7,7 +7,7 @@
 
 ## J1
 
-**[Tour d'horizon des technos web](dev-technos.md)**
+**[Tour d'horizon des technos web](dev-technos)**
 
 ### POO & Canvas
 
