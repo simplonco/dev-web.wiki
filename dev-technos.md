@@ -1,6 +1,6 @@
 
-- Front-end
-- Web
+# Front-end
+## Web
   - **HTML5**
   - **CSS3**
     - libs
@@ -20,11 +20,11 @@
       - **webpack**, browserify : gérer les modules es6
       - **npm**, gulp, grunt, broccoli : outils d'orchestration des outils ( babel, sass, minification...)
 
-- ( ... Mobile : *Android* / iOS )
+## ( ... Mobile : *Android* / iOS )
 
 ----------------------------------------------------
 
-- Back-end :
+# Back-end :
   - OS serveur: **ubuntu** (... debian / centOS) | ( windows / mac )
   - serveurs : **Apache** (... NGinx ) ... NodeJS | ( serveur Java : tomcat, jboss )
     - (L)AMP : Linux **Apache Mysql PHP**
