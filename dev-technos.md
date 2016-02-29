@@ -31,7 +31,7 @@
       - **PHP 5.4+ / MySQL** ... JS | (Ruby / Python / Java...)
         / autres SQL (PostGreSQL / Oracle / NoSQL : **MongoDB**, Redis, CouchDB, ...DB
 
-        - **silex / doctrine / Symfony**
+        - **silex** / *doctrine* / **Symfony**
 
     - outillage :
       - **composer** : gestion de librairies PHP ... (PEAR)
