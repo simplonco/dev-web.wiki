@@ -18,7 +18,7 @@
         - créer des raccourcis pour exécuter des scripts
       - **Babel** » convertir du es6/jsx en js "classique"(es5) / .babelrc
       - **webpack**, browserify : gérer les modules es6
-      - **npm**, gulp, grunt, broccoli : outils d'orchestration des outils ( babel, sass, minification...)
+      - **npm**, gulp, grunt, broccoli : outil "d'orchestration" d'autres outils ( babel, sass, minification...)
 
 ## ( ... Mobile : *Android* / iOS )
 
