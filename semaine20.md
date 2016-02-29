@@ -16,8 +16,7 @@
 - complements :
   + [:fire: :tv: Joshua Davis - Generative Art](https://www.youtube.com/watch?v=LJS4fBjdPM4)
   + [:fire: :tv: Erik Natzke](https://www.youtube.com/watch?v=5sAjn8QTvpA)
-
-
+  + :fire: [portage des expérimentations de Natzke en HTML/Dart](https://github.com/robsilv/NatzkeRibbons.dart) à parcourir même si vous ne connaissez pas Dart ;)
 
 
 
