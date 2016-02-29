@@ -6,9 +6,9 @@
     - libs
       - *bootstrap* : lib CSS ... foundation
     - outils
-      - Pré-processeurs : **Sass** : syntaxe css enrichie ( / Less / Stylus )
+      - Pré-processeurs : **Sass** : syntaxe css "enrichie" ( / Less / Stylus )
       - postCSS
-  - JS : EcmaScript 5 (es5)
+  - **JS : EcmaScript 5 (es5)**
     - librairies :
       - *jquery*
       - **React / Angular** ( ...Ember, Backbone, VueJS ) / Meteor
@@ -26,14 +26,16 @@
 
 # Back-end :
   - OS serveur: **ubuntu** (... debian / centOS) | ( windows / mac )
-  - serveurs : **Apache** (... NGinx ) ... NodeJS | ( serveur Java : tomcat, jboss )
-    - (L)AMP : Linux **Apache Mysql PHP**
-      - **PHP 5.4+ / MySQL** ... JS | (Ruby / Python / Java...)
-        / autres SQL (PostGreSQL / Oracle / NoSQL : **MongoDB**, Redis, CouchDB, ...DB
+  - serveurs : **Apache** (... NGinx ) ... NodeJS | ( serveur Java : tomcat, jboss... )
+    - **(L)AMP** : Linux **Apache Mysql PHP**
+      - **PHP 5.4+ / MySQL** ... JS | (Ruby / Python / Java / .Net ...)
+        / autres BDD PostGreSQL / Oracle / NoSQL : **MongoDB**, Redis, CouchDB, ...DB
 
-        - **silex** / *doctrine* / **Symfony**
+	- Librairie PHP
+	  - **silex** / **Symfony** ( Laraval, Zend, Lumen, Slim...)
+	  - *doctrine*
 
     - outillage :
-      - **composer** : gestion de librairies PHP ... (PEAR)
+      - **Composer** : gestion de librairies PHP ... (PEAR)
       - **Vagrant** / **puphpet**(puppet) » utilisation virtualbox pour créer des environnements serveurs
-      - **docker** ± comme vagrant mais avec des images moins lourdes
+      - **Docker** ± comme vagrant mais avec des images moins lourdes
