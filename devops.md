@@ -1,6 +1,6 @@
 # <a href="https://www.vagrantup.com" target="_blank">Vagrant</a>
 
-![vagrant](vagrant_logo.png)
+![vagrant](assets/vagrant_logo.png)
 
 Vagrant permet d'accélerer la mise en place d'environnements de dev.
 
@@ -66,7 +66,19 @@ http://blog.octo.com/devops-corner-episode-1-chef-pour-les-nuls/
 docker pull image/nom
 
 ou a d'un dossier avec DockerFile
++ `docker build -t nomImg`
++ docker run
 
-docker run
 docker start / stop / pause / restart img_name
 docker exec -it pensive_liskov bash
+
++ régler pb daemon macos
+```bash
+docker-machine start default
+
+# regenerate TLS connection certs
+docker-machine regenerate-certs default
+
+# finally, set env
+eval "$(docker-machine env default)"
+```
