@@ -11,7 +11,7 @@ Il permet de configurer et d'utiliser des machines virtuelles en quelques lignes
 + [Installer VirtualBox](https://help.ubuntu.com/community/VirtualBox/Installation)
 ```bash
 sudo apt-get update
-sudo apt-get install virtualbox-5.0 virtualbox-qt virtualbox-dkms
+sudo apt-get install virtualbox virtualbox-qt virtualbox-dkms
 ```
 
 + [Télécharger Vagrant](https://www.vagrantup.com/downloads.html)
