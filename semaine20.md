@@ -27,6 +27,10 @@
 
 ### [Vagrant](http://vagrantup.com)
 
+### Suite OOP : interfaces
+
+### Suite React : [Composition de composants](https://github.com/Simplon-lyon/intro-react-jsx/blob/master/1-produit/produit.jsx)
+
 ## J4 / J5
 
 ![yeah](https://media2.giphy.com/media/n5DoKLn2ojsUo/200.gif)
@@ -45,6 +49,7 @@
   - ajouter des objets Rect{?}, Carre{?} et Cercle{?}, étendant une classe Forme{?}
   - essayer de définir des classes Couleur{r,g,b,a} , RandomCouleur{r,g,b,a} » utilisez ces objets couleurs pour colorer les points, traits, forme
   - une classe CouleurChangeante{r,g,b,a,vitesse}
+  - écrire une fonction permettant de passer, dans un canvas, une photo couleur en niveau de gris
 
 - **PHP**
   - Gestion de todo Vanilla PHP OO / Doctrine (API JSON || Twig)
