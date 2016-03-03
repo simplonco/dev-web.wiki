@@ -23,14 +23,16 @@
 
 - Rencontres Entreprises
 
-### Vagrant
-
 ## J3
+
+### [Vagrant](http://vagrantup.com)
 
 ## J4 / J5
 
-**Défis :*
-- React :
+![yeah](https://media2.giphy.com/media/n5DoKLn2ojsUo/200.gif)
+
+**Mini Défis :**
+- **React** :
   - exemple produit :
     - ajouter un input permettant d'ajouter des produits
     - permettre la suppression de produit
@@ -38,12 +40,12 @@
     - ajouter un text input permettant de saisie un nom associé à chaque nouvelle opération
     - afficher le nom et la valeur de l'opération
 
-- ES6 / Canvas
+- **ES6 / Canvas**
   - ajouter des objets Trait {x1,y1,x2,y2, couleur}
   - ajouter des objets Rect{?}, Carre{?} et Cercle{?}, étendant une classe Forme{?}
   - essayer de définir des classes Couleur{r,g,b,a} , RandomCouleur{r,g,b,a} » utilisez ces objets couleurs pour colorer les points, traits, forme
   - une classe CouleurChangeante{r,g,b,a,vitesse}
 
-- PHP
+- **PHP**
   - Gestion de todo Vanilla PHP OO / Doctrine (API JSON || Twig)
   - Gestion de todo Silex / Doctrine
