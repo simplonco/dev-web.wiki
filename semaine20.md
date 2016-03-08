@@ -36,6 +36,13 @@
 ![yeah](https://media2.giphy.com/media/n5DoKLn2ojsUo/200.gif)
 
 **Mini Défis :**
+- **ES6 / Canvas**
+  - ajouter des objets Trait {x1,y1,x2,y2, couleur}
+  - ajouter des objets Rect{?}, Carre{?} et Cercle{?}, étendant une classe Forme{?}
+  - essayer de définir des classes Couleur{r,g,b,a} , RandomCouleur{r,g,b,a} » utilisez ces objets couleurs pour colorer les points, traits, forme
+  - une classe CouleurChangeante{r,g,b,a,vitesse}
+  - écrire une fonction permettant de passer, dans un canvas, une photo couleur en niveau de gris
+
 - **React** :
   - exemple produit :
     - ajouter un input permettant d'ajouter des produits
@@ -43,13 +50,6 @@
   - exemple compte banque :
     - ajouter un text input permettant de saisie un nom associé à chaque nouvelle opération
     - afficher le nom et la valeur de l'opération
-
-- **ES6 / Canvas**
-  - ajouter des objets Trait {x1,y1,x2,y2, couleur}
-  - ajouter des objets Rect{?}, Carre{?} et Cercle{?}, étendant une classe Forme{?}
-  - essayer de définir des classes Couleur{r,g,b,a} , RandomCouleur{r,g,b,a} » utilisez ces objets couleurs pour colorer les points, traits, forme
-  - une classe CouleurChangeante{r,g,b,a,vitesse}
-  - écrire une fonction permettant de passer, dans un canvas, une photo couleur en niveau de gris
 
 - **PHP**
   - Gestion de todo Vanilla PHP OO / Doctrine (API JSON || Twig)
