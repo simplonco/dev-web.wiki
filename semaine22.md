@@ -34,7 +34,8 @@ tsc fichier.ts
 	- élements de tableau
 	- tuples
 	- méthodes : paramètres et renvoi
-	- générique
+
+
 - classes
   + constructor
   	+ public shortcut
@@ -47,6 +48,8 @@ tsc fichier.ts
 ## Annexes
 
 + [intro modélisation UML](https://openclassrooms.com/courses/apprenez-a-programmer-en-java/modeliser-ses-objets-grace-a-uml)
+
++ [intro VR JS](https://www.youtube.com/watch?v=oroAoCuCc74)
 
 #### Défis
 
