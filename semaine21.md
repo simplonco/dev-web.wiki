@@ -66,6 +66,33 @@ Plus Loin avec React
 + Animation++ [React Motion](https://github.com/chenglou/react-motion)
 
 
+### PHP POO
 
++ Classes abstraites
+
+Classe de base, définissant des méthodes et des propriétés, mais destinée à ne pas être instanciée
+Seules les classes qui hériteront de la classe abstraites pourront être instanciés
+
+
+```php
+abstract class ObjectManager{
+	public $tableName;
+
+	public function connect(){
+		//
+	}
+
+	public function removeItem(itemId){
+		$q = "DELETE FROM $tableName WHERE id=:id";
+		// ...
+	}
+}
+```
+
++ Traits : ajouter des fonctionnalités à plusieurs classes sans lien d'héritage
+
+```php
+Trait
+```
 
 

@@ -25,7 +25,6 @@
 ```bash
 npm init -y
 sudo npm install babel-cli babel-preset-es2015 --save-dev
-touch .babelrc
 echo '{ "presets": ["es2015"] }' > .babelrc
 
 ./node_modules/.bin/babel script.es6 --watch --out-file script.js
