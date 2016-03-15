@@ -30,8 +30,19 @@ $ npm i -g typescript
 tsc fichier.ts
 ```
 - typage
+	- variables, constantes
+	- élements de tableau
+	- tuples
+	- méthodes : paramètres et renvoi
+	- générique
 - classes
+  + constructor
+  	+ public shortcut
+  + accesseurs get set
+  + méthodes
+  + visibilité : public, private, static
 - interfaces
+- mixins
 
 ## Annexes
 
