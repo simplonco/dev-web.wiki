@@ -15,8 +15,8 @@ Debug party
 
 ### [TypeScript](http://www.typescriptlang.org)
 
-[Visual Studio Code](https://code.visualstudio.com/)
-[Plugin typescript pour Atom](https://atom.io/packages/atom-typescript)
++ [Visual Studio Code](https://code.visualstudio.com/)
++ [Plugin typescript pour Atom](https://atom.io/packages/atom-typescript)
 
 Javascript typé du futur ( ES6/7+ extras ) » on retrouve l'essentiel des principes de la POO (Java, C#)
 - permet un code beaucoup plus "sûr" grâce à des règles strictes vérifiées durant l'édition.
