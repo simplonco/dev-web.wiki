@@ -9,7 +9,7 @@
 
 Debug party
 - [Donatello PHP](https://github.com/Simplon-lyon/donatello-basic)
-  + corriger le bug qui empêche le retour à la liste de projets après l'ajout d'une catégorie
+  + corriger le bug qui empêche le retour à la liste de projets après l'ajout d'une catégorie (et pour ça : d'abord "debuguer" tout le reste)
 
 ## J2
 
@@ -20,6 +20,7 @@ Debug party
 
 Javascript typé du futur ( ES6/7+ extras ) » on retrouve l'essentiel des principes de la POO (Java, C#)
 - permet un code beaucoup plus "sûr" grâce à des règles strictes vérifiées durant l'édition.
+- utilisé pour le développement de Angular2
 
 #### Installation
 
@@ -29,12 +30,17 @@ $ npm i -g typescript
 # compilation
 tsc fichier.ts
 ```
+
+- Option de <a href="https://github.com/Microsoft/TypeScript/wiki/Compiler-Options" target="_blank">compilation/transpilation</a>
+
+##### <a href="http://www.typescriptlang.org/Handbook" target="_blank">Bases</a>
+
 - typage
 	- variables, constantes
 	- élements de tableau
 	- tuples
 	- méthodes : paramètres et renvoi
-
+	- <a target="_blank" href="http://definitelytyped.org/docs/flipsnap--flipsnap/interfaces/htmlelement.html">HTMLElement</a>
 
 - classes
   + constructor
@@ -45,13 +51,31 @@ tsc fichier.ts
 - interfaces
 - mixins
 
-## Annexes
 
-+ [intro modélisation UML](https://openclassrooms.com/courses/apprenez-a-programmer-en-java/modeliser-ses-objets-grace-a-uml)
+#### Exemple : [Lulibul mini jeu](https://github.com/Simplon-lyon/lulibul)
+
+## J3
+
+Suite [Lulibul mini jeu](https://github.com/Simplon-lyon/lulibul)
++ [OpenGameArt](http://opengameart.org)
+
+#### Atelier AFEV
+
+## J4
+
+### Intro <a href="http://angular.io">angular2</a>
+
+## Annexes
 
 + [intro VR JS](https://www.youtube.com/watch?v=oroAoCuCc74)
 
++ [Intro modélisation UML](https://openclassrooms.com/courses/apprenez-a-programmer-en-java/modeliser-ses-objets-grace-a-uml)
+
+
+
 #### Défis
+- Donatello basic : proposer des pull request de debugs et d'améliorations
+
 
 - React :
 	- Composant formulaire de contact
