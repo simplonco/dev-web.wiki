@@ -15,6 +15,8 @@ Debug party
 
 ### [TypeScript](http://www.typescriptlang.org)
 
+![tses6](assets/ts-es6.png)
+
 + [Visual Studio Code](https://code.visualstudio.com/)
 + [Plugin typescript pour Atom](https://atom.io/packages/atom-typescript)
 
