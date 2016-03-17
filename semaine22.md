@@ -71,7 +71,7 @@ Typescript & POO : [Lulibul mini jeu v0.3](https://github.com/Simplon-lyon/lulib
 ## J5
 
 > "En attendant c'est pas en lisant des tutos qu'on apprend à faire du vélo !"
-> - Michel, comptoir du Café du coin
+> - René, comptoir du Café du coin
 
 ![velo](https://media4.giphy.com/media/jahznvVT7uJos/200.gif)
 
