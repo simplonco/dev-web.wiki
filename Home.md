@@ -38,19 +38,21 @@ Support Simplon-Lyon Promo 1
 
 [semaine 19](semaine19) : JS moderne : ES6, Babel, React / Opquast - Accessibilité
 
-semaine 20 : JS moderne : Typescript, Angular / Opquast - Accessibilité
+[semaine 20](semaine20) : JS moderne : ES6
 
-semaine 20, semaine 21, semaine 22, semaine 23, semaine 24, semaine 25
+[semaine 21](semaine21) : ES6 / React / POO
+
+[semaine 22](semaine22) : Typescript POO
+
+[semaine 23](semaine23) : Tests , PHP7
+
+semaine 24, semaine 25
 
 HTML :
  - accessibilité
- - bonne pratique
  - CSS : Sass-compass
 
 JS :
- - ES6 / Babel
- - React
- - Typescript
  - Angular2
 
 PHP :

@@ -3,7 +3,6 @@
 ## Objectifs
 + Introduction à Typescript
 + Introduction à Sass
-+ Introduction au développment natif Android
 
 ## J1
 
@@ -69,20 +68,28 @@ Typescript & POO : [Lulibul mini jeu v0.3](https://github.com/Simplon-lyon/lulib
 - classe de chargement des images cf Images
 - interface de control du personnage cf HeroController
 
-## Annexes
+## J5
 
-+ [intro VR JS](https://www.youtube.com/watch?v=oroAoCuCc74)
+> "En attendant c'est pas en lisant des tutos qu'on apprend à faire du vélo !"
+> - Michel, comptoir du Café du coin
 
-+ [Intro modélisation UML](https://openclassrooms.com/courses/apprenez-a-programmer-en-java/modeliser-ses-objets-grace-a-uml)
-
-+ Intro <a href="http://angular.io">angular2</a>
-
+![velo](https://media3.giphy.com/media/oOAuubU8LEI0w/200.gif)
 
 #### Défis
 - Donatello basic : proposer des pull request de debugs et d'améliorations
 
+- Lulibul : en s'inspirant du code de l'ardoise magique : implémentez l'input#text de commandes dans Lulibul
 
 - React :
 	- Composant formulaire de contact
 	- Application todo
 	- Application "Paint" (canvas avec différents outils de dessin (forme, trait, couleurs...) )
+
+## Annexes
+
++ [intro VR JS](https://www.youtube.com/watch?v=oroAoCuCc74)
+
++ Intro <a href="http://angular.io" target="_blank">angular2</a>
+
++ [Intro modélisation UML](https://openclassrooms.com/courses/apprenez-a-programmer-en-java/modeliser-ses-objets-grace-a-uml)
+

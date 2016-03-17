@@ -3,8 +3,7 @@
 ## Objectifs
 + Module ES6 : Webpack
 + Vagrant / PuPhpet
-+ PHP7
-+ Tests unitaires : JS:Mocha et PHP:PHPUnit
+
 
 ## J1
 
