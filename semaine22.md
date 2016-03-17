@@ -73,7 +73,7 @@ Typescript & POO : [Lulibul mini jeu v0.3](https://github.com/Simplon-lyon/lulib
 > "En attendant c'est pas en lisant des tutos qu'on apprend à faire du vélo !"
 > - Michel, comptoir du Café du coin
 
-![velo](https://media3.giphy.com/media/oOAuubU8LEI0w/200.gif)
+![velo](https://media4.giphy.com/media/jahznvVT7uJos/200.gif)
 
 #### Défis
 - Donatello basic : proposer des pull request de debugs et d'améliorations
