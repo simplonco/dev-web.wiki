@@ -65,7 +65,9 @@ Suite [Lulibul mini jeu](https://github.com/Simplon-lyon/lulibul)
 
 ## J4
 
-### Intro <a href="http://angular.io">angular2</a>
+Typescript & POO : [Lulibul mini jeu v0.3](https://github.com/Simplon-lyon/lulibul)
+- classe de chargement des images cf Images
+- interface de control du personnage cf HeroController
 
 ## Annexes
 
@@ -73,6 +75,7 @@ Suite [Lulibul mini jeu](https://github.com/Simplon-lyon/lulibul)
 
 + [Intro modélisation UML](https://openclassrooms.com/courses/apprenez-a-programmer-en-java/modeliser-ses-objets-grace-a-uml)
 
++ Intro <a href="http://angular.io">angular2</a>
 
 
 #### Défis
