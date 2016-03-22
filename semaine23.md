@@ -20,3 +20,26 @@
 
 + Articles sur bonnes pratiques de guide CSS [Front-end CSS Guide](http://styleguides.io)
 
+### AngularJS (1)
+
++ [:tv: Intro Graphikart](https://www.youtube.com/watch?v=aBE0St5yI7U)
+
+### <a href="http://angular.io" target="_blank">Angular 2</a>
++ Framework applicatif web, mobile ( [Ionic 2](http://ionic.io/2) ou [NativeScript]() ) et desktop ( Electron )
++ "orienté composant"
++ Typescript préconisé ( mais peut être utilisé avec ES5, ES6 ou [Dart](http://dartlang.org) )
++ utilise de nombreux standards récents ou à venir, et en soumet de nouveaux :
+  + [webcomponents](http://webcomponents.org),
+  + [decorators](https://medium.com/google-developers/exploring-es7-decorators-76ecb65fb841#.i1wbp8ci1)
+  + proposition de standardisation du principes de [zones](https://github.com/angular/zone.js/)
+  + utilisation des Observables de [RXJS]() soumis à la standardisation par Netflix
+
+
+## Annexes
+
++ :fire: un brilliant exemple de startup "bootstrapée" [Cushion App](http://cushionapp.com) cf. [Journal](http://cushionapp.com/journal/)
+
++ <a href="http://dartlang.org" target="_blank">Dart</a>
+
++ :tv:[Présentation des particularités du JS ES5 par l'auteur de AngularJS (2010 mais intéressant)](https://www.youtube.com/watch?v=ljNi8nS5TtQ)
+
