@@ -37,9 +37,8 @@
 
 ## Annexes
 
-+ :fire: un brilliant exemple de startup "bootstrapée" [Cushion App](http://cushionapp.com) cf. [Journal](http://cushionapp.com/journal/)
-
++ :tv:[Présentation des particularités du JS ES5 par l'auteur de AngularJS (2010 mais intéressant)](https://www.youtube.com/watch?v=ljNi8nS5TtQ)
++ :fire: un brillant exemple de startup "bootstrapée" [Cushion App](http://cushionapp.com) cf. [Journal](http://cushionapp.com/journal/)
 + <a href="http://dartlang.org" target="_blank">Dart</a>
 
-+ :tv:[Présentation des particularités du JS ES5 par l'auteur de AngularJS (2010 mais intéressant)](https://www.youtube.com/watch?v=ljNi8nS5TtQ)
 
