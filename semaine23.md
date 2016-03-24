@@ -34,6 +34,19 @@
   + proposition de standardisation du principes de [zones](https://github.com/angular/zone.js/)
   + utilisation des Observables de [RXJS]() soumis à la standardisation par Netflix
 
+## J3
+
+[Exemple Angular 2](https://github.com/Simplon-lyon/intro-ng2)
+
+## J4
+
+
+
+#### ng2
++ Template pré-configuré pour projets Angular2 : <a href="https://github.com/angular/angular-seed" target="_blank">angular-seed</a>
++ <a href="https://egghead.io/lessons/angular-2-webstorm-setting-up-angular-2" target="_blank">Configuration rapide de l'Angular-seed avec \[web|php\]storm</a>
+
+
 
 ## Annexes
 
