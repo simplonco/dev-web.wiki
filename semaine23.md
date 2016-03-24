@@ -40,13 +40,13 @@
 
 ## J4
 
-
-
 #### ng2
 + Template pré-configuré pour projets Angular2 : <a href="https://github.com/angular/angular-seed" target="_blank">angular-seed</a>
 + <a href="https://egghead.io/lessons/angular-2-webstorm-setting-up-angular-2" target="_blank">Configuration rapide de l'Angular-seed avec \[web|php\]storm</a>
 
+## J5
 
+![friday](https://media1.giphy.com/media/14aVj10D1TwHu0/200.gif)
 
 ## Annexes
 
