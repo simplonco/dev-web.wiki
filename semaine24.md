@@ -40,6 +40,22 @@ $ symfony demo
 cd symfony_demo
 ```
 
+#### POO
+
+Une des raisons d'être de la POO est d'offrif un ensemble d'outils et de concepts,
+pour organiser du code de manière à le faire évoluer rapidement et sans risque.
+
+## J2
+**Back-end**
+- Symfony :
+  - <a href="http://symfony.com/doc/current/quick_tour/the_big_picture.html" target="_blank">quick tour </a>(Big picture, View, Controllers, Architecture)
+  - parcourez les contrôleurs et les vues du projet symfony_demo,
+  - essayez d’appliquer ce que vous comprenez dans un nouveau projet : modifier la page d’index par défaut, ajouter un lien vers une autre page, créer le contrôleur et la vue twig de cette nouvelle page… au mieux essayez de refaire un (bout de) projet php existant avec Symfony
+- mettre à jour votre compte Github, au minimum :
+  - fichier README avec lien vers demo et cours descriptif des sujets étudiés dans le projet
+
+**Front-end** : <a href="http://opquast.com/fr/" target="_blank">Opquast</a>
+
 ### Annexes
 
 + <a href="http://exercism.io/" target="_blank">Exercism.io</a> Exercice pour test unitaires JS/PHP/....
