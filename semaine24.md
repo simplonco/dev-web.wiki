@@ -57,7 +57,7 @@ le système est plus souple qu'en créant des monstres "multi-tâches"
 - les **design patterns** sont des schema/stratégies pour régler de manière "souples" à l'aide d'outils de la poo,
 des problématiques récurrentes de la programmation logicielle ( faciliter l'ajout de nouveaux types , de nouvelles fonctionnalités, permettre l'annulation de commandes, )
 
-- MVC / Model-View-Controller est un agglomérat de design pattern destiné à organiser la séparation vue /
+- **MVC / Model-View-Controller** est un agglomérat de design pattern destiné à organiser la séparation données / vue / interactions
 
 - **injection de dépendances** ( inversion de contrôle ) : amène l'idée que si une entité à besoin d'autres entités,
  il est préférable de déléguer la construction des autres entités ( les dépendances ).
