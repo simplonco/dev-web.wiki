@@ -28,7 +28,6 @@ $ composer global require phpunit/phpunit
 ```bash
 $ symfony new mon_projet
 $ cd mon_projet
-$ composer install
 $ php bin/console server:run
 ```
 Ouvrir <a href="https://localhost" target="_blank">localhost:8000</a>
@@ -37,7 +36,8 @@ Ouvrir <a href="https://localhost" target="_blank">localhost:8000</a>
 
 ```bash
 $ symfony demo
-cd symfony_demo
+$ cd symfony_demo
+$ php app/console server:run
 ```
 
 #### POO
