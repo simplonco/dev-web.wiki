@@ -48,13 +48,16 @@ permettant d'obtenir du code "simple" à faire **évoluer**.
 - **le typage** permet d'assurer la cohérence du code
 - **l'héritage** permet de créer des déclinaisons d'une même entité "originelle"
 - les **interfaces** permettent de définir des catégories d'objet, définies par des "savoirs-faire" ( des méthodes ), et sans origine communes
-- la **composition**, préconise qu'une entité ne doit pas gérer trop de chose différentes,
+
+- le principe d'**encapsulation**, invite à réfléchir à la construction des objets en distinguant leur "partie visible" (API) de leur mécanismes internes (private, protected).
+- le principe de **composition**, préconise qu'une entité ne doit pas gérer trop de chose différentes,
 et qu'en **déléguant** des sous-tâches à d'autres entités,
-le système est plus souple qu'en créant des monstres de fonctionnalité
+le système est plus souple qu'en créant des monstres "multi-tâches"
+
 - **injection de dépendances** ( inversion de contrôle ) : amène l'idée que si une entité à besoin d'autres entités,
  il est préférable d'injecter
-- les **design patterns** sont des schema/stratégies pour régler de manière souples, et grâce au outils de la poo,
-des problématiques récurrentes de la programmation logicielle.
+- les **design patterns** sont des schema/stratégies pour régler de manière "souples" à l'aide d'outils de la poo,
+des problématiques récurrentes de la programmation logicielle ( faciliter l'ajout de nouveaux types , de nouvelles fonctionnalités, permettre l'annulation de commandes, )
 
 :book: Lecture conseillée :
 <a href="https://books.google.fr/books/about/Design_patterns.html?hl=fr&id=zzdn6U95_f8C" target="_blank">Design pattern la tête la 1ère</a>
