@@ -44,9 +44,10 @@ Support Simplon-Lyon Promo 1
 
 [semaine 22](semaine22) : Typescript POO
 
-[semaine 23](semaine23) : Tests , PHP7
+[semaine 23](semaine23) : Typescript, Angular2
 
-semaine 24, semaine 25
+[semaine 24](semaine24) : PHP : Symfony
+ semaine 25
 
 HTML :
  - accessibilité

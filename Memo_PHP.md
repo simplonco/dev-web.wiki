@@ -96,3 +96,12 @@ if( $connexion = mysqli_connect('localhost', 'root', 'root', 'blog') ){
 	$resultats->closeCursor();
 ?>
 ```
+
+
+## Annexes
+
++ Channels
+  + <a href="https://www.youtube.com/user/phpacademy" target="_blank">php academy</a>
+
+
++ :tv: Grafikart : <a href="https://www.youtube.com/watch?v=bqpXOT5mwW4" target="_blank">REST</a>

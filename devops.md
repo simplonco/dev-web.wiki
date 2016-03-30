@@ -16,18 +16,15 @@ sudo apt-get install virtualbox virtualbox-qt virtualbox-dkms
 
 + [Télécharger Vagrant](https://www.vagrantup.com/downloads.html)
 
+
+[:tv: Créer une VM avec Vagrant](https://www.youtube.com/watch?v=YpkPAb7q10k)
+[:tv: utiliser PuPHPet](https://www.youtube.com/watch?v=Yb20B0kPrro)
+
 ## Boxes
 Il existe :
 + des [configurations types / boxes toutes prêtes](https://atlas.hashicorp.com/boxes/search), partagées par d'autres développeurs
 + un générateur de configuration en ligne : [Puphpet](https://puphpet.com/#frontpage)
 
-#### Box PHP7
-
-```bash
-vagrant init rasmus/php7dev
-vagrant up
-vagrant ssh
-```
 
 + https://box.scotch.io
 
