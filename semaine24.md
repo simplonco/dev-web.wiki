@@ -83,6 +83,7 @@ scene.circle(10).x(30).y(40);
 Velocity()
 ```
 <a href="http://www.rxlabz.com/labz/anims/4p_rect_libs.html" target="_blank">Exemple animation SVG avec Velocity.js</a>
+ / <a href="https://github.com/Simplon-lyon/dev-web/blob/master/front/html/anims/4p_rect_libs.html" target="_blank">sources</a>
 
 ### Annexes
 
