@@ -42,8 +42,22 @@ $ php app/console server:run
 
 #### POO
 
-Une des raisons d'être de la POO est d'offrif un ensemble d'outils et de concepts,
-pour organiser du code de manière à le faire évoluer rapidement et sans risque.
+Une des raisons d'être de la POO est d'offrir un ensemble d'outils et de concepts,
+permettant d'obtenir du code "simple" à faire **évoluer**.
+
+- **le typage** permet d'assurer la cohérence du code
+- **l'héritage** permet de créer des déclinaisons d'une même entité "originelle"
+- les **interfaces** permettent de définir des catégories d'objet, définies par des "savoirs-faire" ( des méthodes ), et sans origine communes
+- la **composition**, préconise qu'une entité ne doit pas gérer trop de chose différentes,
+et qu'en **déléguant** des sous-tâches à d'autres entités,
+le système est plus souple qu'en créant des monstres de fonctionnalité
+- **injection de dépendances** ( inversion de contrôle ) : amène l'idée que si une entité à besoin d'autres entités,
+ il est préférable d'injecter
+- les **design patterns** sont des schema/stratégies pour régler de manière souples, et grâce au outils de la poo,
+des problématiques récurrentes de la programmation logicielle.
+
+:book: Lecture conseillée :
+<a href="https://books.google.fr/books/about/Design_patterns.html?hl=fr&id=zzdn6U95_f8C" target="_blank">Design pattern la tête la 1ère</a>
 
 ## J2
 **Back-end**
@@ -64,6 +78,6 @@ pour organiser du code de manière à le faire évoluer rapidement et sans risqu
 + [PHP Pandas](http://daylerees.com/php-pandas/)
 + [PHP the right way](http://www.phptherightway.com)
 
-+ [:book: Laravel 4](http://daylerees.com/codebright/)
-
++ [:tv: Machine learning :us:](https://www.youtube.com/watch?v=cKxRvEZd3Mw)
++ [:tv: Machine Learning : AlphaGo :us:](https://www.youtube.com/watch?v=qWcfiPi9gUU)
 
