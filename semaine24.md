@@ -10,7 +10,7 @@ Objectifs :
 
 **Rappels**
 
-+ <a href="composer.md" target="_blank">Composer</a>
++ [Composer](composer)
 
 ### <a href="https://phpunit.de" target="_blank">PHP_Unit</a>
 
@@ -34,6 +34,7 @@ $ php bin/console server:run
 Ouvrir <a href="https://localhost" target="_blank">localhost:8000</a>
 
 **projet demo**
+
 ```bash
 $ symfony demo
 cd symfony_demo
@@ -41,8 +42,7 @@ cd symfony_demo
 
 ### Annexes
 
-+ <a href="http://exercism.io/" target="_blank">Exercism.io</a>
-  + <a href="http://exercism.io/cli" target="_blank">CLI</a>
++ <a href="http://exercism.io/" target="_blank">Exercism.io</a> Exercice pour test unitaires JS/PHP/....
   + <a href="http://exercism.io/cli" target="_blank">CLI</a>
 
 + [PHP Pandas](http://daylerees.com/php-pandas/)
@@ -50,5 +50,4 @@ cd symfony_demo
 
 + [:book: Laravel 4](http://daylerees.com/codebright/)
 
-+ <a href="http://exercism.io" target="_blank">exercism.io</a>
 
