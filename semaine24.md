@@ -68,7 +68,21 @@ des problématiques récurrentes de la programmation logicielle.
 - mettre à jour votre compte Github, au minimum :
   - fichier README avec lien vers demo et cours descriptif des sujets étudiés dans le projet
 
-**Front-end** : <a href="http://opquast.com/fr/" target="_blank">Opquast</a>
+**Front-end** :
+- <a href="http://opquast.com/fr/" target="_blank">Opquast</a>
+
+- **SVG via JS** <a href="http://svgjs.com" target="_blank">SVG.js</a> ou <a href="http://snapsvg.io" target="_blank">snapsvg.io</a>
+
+```javascript
+var scene = SVG('scene').width(500).height(300);
+scene.circle(10).x(30).y(40);
+```
+
+- **Animation via js** : <a href="http://velocityjs.org" target="_blank">velocity.js</a>
+```javascript
+Velocity()
+```
+<a href="http://www.rxlabz.com/labz/anims/4p_rect_libs.html" target="_blank">Exemple animation SVG avec Velocity.js</a>
 
 ### Annexes
 
