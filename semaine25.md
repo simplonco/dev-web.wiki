@@ -5,7 +5,7 @@
 ```
 <IfModule mod_rewrite.c>
     RewriteEngine On
-    #RewriteBase /symfony_demo
+    RewriteBase /symfony_demo
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteRule ^(.*)$ web [QSA,L]
 </IfModule>
