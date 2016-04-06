@@ -23,8 +23,10 @@
 [Semaine 21](semaine21)
 [Semaine 22](semaine22)
 [Semaine 23](semaine23)
-
 [Semaine 24](semaine24)
+
+[Semaine 25](semaine25)
+
 
 [Explorations SVG, Canvas, Animations, Flex](explorations)
 
