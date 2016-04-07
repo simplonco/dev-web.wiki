@@ -62,8 +62,12 @@ des problématiques récurrentes de la programmation logicielle ( faciliter l'aj
 - **injection de dépendances** ( inversion de contrôle ) : amène l'idée que si une entité à besoin d'autres entités,
  il est préférable de déléguer la construction des autres entités ( les dépendances ).
 
+
+- [:tv: POO PHP](https://www.grafikart.fr/formations/programmation-objet-php)
+
 :book: Lecture conseillée :
 <a href="https://books.google.fr/books/about/Design_patterns.html?hl=fr&id=zzdn6U95_f8C" target="_blank">Design pattern la tête la 1ère</a>
+
 
 ## J2
 **Back-end**
