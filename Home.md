@@ -47,17 +47,3 @@ Support Simplon-Lyon Promo 1
 [semaine 23](semaine23) : Typescript, Angular2
 
 [semaine 24](semaine24) : PHP : Symfony
- semaine 25
-
-HTML :
- - accessibilité
- - CSS : Sass-compass
-
-JS :
- - Angular2
-
-PHP :
- - test unitaires
- - Symfony2
-
-+ ? licence OS / ?
